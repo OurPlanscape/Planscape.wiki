@@ -19,7 +19,8 @@ The spelling and capitalization are important.
 
 # Boundary
 
-Boundary endpoints fetch data or metadata about fixed, known boundaries, e.g., county or watershed boundaries. The APIs return either JSON or GeoJSON objects.
+Boundary endpoints fetch data or metadata about fixed, known boundaries, e.g., county or watershed boundaries.
+The APIs return either JSON or GeoJSON objects.
 
 ## /planscape-backend/boundary/boundary
 
@@ -62,6 +63,7 @@ returns an object of the form
     }
   ]
 }
+```
 
 ```GET /planscape-backend/boundary/boundary_details/?boundary_name=huc12&region_name=sierra_cascade_inyo```
 
@@ -81,6 +83,9 @@ This is the same configuration used in the backend.
 ### Usage
 ```GET planscape-backend/conditions/conditions/?region_name=sierra_cascade_inyo```
 
+returns a JSON object of the form
+
+```
 { "region_name": "sierra_cascade_inyo",
   "display_name": "Sierra Nevada",
   "pillars": [
@@ -94,7 +99,7 @@ This is the same configuration used in the backend.
             { "metric_name": "structural_heterogeneity",
               "current_conditions_only": true
             },
-            { "metric\_name": "large\_tree\_density" }
+            { "metric\_name": "large_tree_density" }
           ]
         },
         ...
@@ -102,6 +107,7 @@ This is the same configuration used in the backend.
     }
   ]
 }
+```
 
 ## /planscape-backend/conditions/colormap
 
@@ -128,54 +134,92 @@ returns
 
 # Plan
 
-The Plan APIs support the planning journey, giving the frontend the ability to create plans, fetch plans by name or ID, modify geometry, share and lock plans, create projects, etc.
+The Plan APIs support the planning journey, giving the frontend the ability to create plans, fetch plans
+by name or ID, modify geometry, share and lock plans, create projects, etc.
 
-- Create a plan
+## /planscape-backend/plan/create
 
-POST /plan/create {"name": "HH", "region\_name": "Sierra Nevada",
+### Description
 
-"geometry": … }
+Create and store a plan in the Planscape database from a name, region name, and geoemtry.
+The plan is associated with the user, which can be the "guest" user (null in the database)
+if the user is not logged in.  Returns the ID of the created plan.
 
-\<returns the ID of the created plan\>
+### Usage
 
-- Delete one or more plans
+```POST /plan/create {"name": "HH", "region_name": "Sierra Nevada", "geometry": … }```
 
-POST /plan/delete/?id=1,2
+returns the ID of the created plan.
 
-\<returns the IDs of the deleted plans\>
+## /planscape-backend/plan/delete
 
-- Get a plan
+### Description
 
-GET /plan/get\_plan/?id=\<ID\>
+Delete one or more plans by ID.  Only those plans owned by the user may be deleted.
 
-{ "id": 1, "owner": 2, "name": "plan", "region\_name": "Sierra Nevada",
+### Usage
+```POST /plan/delete/?id=1,2```
 
-"public": false, "locked": false,
+returns the IDs of the deleted plans.
 
-"geometry": {"features": [
+## /planscape-backend/plan/get_plan
 
-{"geometry": {"type": "Polygon",
+### Description
 
-"coordinates": [[[1, 2], [2, 3], [3, 4], [1, 2]]]}}]}}
+Given a plan ID, return the top-level information about the plan.
 
-- List plans by owner; if the owner is not present, returns all the plans that have owner=null
+### Usage
+```GET /plan/get_plan/?id=1```
 
-GET /plan/list\_plans\_by\_owner/?owner=\<user ID\>
+returns a JSON object of the form
 
-[ {"id": 1, "owner": 2, "name": "plan1", …},
+```
+{ "id": 1,
+  "owner": 2,
+  "name": "plan",
+  "region_name": "Sierra Nevada",
+  "public": false,
+  "locked": false,
+  "geometry": { 
+    "features": [
+      { "geometry": {
+          "type": "Polygon",
+          "coordinates": [[[1, 2], [2, 3], [3, 4], [1, 2]]]
+        }
+      }
+    ]
+  }
+}
+```
 
-{"id": 2, "owner": 3, "name": "plan2", …},
+## /planscape-backend/plan/list_plans_by_owner
 
-…
+### Description
 
+List plans by owner.  If the owner is not present, returns all the plans that have owner=null.
+
+### Usage
+
+```GET /plan/list_plans_by_owner/?owner=2```
+
+returns a JSON object of the form
+
+```
+[ {"id": 1, "owner": 2, "name": "plan1", ...},
+  {"id": 2, "owner": 3, "name": "plan2", ...},  
 ]
+```
 
-- Create a project within a plan
+## /planscape-backend/plan/create_project
 
-POST /plan/create\_project { plan\_id: 1, max\_cost: 100, … }
+### Description
 
-\<returns the ID of the created project\>
+Create a project within a plan.  The project is owned by the user creating the project.
+
+### Usage
+
+```POST /plan/create_project { plan_id: 1, max_cost: 100, ...}```
+
+returns the ID of the created project.
 
 # Existing Projects
-
-\<FILL IN\>
