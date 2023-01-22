@@ -25,7 +25,7 @@ The APIs return either JSON or GeoJSON objects.
 ## /planscape-backend/boundary/boundary
 
 ### Description
-Get a JSON object with the names of all fixed boundaries stored in the Planscape
+Returns a JSON object with the names of all fixed boundaries stored in the Planscape
 database, except the 'task_force_regions' boundaries.
 
 ### Usage
@@ -41,8 +41,8 @@ returns an JSON object of the form
 ## /planscape-backend/boundary/boundary_details
 
 ### Description
-Fetch the geometry of a particular boundary as a GeoJSON object.  Optionally, clip the boundaries
-to a known region.
+Fetches the geometry of a particular boundary as a GeoJSON object.  If the "region_name" argument 
+is given, it clips the boundaries to the region.
 
 ### Usage
 ```GET /planscape-backend/boundary/boundary_details/?boundary_name=huc12```
@@ -77,7 +77,7 @@ Condition endpoints fetch data or metadata about condition data layers.
 ## /planscape-backend/conditions/conditions
 
 ### Description
-Fetch a JSON object with all of the conditions, structured into metrics, elements, pillars.
+Returns a JSON object with all of the conditions, structured into metrics, elements, pillars.
 This is the same configuration used in the backend.
 
 ### Usage
@@ -113,7 +113,7 @@ returns a JSON object of the form
 
 ### Description
 
-Fetch a JSON object for a colormap definition by name.
+Returns a JSON object for a colormap definition by name.
 
 ### Usage
 
@@ -141,13 +141,13 @@ by name or ID, modify geometry, share and lock plans, create projects, etc.
 
 ### Description
 
-Create and store a plan in the Planscape database from a name, region name, and geoemtry.
-The plan is associated with the user, which can be the "guest" user (null in the database)
-if the user is not logged in.  Returns the ID of the created plan.
+Creates and stores a plan in the Planscape database from a name, region name, and geoemtry.
+The plan is associated with the logged-in user, if logged in, or the "guest" user (null
+in the database) if the user is not logged in.  Returns the ID of the created plan.
 
 ### Usage
 
-```POST /plan/create {"name": "HH", "region_name": "Sierra Nevada", "geometry": … }```
+```POST /plan/create {"name": "HH", "region_name": "Sierra Nevada", "geometry": ... }```
 
 returns the ID of the created plan.
 
@@ -155,7 +155,8 @@ returns the ID of the created plan.
 
 ### Description
 
-Delete one or more plans by ID.  Only those plans owned by the user may be deleted.
+Deletes one or more plans by ID.  Only the plans owned by the logged-in user may be deleted.
+If the user is not logged in, only the plans owned by the "guest" user may be deleted.
 
 ### Usage
 ```POST /plan/delete/?id=1,2```
@@ -166,7 +167,8 @@ returns the IDs of the deleted plans.
 
 ### Description
 
-Given a plan ID, return the top-level information about the plan.
+Given a plan ID, returns a JSON object with the top-level information about the plan.
+Return an error if the plan does not exist.
 
 ### Usage
 ```GET /plan/get_plan/?id=1```
@@ -196,7 +198,9 @@ returns a JSON object of the form
 
 ### Description
 
-List plans by owner.  If the owner is not present, returns all the plans that have owner=null.
+Lists plans by owner, returning a JSON list.  If the "owner" argument is not present and the
+user is logged in, the user is assumed to be the owner; otherwise, the plans for the "guest"
+user are returned.
 
 ### Usage
 
@@ -214,12 +218,60 @@ returns a JSON object of the form
 
 ### Description
 
-Create a project within a plan.  The project is owned by the user creating the project.
+Creates a project within a plan, setting various parameters about the project. 
+The project is owned by the user creating the project, which is either the logged-in
+user or the "guest" user.  Returns the ID of the created project, or an error if
+either the plan does not exist, one of the priority names does not match a condition, 
+or the condition_score_type is invalid.
 
 ### Usage
 
-```POST /plan/create_project { plan_id: 1, max_cost: 100, ...}```
+```
+POST /plan/create_project { 
+  "plan_id": 1,
+  "max_cost": 100,
+  "priorites"="priority1, priority2",
+  "condition_score_type": 1
+}
+```
 
 returns the ID of the created project.
 
-# Existing Projects
+## /planscape-backend/plan/create_project_area
+
+### Description
+Creates a project area within a project.  The project area is owned by the user creating the
+project, which is either the logged-in user or the "guest" user.  Returns the ID of the
+created project area.
+
+### Usage
+
+```
+POST /plan/create_project_area {
+  "project_id": 1,
+  "geometry": {
+    "features": [{
+      "geometry": {
+        "type': 'Polygon', 'coordinates': [[[1, 2], [2, 3], [3, 4], [1, 2]]]
+      }
+     }]
+  }
+} 
+```
+
+returns the ID of the created project area.
+
+## /planscape-backend/plan/get_project_areas
+
+### Description
+Returns a JSON list containing the project areas within a project, or the empty list
+if the project has no project areas.  Returns an error
+if the project is not owned by the user (i.e., the logged-in user or
+the "guest" user if not logged in), or the project does not exist.
+
+### Usage
+
+```GET /plan/get_project_areas/?project_id=1```
+
+returns the list of project areas within project 1.
+
