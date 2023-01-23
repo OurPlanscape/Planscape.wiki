@@ -2,7 +2,7 @@
 
 This is a collection of "how to" documents for Planscape developers.
 
-## Add a new boundary layer
+# Add a new boundary layer
 
 Planscape allows the user to pick **boundary layers** for the map. These layers show, for example,
 the boundaries of watersheds, US Forests, counties, etc.  Boundaries are typically provided as
@@ -12,7 +12,7 @@ shapefiles.  To add a new boundary layer, you must
 1. Change the configuration in Planscape
 1. Upload the shapefile to the database.
 
-### Collect metadata from the shapefile
+## Collect metadata from the shapefile
 
 Let's assume the boundaries are all stored in a directory ```$BOUNDARY_DIR```.  On your local machine,
 run the "ogrinfo" command on the shapefile (this comes with the GDAL package).
@@ -100,7 +100,7 @@ shapefile is [EPSG:6414](https://epsg.io/?q=6414).
 1. The Name field, which is the name of each component in the boundary layer (here, the name of a watershed).
 1. The AreaAcres field.
 
-### Configuration
+## Modify configuration
 
 From this output, make a new entry in the boundary configuration file
 [src/planscape/config/boundary.json](https://github.com/OurPlanscape/Planscape/blob/main/src/planscape/config/boundary.json)
@@ -148,7 +148,7 @@ The full list of possible fields in the Planscape database is
 
 Commit the changes to this file to GitHub.
 
-### Loading data
+## Upload data
 
 Now it's time to upload the data.
 
@@ -165,10 +165,10 @@ boundaries to California.
 python manage.py upload_boundary $BOUNDARY_DIR --boundary huc10 --force
 ```
 
-### Frontend
+## Frontend
 
 **TODO Instructions for adding to assets.**
 
-### Staging site
+## Staging site
 
 Update the [Box Folder](https://app.box.com/folder/181749768038) with the boundaries you've loaded into the database.
