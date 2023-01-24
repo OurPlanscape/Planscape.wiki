@@ -167,7 +167,28 @@ python manage.py upload_boundary $BOUNDARY_DIR --boundary huc10 --force
 
 ## Frontend
 
-**TODO Instructions for adding to assets.**
+The boundary will now be available to the frontend.  Most boundaries, though, take seconds or tens of
+seconds to request from the backend.  Most of this is overhead from the conversion to GeoJSON.  For instance,
+for the HUC-12 boundaries for the Sierra Nevada region, it can take the backend almost a minute to convert
+to GeoJSON, and almost a minute to send to the frontend (because it's 64MB).
+
+To speed this up, the frontend has several pre-compiled boundaries loaded into the "assets" directory.
+Here's the process for creating a version:
+
+1. From the command line, use "wget" to fetch the GeoJSON boundary from the Planscape backend,
+optionally clipped to the region.  For instance,
+    ```
+    wget "http://localhost:8000/planscape-backend/boundary/boundary_details/?boundary_name=USFS&region_name=sierra_cascade_inyo" \
+       -O /tmp/usfs.geoson
+    ```
+    fetches the "USFS" boundary, clipped to the "sierra_cascade_inyo" region, and stores the GeoJSON in the file
+    ```/tmp/usfs.geojson```.
+
+1. Move the file into the ```BASE_DIR/src/interface/src/assets/geojson``` directory.
+
+1. Add an entry to the ```regionToGeojsonMap``` in the file ```BASE_DIR/src/interface/src/app/services/map.service.ts```.
+
+The interface should now load the boundary from the assets instead of the backend.
 
 ## Staging site
 
