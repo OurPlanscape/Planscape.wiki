@@ -158,8 +158,7 @@ PLANSCAPE_DATABASE_PASSWORD = ...
 ```
 Ask one of the current Planscape developers for these secrets.
 
-
-### Test run the application
+## Test run the application
 
 In one terminal window or tab, start the Django backend from the ```src/planscape``` directory:
 ```
@@ -201,9 +200,9 @@ Build at: **2022-09-30T14:29:12.454Z** - Hash: **4158b2a1e75c035d** - Time: **32
 Navigate to localhost:4200 in your browser. You should see the Planscape application.
 
 
-## Useful commands
+# Useful commands
 
-### Git
+## Git
 
 #### Clone the official repository
 ```
@@ -242,7 +241,7 @@ git revert \<commit_id\>
 git push origin main
 ```
 
-### Django
+## Django
 
 #### Make new database schema for upload from the "explore" app
 ```
@@ -279,7 +278,7 @@ python manage.py runserver
 python manage.py flush
 ```
 
-### Angular
+## Angular
 
 #### Add the Material Design components
 ```
