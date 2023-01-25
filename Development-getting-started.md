@@ -156,6 +156,7 @@ Some additional setup steps:
   env/.vscode/settings.json
   ```
   with the following contents:
+  ```
   {
     "python.linting.mypyEnabled": true,
     "python.envFile": "${workspaceFolder}/.env",
