@@ -51,7 +51,7 @@ First you must install Python and GDAL.  On MacOS,
   brew install gdal
   ```
 
-## Downloading source code
+## Source code structure
 
 The directory structure will look like
 
@@ -78,8 +78,7 @@ env/                        # Python environment
       planscape/            # Django backend
 ```
 
-
-### Set up Python
+## Set up Python
 
 In a terminal window,
 
@@ -105,7 +104,7 @@ In a terminal window,
   alias startdev="source env/bin/activate"
   ```
 
-### Download the source code
+## Download the source code
 
 The Planscape source code is stored in GitHub, which provides support for code reviews,
 continuous integration, deployment, etc.  The [OurPlanscape/Planscape](https://github.com/OurPlanscape/Planscape) GitHub Repository contains the code, and the [Planscape develoment](https://github.com/orgs/OurPlanscape/projects/1) GitHub project contains the issues and
@@ -137,12 +136,12 @@ cd ../interface
 npm install @angular/cli
 ```
 
-### Install VSCode (optional)
+## Install VSCode (optional)
 VSCode is very helpful for developing both frontend and backend code.
 
 ** TODO **
 
-### Environment variables
+## Set environment variables
 
 Django requires some secrets that we can't include in public source control, since anyone could use it to break the
 encryption on our DB.  To set these variables, create a Python config file
@@ -151,23 +150,18 @@ src/planscape/planscape/.env
 ```
 with the contents
 ```
- # SECURITY WARNING: keep the secret key used in production secret!
- # This file should remain untracked by version control.
- SECRET_KEY = <ELIDED>
+# SECURITY WARNING: keep the secret key used in production secret!
+# This file should remain untracked by version control.
+SECRET_KEY = ...
+PLANSCAPE_DATABASE_HOST = ...
+PLANSCAPE_DATABASE_PASSWORD = ...
 ```
-
-### Other Python config variables
-
-The same src/planscape/planscape/.env file you created to store the Django secret key is also used to store config variables that are local to you, e.g. a path to a file on your system. Add the following two lines to the src/planscape/planscape/.env file:
-
-PLANSCAPE\_ROOT\_DIRECTORY = '\<CNRA\_ENV\>/Planscape'
-
-replacing "\<CNRA\_ENV\>" with the path to your "cnra/env" directory, e.g., "/Users/riecke/cnra/env". This will allow the project code to access the files you downloaded to your system.
+Ask one of the current Planscape developers for these secrets.
 
 
 ### Test run the application
 
-In one terminal window or tab, start the Django backend (cd to src/planscape folder):
+In one terminal window or tab, start the Django backend from the ```src/planscape``` directory:
 ```
 python manage.py runserver
 ```
@@ -183,7 +177,7 @@ Starting development server at http://127.0.0.1:8000/
 Quit the server with CONTROL-C.
 ```
 
-In another shell, start the Angular frontend:
+In another shell, start the Angular frontend from the ```src/interface``` directory:
 ```
 npm install
 ng serve --open
