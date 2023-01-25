@@ -89,11 +89,11 @@ In a terminal window,
   ```
 
 * Check that the file env/pyvenv.cfg has the following or similar contents:
-```
-home = /opt/homebrew/opt/python@3.10/bin
-include-system-site-packages = false
-version = 3.10.6
-```
+  ```
+  home = /opt/homebrew/opt/python@3.10/bin
+  include-system-site-packages = false
+  version = 3.10.6
+  ```
 
 * Use the following command to start using Python in the environment:
   ```
@@ -145,18 +145,16 @@ VSCode is very helpful for developing both frontend and backend code.
 ### Environment variables
 
 Django requires some secrets that we can't include in public source control, since anyone could use it to break the
-encryption on our DB.
-
-- Create a Python config file
-
+encryption on our DB.  To set these variables, create a Python config file
+```
 src/planscape/planscape/.env
-
+```
 with the contents
-
-# SECURITY WARNING: keep the secret key used in production secret!
+```
+ # SECURITY WARNING: keep the secret key used in production secret!
  # This file should remain untracked by version control.
- SECRET\_KEY = <ELIDED>
-
+ SECRET_KEY = <ELIDED>
+```
 
 ### Other Python config variables
 
@@ -244,10 +242,6 @@ git pull origin main
 git push origin shapes
 ```
 
-#### Go to github.com/OurPlanscape/Planscape and create a pull request
-
-## from development branch to main branch
-
 #### Revert changes on the 'main' branch in GitHub
 ```
 git revert \<commit_id\>
@@ -261,32 +255,32 @@ git push origin main
 python manage.py makemigrations explore
 ```
 
-# Update the database with the new schema for all apps
+#### Update the database with the new schema for all apps
 ```
 python manage.py migrate
 ```
 
-# Update the database with the new schema for the "explore" app
+#### Update the database with the new schema for the "explore" app
 ```
 python manage.py migrate explore
 ```
 
-# Remove tables associated with the "explore" app
+#### Remove tables associated with the "explore" app
 ```
 python manage.py migrate explore zero
 ```
 
-# Show the Python model classes associated with the database tables
+#### Show the Python model classes associated with the database tables
 ```
 python manage.py inspectdb
 ```
 
-# Starts the server on localhost:8000
+#### Starts the server on localhost:8000
 ```
 python manage.py runserver
 ```
 
-# Resets the PostGIS database to empty (DANGEROUS!)
+#### Resets the PostGIS database to empty (DANGEROUS!)
 ```
 python manage.py flush
 ```
