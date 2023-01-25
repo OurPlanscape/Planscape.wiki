@@ -143,27 +143,27 @@ code completion, and type checking.
 Some additional setup steps:
 
 1. Create a file
-  ```
-  env/.env
-  ```
-  with the contents
-  ```
-  PYTHONPATH=Planscape/src/planscape
-  ```
+   ```
+   env/.env
+   ```
+   with the contents
+   ```
+   PYTHONPATH=Planscape/src/planscape
+   ```
 
 1. Create a settings file
-  ```
-  env/.vscode/settings.json
-  ```
-  with the following contents:
-  ```
-  {
+   ```
+   env/.vscode/settings.json
+   ```
+   with the following contents (replacing PATH_TO_ENV):
+   ```
+   {
     "python.linting.mypyEnabled": true,
     "python.envFile": "${workspaceFolder}/.env",
     "python.linting.enabled": true,
     "mypy.dmypyExecutable": "PATH_TO_ENV/env/bin/dmypy",
-  }
-  ```
+   }
+   ```
 
 1. In VS Code, install the Python and Pylance extensions (⇧⌘X).
 
