@@ -209,18 +209,22 @@ npm install
 ng serve --open
 ```
 
-The output should look like
+The output should look something like
 ```
 ✔Browser application bundle generation complete.
-**Initial Chunk Files** | **Names** | **Raw Size**
-vendor.js | vendor | 2.84 MB |
-polyfills.js | polyfills | 318.01 kB |
-styles.css, styles.js | styles | 304.02 kB |
-main.js | main | 14.94 kB |
-runtime.js | runtime | 6.52 kB |
-| **Initial Total** | **3.47 MB**
-Build at: **2022-09-30T14:29:12.454Z** - Hash: **4158b2a1e75c035d** - Time: **3248** ms
-\*\* Angular Live Development Server is listening on localhost:4200, open your browser on http://localhost:4200/ \*\*
+Initial Chunk Files   | Names         | Raw Size
+vendor.js             | vendor        |   2.84 MB |
+polyfills.js          | polyfills     | 318.01 kB |
+styles.css, styles.js | styles        | 304.02 kB |
+main.js               | main          |  14.94 kB |
+runtime.js            | runtime       |   6.52 kB |
+
+                      | Initial Total |   3.47 MB
+
+Build at: 2022-09-30T14:29:12.454Z - Hash: 4158b2a1e75c035d - Time: 3248 ms
+
+** Angular Live Development Server is listening on localhost:4200, open your browser on http://localhost:4200/ **
+
 ✔ Compiled successfully.
 ```
 
