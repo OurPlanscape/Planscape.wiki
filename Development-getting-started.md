@@ -137,9 +137,35 @@ npm install @angular/cli
 ```
 
 ## Install VSCode (optional)
-VSCode is very helpful for developing both frontend and backend code.
+VSCode is very helpful for developing both frontend and backend code.  It provides syntax highlighting,
+code completion, and type checking.
 
-** TODO **
+Some additional setup steps:
+
+1. Create a file
+  ```
+  env/.env
+  ```
+  with the contents
+  ```
+  PYTHONPATH=Planscape/src/planscape
+  ```
+
+1. Create a settings file
+  ```
+  env/.vscode/settings.json
+  ```
+  with the following contents:
+  {
+    "python.linting.mypyEnabled": true,
+    "python.envFile": "${workspaceFolder}/.env",
+    "python.linting.enabled": true,
+    "mypy.dmypyExecutable": "PATH_TO_ENV/env/bin/dmypy",
+  }
+  ```
+
+1. In VS Code, install the Python and Pylance extensions (⇧⌘X).
+
 
 ## Set environment variables
 
@@ -242,6 +268,11 @@ git push origin main
 ```
 
 ## Django
+
+#### Run all unit tests
+```
+python manage.py test -p "*test*.py"
+```
 
 #### Make new database schema for upload from the "explore" app
 ```
