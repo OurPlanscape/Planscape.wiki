@@ -35,9 +35,9 @@ It uses data from the [Wildfire Task Force Regional Resource Kits](https://wildf
 
 ### Software
 
-*[ForSys](https://www.fs.usda.gov/rmrs/projects/forsys-scenario-planning-model-multi-objective-restoration-and-fuel-management-planning)
+* [ForSys](https://www.fs.usda.gov/rmrs/projects/forsys-scenario-planning-model-multi-objective-restoration-and-fuel-management-planning)
 
-*[ArcGIS site](https://fireshed-scenario-investment-planning-usfs.hub.arcgis.com/)
+* [ArcGIS site](https://fireshed-scenario-investment-planning-usfs.hub.arcgis.com/)
 
 ### Slider app
 
