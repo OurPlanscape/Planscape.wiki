@@ -13,31 +13,38 @@ It uses data from the [Wildfire Task Force Regional Resource Kits](https://wildf
 
 ### Papers
 
-* [TCSI Blueprint](https://www.fs.usda.gov/psw/topics/restoration/tcsi/publications/TCSI-Blueprint.pdf)
+* Manley, P.N.,  N.A. Povak, K. Wilson, M.L. Fairweather, and V. Griffey. 2022. 
+"Blueprint for resilience: Tahoe-Central Sierra Initiative." Unpublished final report to the
+Sierra Nevada Conservancy, Auburn, CA. 117 pp.
+[https://www.fs.usda.gov/psw/topics/restoration/tcsi/publications/TCSI-Blueprint.pdf](https://www.fs.usda.gov/psw/topics/restoration/tcsi/publications/TCSI-Blueprint.pdf)
 
-* Tahoe-Central Sierra Initiative. (2021).  "Framework for Resilience: Tahoe-Central Sierra Initiative. A summary of the resilience pillars, elements, and metrics."  Sierra Nevada Conservancy.
+* Tahoe-Central Sierra Initiative. 2021.  "Framework for Resilience: Tahoe-Central Sierra Initiative. A summary of
+the resilience pillars, elements, and metrics."  Sierra Nevada Conservancy.
 
 ## ForSys
 
 ### Papers
 
-* Belavenutti, P., A. A. Ager, W. Chung, and M. A. Day. 2022. "Designing forest restoration projects to optimize the application of broadcast burning." _Ecological Economics_ 201.
+* Belavenutti, P., A. A. Ager, W. Chung, and M. A. Day. 2022. "Designing forest restoration projects to optimize the
+application of broadcast burning." _Ecological Economics_ 201.
 
-* Belavenutti, P., W. Chung, and A. A. Ager. 2021. "The economic reality of the forest and fuel management deficit on a fire prone western US national forest." _Journal of Environmental Management_ 293:112825. [https://www.fs.usda.gov/treesearch/pubs/63130]
+* Belavenutti, P., W. Chung, and A. A. Ager. 2021. "The economic reality of the forest and fuel management deficit
+on a fire prone western US national forest." _Journal of Environmental Management_ 293:112825. 
+[https://www.fs.usda.gov/treesearch/pubs/63130](https://www.fs.usda.gov/treesearch/pubs/63130)
 
 * Ager, A.A., R.M. Houtman, M.A. Day, C. Ringo, and P. Palaiologou. 2019. "Tradeoffs between US national forest harvest targets and fuel management to reduce wildfire transmission to the wildland urban interface." _Forest Ecology and Management_. 434:99-109.
 
-* Ager, A. A., C. R. Evers, M. A. Day, F. J. Alcasena, and R. Houtman. 2021. Planning for future fire: scenario analysis of an accelerated fuel reduction plan for the western United States. _Landscape and Urban Planning_ 215:1-12. doi: 10.1016/j.landurbplan.2021.104212
+* Ager, A. A., C. R. Evers, M. A. Day, F. J. Alcasena, and R. Houtman. 2021. "Planning for future fire: scenario analysis of an accelerated fuel reduction plan for the western United States." _Landscape and Urban Planning_ 215:1-12. doi: 10.1016/j.landurbplan.2021.104212
 
-* Ager, A.A., K.C. Vogler, M.A. Day, and J.D. Bailey. 2017. Economic opportunities and trade-offs in collaborative forest landscape restoration. _Ecological Economics_ 136:226-239.
+* Ager, A.A., K.C. Vogler, M.A. Day, and J.D. Bailey. 2017. "Economic opportunities and trade-offs in collaborative forest landscape restoration." _Ecological Economics_ 136:226-239.
 
 ### Software
 
-* Houtman R, Evers C, Belavenutti P, Day M, and Ager A. (2022). "ForSysR: A scenario planning platform for modeling multi-criteria spatial priorities in R." R package version 0.9. Available at [GitHub](https://github.com/forsys-sp/forsysr).
+* Houtman R, Evers C, Belavenutti P, Day M, and Ager A. 2022. "ForSysR: A scenario planning platform for modeling multi-criteria spatial priorities in R." R package version 0.9. Available at [GitHub](https://github.com/forsys-sp/forsysr).
 
-* Belavenutti P, Evers C, Day M, and Ager A. (2022). "Patchmax: A patch building algorithm for use in scenario planning." R package version 0.3. 
+* Belavenutti P, Evers C, Day M, and Ager A. 2022. "Patchmax: A patch building algorithm for use in scenario planning." R package version 0.3. 
 
-* Evers, C. (2020). "Slider bar prototype for Region 6".  [website](https://codyevers.com/forsys_slider_r6/)
+* Evers, C. 2020. "Slider bar prototype for Region 6".  [https://codyevers.com/forsys_slider_r6/](https://codyevers.com/forsys_slider_r6/)
 
 ### Resources
 
