@@ -21,11 +21,9 @@ It uses data from the [Wildfire Task Force Regional Resource Kits](https://wildf
 
 ### Papers
 
-* Houtman R, Evers C, Belavenutti P, Day M, and Ager A. (2022). "ForSysR: A scenario planning platform for modeling multi-criteria spatial priorities in R." R package version 0.9. Available at [GitHub](https://github.com/forsys-sp/forsysr).
-
 * Belavenutti, P., A. A. Ager, W. Chung, and M. A. Day. 2022. "Designing forest restoration projects to optimize the application of broadcast burning." _Ecological Economics_ 201.
 
-* Belavenutti, P., W. Chung, and A. A. Ager. 2021. "The economic reality of the forest and fuel management deficit on a fire prone western US national forest." _Journal of Environmental Management_ 293:112825. https://www.fs.usda.gov/treesearch/pubs/63130
+* Belavenutti, P., W. Chung, and A. A. Ager. 2021. "The economic reality of the forest and fuel management deficit on a fire prone western US national forest." _Journal of Environmental Management_ 293:112825. [https://www.fs.usda.gov/treesearch/pubs/63130]
 
 * Ager, A.A., R.M. Houtman, M.A. Day, C. Ringo, and P. Palaiologou. 2019. "Tradeoffs between US national forest harvest targets and fuel management to reduce wildfire transmission to the wildland urban interface." _Forest Ecology and Management_. 434:99-109.
 
@@ -35,14 +33,19 @@ It uses data from the [Wildfire Task Force Regional Resource Kits](https://wildf
 
 ### Software
 
+* Houtman R, Evers C, Belavenutti P, Day M, and Ager A. (2022). "ForSysR: A scenario planning platform for modeling multi-criteria spatial priorities in R." R package version 0.9. Available at [GitHub](https://github.com/forsys-sp/forsysr).
+
+* Belavenutti P, Evers C, Day M, and Ager A. (2022). "Patchmax: A patch building algorithm for use in scenario planning." R package version 0.3. 
+
+* Evers, C. (2020). "Slider bar prototype for Region 6".  [website](https://codyevers.com/forsys_slider_r6/)
+
+### Resources
+
 * [ForSys - Scenario planning model for multi-objective restoration and fuel management planning](https://www.fs.usda.gov/rmrs/projects/forsys-scenario-planning-model-multi-objective-restoration-and-fuel-management-planning)
 
 * [The Scenario Investment Planning Platform](https://fireshed-scenario-investment-planning-usfs.hub.arcgis.com/)
 
-### Slider app
-
-- [https://oregonstate.app.box.com/s/q1d69qtup5xf4107aimc47wty1d5hpgi](https://oregonstate.app.box.com/s/q1d69qtup5xf4107aimc47wty1d5hpgi)
-- [https://codyevers.com/forsys\_slider\_r6/](https://codyevers.com/forsys_slider_r6/)
+* [ForSys Overview Video ](https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Foregonstate.app.box.com%2Fs%2Fq1d69qtup5xf4107aimc47wty1d5hpgi&data=05%7C01%7C%7C6afad11be5184e61e5d908db00c7cf74%7Cb71d56524b834257afcd7fd177884564%7C0%7C0%7C638104630407433541%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=j18D%2BBKZilm%2B4rA3W9eLkQNxeif2V7hkcOgTC%2Fzr6Mg%3D&reserved=0)
 
 ## Data
 
