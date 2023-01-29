@@ -27,7 +27,7 @@ To update the Postgres database with new schema, follow these steps:
 1. **IMPORTANT** Check the settings in your ```.env``` file of ```PLANSCAPE_DATABASE_HOST``` and 
 ```PLANSCAPE_DATABASE_PASSWORD``` to be sure you are updating the right database.
 
-1. From the "src/Planscape/planscape" directory, run the command
+1. From the ```src/planscape``` directory, run the command
    ```
    python manage.py migrate
    ```
