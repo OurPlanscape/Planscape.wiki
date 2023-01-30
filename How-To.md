@@ -42,10 +42,10 @@ shapefiles.  To add a new boundary layer, you must
 1. Change the configuration in Planscape
 1. Upload the shapefile to the database.
 
-## Collect metadata from the shapefile
+## Collect metadata from the shapefile or gdbtable
 
 Let's assume the boundaries are all stored in a directory ```$BOUNDARY_DIR```.  On your local machine,
-run the "ogrinfo" command on the shapefile (this comes with the GDAL package).
+run the "ogrinfo" command on the shapefile or gdbtable (this comes with the GDAL package).
 For example,
 
 ```
@@ -182,7 +182,7 @@ Commit the changes to this file to GitHub.
 
 Now it's time to upload the data.
 
-1. IMPORTANT: check that your ```.env``` file is pointed to the right ```PLANSCAPE_DATABASE_HOST```.
+1. IMPORTANT: Check that your ```.env``` file is pointed to the right ```PLANSCAPE_DATABASE_HOST```.
 You don't want to upload to the wrong database!
 
 1. [Optional] Modify and use the tool ```src/planscape/tools/clip_shapefile.py```
@@ -209,7 +209,7 @@ Here's the process for creating a version:
 optionally clipped to the region.  For instance,
     ```
     wget "http://localhost:8000/planscape-backend/boundary/boundary_details/?boundary_name=USFS&region_name=sierra_cascade_inyo" \
-       -O /tmp/usfs.geoson
+       -O /tmp/usfs.geojson
     ```
     fetches the "USFS" boundary, clipped to the "sierra_cascade_inyo" region, and stores the GeoJSON in the file
     ```/tmp/usfs.geojson```.
