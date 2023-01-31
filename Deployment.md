@@ -228,7 +228,7 @@ To set this up, you must first create a key:
 
 1. In the "Create key pair" screen, give the key a name and click "Create key pair".
 
-   ![](RackMultipart20230131-1-6a34ur_html_d7e878293d3d879e.png)
+   ![image](https://user-images.githubusercontent.com/235727/215830847-dee5d904-c44f-4a7c-923f-d68185b64316.png)
 
    This will download a .pem file onto your local machine.
 
