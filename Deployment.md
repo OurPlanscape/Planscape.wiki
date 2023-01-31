@@ -122,19 +122,32 @@ specifies the following steps, some of which use AWS CLI.
    1. In "Choose a database creation method", select "Standard create". In "Engine options", select "PostgreSQL", 
       and set Engine Version to "PostgreSQL 14.5-R1".
 
+      ![image](https://user-images.githubusercontent.com/235727/215829872-19ffca15-248d-43ad-ab23-8bd6a9ca4d64.png)
+
    1. In "Templates", select "Dev/Test". In "Settings", fill in a "DB instance identifier" (e.g., planscape-prod)
       and select "Auto generate a password".
 
+      ![image](https://user-images.githubusercontent.com/235727/215830005-73b4ce35-c0c0-43f3-b8c3-9576e4e36a54.png)
+
    1. In "Instance configuration", select "Burstable classes" and "db.t3.micro":
+
+      ![image](https://user-images.githubusercontent.com/235727/215830145-ec9c2ef1-e8ba-43de-8674-342d382a1679.png)
 
    1. In "Connectivity", select "Don't connect to an EC2 compute resource" and select "Yes" for public access; 
       this will allow users outside of AWS running to connect and update the database.
 
+      ![image](https://user-images.githubusercontent.com/235727/215830422-7b87f6f6-b045-48a6-919a-ebab5208b5cb.png)
+
    1. Still in "Connectivity", select "Choose existing" VPC security groups, select an "Existing VPC security groups"
       (e.g., PlanscapeDevSecurity). In "Database authentication", select "Password and IAM database authentication".
 
+      ![image](https://user-images.githubusercontent.com/235727/215830508-f6d7920e-a96c-42a2-94b3-476c0c2ffeeb.png)
+
    1. A banner will appear at the top. You must click "View credential details" when done to get the password assigned
       for the superuser "postgres" account on the database.
+      
+      ![image](https://user-images.githubusercontent.com/235727/215830616-a25c1add-a807-4abb-aae0-cc007dab8fe1.png)
+
 
       Write this down, along with the location of the database, e.g.,
       ```planscape-prod.c0aecsgfmxbc.us-west-1.rds.amazonaws.com```
