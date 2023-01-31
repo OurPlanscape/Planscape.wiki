@@ -122,35 +122,22 @@ specifies the following steps, some of which use AWS CLI.
    1. In "Choose a database creation method", select "Standard create". In "Engine options", select "PostgreSQL", 
       and set Engine Version to "PostgreSQL 14.5-R1".
 
-![](RackMultipart20230131-1-6a34ur_html_bd1d6a645b99b6b1.png)
-
    1. In "Templates", select "Dev/Test". In "Settings", fill in a "DB instance identifier" (e.g., planscape-prod)
       and select "Auto generate a password".
 
-![](RackMultipart20230131-1-6a34ur_html_f757ab4c05b74baa.png)
-
    1. In "Instance configuration", select "Burstable classes" and "db.t3.micro":
-
-![](RackMultipart20230131-1-6a34ur_html_1501d8c4bfd811cf.png)
 
    1. In "Connectivity", select "Don't connect to an EC2 compute resource" and select "Yes" for public access; 
       this will allow users outside of AWS running to connect and update the database.
 
-![](RackMultipart20230131-1-6a34ur_html_733ffebb73a656aa.png)
-
    1. Still in "Connectivity", select "Choose existing" VPC security groups, select an "Existing VPC security groups"
       (e.g., PlanscapeDevSecurity). In "Database authentication", select "Password and IAM database authentication".
-
-![](RackMultipart20230131-1-6a34ur_html_c227e32e82ed1d6f.png)
 
    1. A banner will appear at the top. You must click "View credential details" when done to get the password assigned
       for the superuser "postgres" account on the database.
 
-![](RackMultipart20230131-1-6a34ur_html_e7cea2b0fead0b65.png)
-
-Write this down, along with the location of the database, e.g.,
-
-  ```planscape-prod.c0aecsgfmxbc.us-west-1.rds.amazonaws.com```
+      Write this down, along with the location of the database, e.g.,
+      ```planscape-prod.c0aecsgfmxbc.us-west-1.rds.amazonaws.com```
 
 ## Configure Postgres
 
@@ -173,8 +160,6 @@ Write this down, along with the location of the database, e.g.,
    psql "postgresql://$DB\_LOC/postgres?user=planscape&password=$PLANSCAPE\_PWD" -c "CREATE DATABASE planscape;"
    psql "postgresql://$DB\_LOC/postgres?user=postgres&password=$POSTGRES\_PWD" -f src/deployment/rds\_postgis\_setup.sql
    ```
-
-##
 
 ## Useful Postgres commands
 
@@ -225,18 +210,20 @@ You can ssh into an EC2 instance for debugging, examining logs from containers, 
 
 To set this up, you must first create a key:
 
-1. Open the [Key Pairs](https://us-west-1.console.aws.amazon.com/ec2/v2/home?region=us-west-1#KeyPairs:) page in the EC2 Management Console and click "Create key pair".
-2. In the "Create key pair" screen, give the key a name and click "Create key pair".
+1. Open the [Key Pairs](https://us-west-1.console.aws.amazon.com/ec2/v2/home?region=us-west-1#KeyPairs:)
+   page in the EC2 Management Console and click "Create key pair".
 
-![](RackMultipart20230131-1-6a34ur_html_d7e878293d3d879e.png)
+1. In the "Create key pair" screen, give the key a name and click "Create key pair".
 
-This will download a .pem file onto your local machine.
+   ![](RackMultipart20230131-1-6a34ur_html_d7e878293d3d879e.png)
+
+   This will download a .pem file onto your local machine.
 
 1. Log in via SSH to one of the [EC2 instances](https://us-west-1.console.aws.amazon.com/ec2/v2/home?region=us-west-1#Instances:sort=instanceId), e.g.,
-
-ssh -i "MyKey.pem" [ec2-user@ec2-13-57-224-68.us-west-1.compute.amazonaws.com](mailto:ec2-user@ec2-13-57-224-68.us-west-1.compute.amazonaws.com)
-
-Subsequent SSH sessions should not require the "-i" flag. Some useful commands on EC2 instances:
+   ```
+   ssh -i "MyKey.pem" ec2-user@ec2-13-57-224-68.us-west-1.compute.amazonaws.com
+   ```
+   Subsequent SSH sessions should not require the "-i" flag. Some useful commands on EC2 instances:
 
 1. List the Docker containers installed on the instance, including those not running:
    ```
