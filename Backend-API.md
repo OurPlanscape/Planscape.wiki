@@ -248,7 +248,7 @@ Returns the ID of the updated project, or an error if the project does not exist
 ### Usage
 
 ```
-PATCH /plan/update_project { 
+PUT /plan/update_project { 
   "id": 1,
   "max_cost": 100,
   "priorites"="priority1, priority2",
