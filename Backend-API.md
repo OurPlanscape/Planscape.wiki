@@ -237,6 +237,28 @@ POST /plan/create_project {
 
 returns the ID of the created project.
 
+## /planscape-backend/plan/update_project
+
+### Description
+
+Updates an existing project's parameters. Only the PUT interface is supported. Other request types will return an error.
+
+Returns the ID of the updated project, or an error if the project does not exist, the constraints are incorrectly formatted, or priorities do not exist.
+
+### Usage
+
+```
+PATCH /plan/update_project { 
+  "id": 1,
+  "max_cost": 100,
+  "priorites"="priority1, priority2",
+  "condition_score_type": 1
+}
+```
+
+returns the ID of the updated project.
+
+
 ## /planscape-backend/plan/create_project_area
 
 ### Description
