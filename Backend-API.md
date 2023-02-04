@@ -297,3 +297,23 @@ the "guest" user if not logged in), or the project does not exist.
 
 returns the list of project areas within project 1.
 
+## /planscape-backend/plan/get_scores
+
+### Description
+Returns a JSON object containing computed mean scores for all known conditions in a plan's planning areas. If a mean value cannot be computed, no value is returned for that condition.
+Returns an error if the plan is not owned by the user, a planning area does not exist, or no conditions exist in the area.
+
+### Usage
+
+```GET /plan/get_scores/?id=1```
+
+returns a JSON object of the form
+```
+{'conditions': 
+ [
+  {'condition': 'foo', 'mean_score': 5.0}, 
+  {'condition': 'bar'}
+ ]
+}
+```
+
