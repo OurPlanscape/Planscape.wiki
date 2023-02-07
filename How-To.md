@@ -220,6 +220,19 @@ optionally clipped to the region.  For instance,
 
 The interface should now load the boundary from the assets instead of the backend.
 
+### Reducing the size of geojson assets
+Some boundaries are very large and contain hundreds of thousands of coordinates, slowing down performance when the user tries to pan or zoom the map. Any boundary with a file size above 10 MB will probably contribute to slower performance in the frontend. The precompiled boundaries in the assets folder have had their size reduced to 70% of original using two methods:
+
+1. Run the `reduce_geojson.py` script in the `src/utils` directory to trim decimals to 5 or fewer places. For example:
+```
+python3 src/utils/reduce_geojson.py src/interface/src/assets/geojson/sierra_cascade_inyo/huc12.geojson \
+ src/interface/src/assets/geojson_reduced/sierra_cascade_inyo/huc12.geojson --decimal_places 5
+```
+
+2. Use the [Mapshaper](https://mapshaper.org/) tool to simplify the boundaries, reducing vertex count by 50% using Visvalingam / weighted area with "Prevent shape removal" checked.
+![image](https://user-images.githubusercontent.com/10444733/217333851-3b6cbd44-7ecc-459f-9118-96f881c06e20.png)
+
+
 ## Staging site
 
 Update the [Box Folder](https://app.box.com/folder/181749768038) with the boundaries you've loaded into the database.
