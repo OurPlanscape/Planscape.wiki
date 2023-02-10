@@ -258,6 +258,24 @@ PUT /plan/update_project {
 
 returns the ID of the updated project.
 
+## /planscape-backend/plan/delete_projects
+
+### Description
+
+Delete existing projects by ID.
+
+Returns the ID of the deleted projects, or an error if the user does not own all of the projects.
+
+### Usage
+
+```
+POST /plan/delete_projects { 
+  "project_ids": [1, 2]
+}
+```
+
+returns the IDs of the deleted projects.
+
 
 ## /planscape-backend/plan/create_project_area
 
