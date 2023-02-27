@@ -123,6 +123,11 @@ git remote add origin git@github.com:OurPlanscape/Planscape.git
 git clone git@github.com:OurPlanscape/Planscape.git
 ```
 
+Install PostreSQL
+```
+brew install postgresql
+```
+
 Next, download the Django libraries:
 ```
 cd Planscape/src/planscape/
