@@ -135,7 +135,9 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Finally, download the necessary Angular libraries:
+Finally, download the necessary Angular libraries. You may be required to install Node JS.
+Depending on your operating system you can find the exact steps
+[here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 ```
 cd ../interface
 npm install @angular/cli
