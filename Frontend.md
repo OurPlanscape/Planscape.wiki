@@ -11,7 +11,8 @@ The frontend uses Angular and TypeScript. Angular was chosen over other framewor
 
 The following libraries are utilized by Planscape frontend:
 
-* [Leaflet Geoman:](https://github.com/geoman-io/leaflet-geoman): An updated LeafletJS plugin for using interactive maps, drawing, and editing geometry layers.
+* [Leaflet Geoman:](https://github.com/geoman-io/leaflet-geoman) An updated LeafletJS plugin for using interactive maps, drawing, and editing geometry layers. Mostly used for the drawing capabilities because Leaflet.Draw hasn't been updated for years.
+* [Leaflet:](https://leafletjs.com/) Open source JS library for building web mapping applications.
 * [Leaflet Sync:](https://github.com/jieter/Leaflet.Sync) To sync the multiple maps in the explore map view.
 * [Turf JS:](https://turfjs.org/) For geospatial calculations 
 * [Shapefile JS:](https://github.com/calvinmetcalf/shapefile-js) For converting shapefile to geoJSON
