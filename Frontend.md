@@ -1,0 +1,30 @@
+# Infrastructure
+
+The frontend uses Angular and TypeScript. Angular was chosen over other frameworks like React and Flutter due to it being the more opinionated framework. 
+
+* [Angular](https://angular.io/): A TypeScript/JavaScript based web application platform 
+* [TypeScript](https://www.typescriptlang.org/): A typed super set of JavaScript 
+* [Angular Material Design](https://material.angular.io/): Angular pre-built UI components
+* [SASS](https://sass-lang.com/): CSS pre-processor 
+
+## Libraries
+
+The following libraries are utilized by Planscape frontend:
+
+* [Leaflet Geoman:](https://github.com/geoman-io/leaflet-geoman): An updated LeafletJS plugin for using interactive maps, drawing, and editing geometry layers.
+* [Leaflet Sync:](https://github.com/jieter/Leaflet.Sync) To sync the multiple maps in the explore map view.
+* [Turf JS:](https://turfjs.org/) For geospatial calculations 
+* [Shapefile JS:](https://github.com/calvinmetcalf/shapefile-js) For converting shapefile to geoJSON
+
+## Testing
+
+* [Karma](https://karma-runner.github.io/): Angular test runner 
+* [Jasmine](https://jasmine.github.io/): Behavior-driven development framework for testing JavaScript code
+
+## Project Structure
+
+# Getting Started
+
+# Design
+
+
