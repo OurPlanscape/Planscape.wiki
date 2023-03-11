@@ -25,10 +25,21 @@ instructions below show how to see type errors in VSCode.
 in GitHub.
 * Perform code reviews of GitHub pull requests using the github.com interface.
 
+# GitHub Account
+While not specifically required, it is recommended that you use an account that will
+persist (e.g. a personal account not related to any employer).
+
+You will need to ask a member of the
+[Planscape team](https://github.com/orgs/OurPlanscape/people) to be added to the
+group in order to make changes to the repository.
+
 # Development environment
 
 The instructions below have been developed using MacOS.  It should be straightforward
 to adapt them to other environments (Linux, Windows).
+
+During installation of packages you may be asked to modify directory permissions
+(e.g. sudo chmod ...).
 
 ## Install Python and GDAL
 
@@ -41,7 +52,7 @@ First you must install Python and GDAL.  On MacOS,
   echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/$USER/.profile
   ```
 
-* Install Python 3.10:
+* Install Python 3.10 (or later):
   ```
   brew reinstall python@3.10
   ```
@@ -120,12 +131,17 @@ To download the source code, run the following commands in your terminal window:
 cd env
 git init
 git remote add origin git@github.com:OurPlanscape/Planscape.git
-git clone git@github.com:OurPlanscape/Planscape.git
+git clone https://github.com/OurPlanscape/Planscape.git
 ```
 
-Install PostreSQL
+Install PostreSQL (at least version 14)
 ```
 brew install postgresql
+```
+
+Next, install R
+```
+brew install r
 ```
 
 Next, download the Django libraries:
@@ -134,6 +150,14 @@ cd Planscape/src/planscape/
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+Next, install npm
+```
+brew install npm
+```
+Note that if you are asked for PATH_TO_ENV, typically that's your home directory path,
+e.g. /home/$USER.
+
 
 Finally, download the necessary Angular libraries. You may be required to install Node JS.
 Depending on your operating system you can find the exact steps
@@ -179,7 +203,7 @@ Some additional setup steps:
 ## Set environment variables
 
 Django requires some secrets that we can't include in public source control, since anyone could use it to break the
-encryption on our DB.  To set these variables, create a Python config file
+encryption on our DB.  To set these variables, create a Python config file:
 ```
 src/planscape/planscape/.env
 ```
@@ -192,6 +216,14 @@ PLANSCAPE_DATABASE_HOST = ...
 PLANSCAPE_DATABASE_PASSWORD = ...
 ```
 Ask one of the current Planscape developers for these secrets.
+
+## Test run some tests
+
+From src/planscape, run:
+```
+python manage.py test -p "*test*.py"
+```
+This should end in "OK"
 
 ## Test run the application
 
@@ -215,6 +247,18 @@ In another shell, start the Angular frontend from the ```src/interface``` direct
 ```
 npm install
 ng serve --open
+```
+
+You may need to install ng and angular-cli in order to run the frontend:
+```
+brew install ng
+brew install angular-cli
+```
+
+Note that npm install may reveal some package vulnerabilities.  It is recommended
+that you fix at least those packages that won't break:
+```
+npm audit fix
 ```
 
 The output should look something like
