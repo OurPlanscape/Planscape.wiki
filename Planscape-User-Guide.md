@@ -66,7 +66,7 @@ The autosave option saves the following information:
 ### Registering as a User
 By default, you are logged in as a Guest user in the tool. As a guest user, you can view and explore the options in the tool. When you attempt to create a plan, the tool requires you to register as a user. Only registered users can create and save a plan in the system.
 
-## Working with Planescape
+## Working with Planscape
 The MVP version of Planscape is built for the Sierra Nevada region. Click on the Sierra Nevada region to launch the Maps. 
 
 ### Maps
