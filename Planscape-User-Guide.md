@@ -78,7 +78,7 @@ _Figure 1:_ Map views
 
 Map controls are available on the map themselves or underneath the options. Ability to change the base map, and boundary layers. You can access Map controls on the maps or underneath the controls.
 
-#### Base Maps
+#### Basemaps
 The default option displays Roads. Select one of the other options to change the view.
 
 #### Boundaries
@@ -88,7 +88,6 @@ The boundary layers are the predefined boundaries based on the data Planscape re
 You can view existing projects in the CalMapper tool. When you are in the recent treatment areas, you can view a pop-up card that shows details of the project.
 
 *Note:* This option changes after MVP.
-
 
 _**Caution:** From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns**, along with **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the map._
 
