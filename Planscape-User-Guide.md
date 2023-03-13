@@ -63,7 +63,7 @@ The autosave option saves the following information:
 
 *Note:* The Plan Collaborator option is not ready in MVP. The options to make the plan public or share the plan with other collaborators will be included in the post MVP launch version.
 
-### Registering as a user
+### Registering as a User
 By default, you are logged in as a Guest user in the tool. As a guest user, you can view and explore the options in the tool. When you attempt to create a plan, the tool requires you to register as a user. Only registered users can create and save a plan in the system.
 
 ## Working with Planescape
@@ -78,7 +78,7 @@ _Figure 1:_ Map views
 
 Map controls are available on the map themselves or underneath the options. Ability to change the base map, and boundary layers. You can access Map controls on the maps or underneath the controls.
 
-#### Base maps
+#### Base Maps
 The default option displays Roads. Select one of the other options to change the view.
 
 #### Boundaries
@@ -116,7 +116,7 @@ The other options on the Map screen such as **Disturbances**, **HVRAs**, **Land 
 ### Plans
 From your region’s Maps view, you can create or upload a Plan. The plan you have created is also referred to as the Planning Area.
 
-#### Creating a plan
+#### Creating a Plan
 1. Select a map from the Mapview and click **Create Plan > Draw an area**.
    
 2. Click on the Map. See tooltip guidance to draw lines and click **Finish** to finish the drawing.
@@ -129,7 +129,7 @@ From your region’s Maps view, you can create or upload a Plan. The plan you ha
 
 Your plan is saved in the system. You can now configure options for a fire treatment and create a treatment scenario.
 
-#### Updating a plan
+#### Updating a Plan
 TBD
 
 ### Configurations
@@ -148,15 +148,15 @@ When you are in the Pillar selection, if you want to view how the map reflects y
 
 _Figure 2:_ Select priorities map view
 
-#### Select constraints
+#### Select Constraints
 You need to set at least one of the constraints to create a configuration.
 *   **Budget**:  A cost input is required. This is the estimated cost of treatment per acre. This helps to calculate a cost range for the whole plan based on acres treated.
 *   **Other Constraints**
 
-#### Identifying project areas
+#### Identifying Project Areas
 Planscape can identify a project area based on the defined configuration or you can upload a predefined project area by uploading shape files.
 
-#### Generating scenarios
+#### Generating Scenarios
 You can use Adjusting weights to define the relative priority or importance of your project and then generate scenarios based on that.
 
 ### Scenarios
