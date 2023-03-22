@@ -27,7 +27,7 @@ The following libraries are utilized by Planscape frontend:
 # Getting Started
 ## Installing Angular
 
-Please follow these [steps](https://angular.io/guide/setup-local)
+Either instructions at [Development Getting Started](https://github.com/OurPlanscape/Planscape/wiki/Development-getting-started#test-run-the-application) or alternatively follow these [steps](https://angular.io/guide/setup-local) to setup Angular.
 
 Install with npm package manager from a terminal window
 
