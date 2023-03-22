@@ -51,7 +51,7 @@ To run unit tests, run:
   ng test
   ```
 
-"f" can be appended to any describe block ("fdescribe") to focus on specific tests.
+"f" can be appended to any describe block ("fdescribe") to focus on specific tests when running the tests.
 
 
 # Design (as of 3/22/23)
@@ -60,6 +60,6 @@ To run unit tests, run:
 
 ## Services
 
-An Angular service broadly encompasses any value, function, or feature that the app needs. Our services make calls to the backend, stores state of the application (such as the current user, which region is selected, and which plan is currently being viewed), and shares data between components. The frontend communicates with the backend using the [Backend APIs](https://github.com/OurPlanscape/Planscape/wiki/Backend-API). These methods live in the the services (../Planscape/src/interface/src/app/services) 
+An Angular service broadly encompasses any value, function, or feature that the app needs. Our services make calls to the backend, store state of the application (such as the current user, which region is selected, and which plan is currently being viewed), and share data between components. The frontend communicates with the backend using the [Backend APIs](https://github.com/OurPlanscape/Planscape/wiki/Backend-API). These methods live in the the services (../Planscape/src/interface/src/app/services) 
 
 ## Modules
