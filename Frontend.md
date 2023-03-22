@@ -25,6 +25,34 @@ The following libraries are utilized by Planscape frontend:
 ## Project Structure
 
 # Getting Started
+## Installing Angular
+
+Please follow these [steps](https://angular.io/guide/setup-local)
+
+Install with npm package manager from a terminal window
+
+  ```
+  npm install -g @angular/cli
+  ```
+
+## Development
+
+To build and serve the app on localhost:4200, rebuilding on file changes:
+
+  ```
+  ng serve
+  ```
+
+## Testing
+
+To run unit tests, run:
+
+  ```
+  ng test
+  ```
+
+You can append "f" to any describe block ("fdescribe") to focus on specific tests.
+
 
 # Design
 
