@@ -115,6 +115,48 @@ In a terminal window,
   alias startdev="source env/bin/activate"
   ```
 
+## Set up Service Software
+Before you can do something with the software, you'll want to install Postgres and R.
+
+### Install PostgreSQL (at least version 14)
+```
+brew install postgresql
+```
+
+### Install R
+You'll want R, but you also need to install a bunch of prerequisite libraries through brew:
+```
+brew install libgit2
+brew install harfbuzz
+brew install fribidi
+brew install udunits
+brew install r
+```
+
+After you have installed R, run r and install more libraries.  There are plenty of R mirrors around the world; choose one close to you.
+```
+% r
+> install.packages("dplyr")
+> install.packages("textshaping")
+> install.packages("stringi")
+> install.packages("ggenwscale")
+> install.packages("udunits")
+> install.packages("sf")
+> install.packages("ragg")
+> install.packages("pkgdown")
+> install.packages("devtools")
+```
+
+Warning: devtools is enormous.  Get a cup of coffee when you do this.  You may encounter other missing
+libraries, and so be ready to install those and re-install devtools.  After installing devtools, go back to r
+and install the forsys libraries:
+
+```
+% r
+> devtools::install_github("forsys-sp/forsysr")
+> devtools::install_github("forsys-sp/patchmax")
+```
+
 ## Download the source code
 
 The Planscape source code is stored in GitHub, which provides support for code reviews,
@@ -126,6 +168,24 @@ that is a member of the [OurPlanscape](https://github.com/OurPlanscape) organiza
 If you don't already have a GitHub account, please create one and ask own of the owners
 of the GitHub repository to add you to the organization.
 
+Our repository requires that you connect via SSH rather than https.  You can download code via https but without SSH you won't be able to merge changes in.
+
+### Install SSH Key (possibly optional)
+
+Use the email address you used for your github account:
+```
+ssh-keygen -t ed25519 -C "your_email@your_domain.com"
+```
+You can ignore any fancy ASCII artwork that shows up in your terminal.
+
+Follow the [Github instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+on how to apply the public key you just generated into your github account.
+
+For more info, Github's full docs on installing SSH keys can be found
+[here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+
+### Get the source code
+
 To download the source code, run the following commands in your terminal window:
 ```
 cd env
@@ -134,34 +194,31 @@ git remote add origin git@github.com:OurPlanscape/Planscape.git
 git clone https://github.com/OurPlanscape/Planscape.git
 ```
 
-Install PostreSQL (at least version 14)
-```
-brew install postgresql
-```
+If you intend on making modifications, see instructions on how to make your own branch.
 
-Next, install R
-```
-brew install r
-```
+## Install More Planscape-specific Libraries
 
-Next, download the Django libraries:
+### Download the Django libraries:
 ```
 cd Planscape/src/planscape/
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Next, install npm
+### Install Frontend Libraries and Services
+ng is Angular, while npm is a tool to manage javascript libraries (including more Angular code).
+
 ```
 brew install npm
+brew install ng
 ```
 Note that if you are asked for PATH_TO_ENV, typically that's your home directory path,
 e.g. /home/$USER.
 
-
 Finally, download the necessary Angular libraries. You may be required to install Node JS.
 Depending on your operating system you can find the exact steps
 [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+
 ```
 cd ../interface
 npm install @angular/cli
@@ -247,12 +304,6 @@ In another shell, start the Angular frontend from the ```src/interface``` direct
 ```
 npm install
 ng serve --open
-```
-
-You may need to install ng and angular-cli in order to run the frontend:
-```
-brew install ng
-brew install angular-cli
 ```
 
 Note that npm install may reveal some package vulnerabilities.  It is recommended
