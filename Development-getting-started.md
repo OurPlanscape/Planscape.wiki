@@ -139,7 +139,7 @@ After you have installed R, run r and install more libraries.  There are plenty 
 > install.packages("dplyr")
 > install.packages("textshaping")
 > install.packages("stringi")
-> install.packages("ggenwscale")
+> install.packages("ggnewscale")
 > install.packages("udunits")
 > install.packages("sf")
 > install.packages("ragg")
