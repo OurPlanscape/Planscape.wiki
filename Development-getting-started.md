@@ -140,7 +140,7 @@ After you have installed R, run r and install more libraries.  There are plenty 
 > install.packages("textshaping")
 > install.packages("stringi")
 > install.packages("ggnewscale")
-> install.packages("udunits")
+> install.packages("udunits2")
 > install.packages("sf")
 > install.packages("ragg")
 > install.packages("pkgdown")
@@ -206,22 +206,22 @@ pip install -r requirements.txt
 ```
 
 ### Install Frontend Libraries and Services
-ng is Angular, while npm is a tool to manage javascript libraries (including more Angular code).
+npm is a tool to manage javascript libraries (including more Angular code).
 
 ```
 brew install npm
-brew install ng
+
 ```
 Note that if you are asked for PATH_TO_ENV, typically that's your home directory path,
 e.g. /home/$USER.
 
-Finally, download the necessary Angular libraries. You may be required to install Node JS.
+Finally, download the necessary Angular libraries (which includes ng). You may be required to install Node JS.
 Depending on your operating system you can find the exact steps
 [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 
 ```
 cd ../interface
-npm install @angular/cli
+npm install -g @angular/cli
 ```
 
 ## Install VSCode (optional)
