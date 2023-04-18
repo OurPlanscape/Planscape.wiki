@@ -58,7 +58,7 @@ git remote set-url origin git@github.com:OurPlanscape/Planscape.git
 ```
 
 ### Using the github pull tool
-Go [here](https://github.com/OurPlanscape/Planscape/pulls) and click the big green button in the upper-right.
+Go [here](https://github.com/OurPlanscape/Planscape/pulls) and click the big green button in the upper-right to create a pull request.
 
 Note that this will bring up a reference to PatManley/Planscape.  Change the option to OurPlanscape/Planscape:
 ![5f8sUpF4WFxZhCJ](https://user-images.githubusercontent.com/125416076/228688772-29497ded-6b12-4e5f-8505-a9118ac5ee06.png)
