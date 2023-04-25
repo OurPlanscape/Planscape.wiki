@@ -259,6 +259,7 @@ Some additional setup steps:
 
 ## Set environment variables
 
+### Backend
 Django requires some secrets that we can't include in public source control, since anyone could use it to break the
 encryption on our DB.  To set these variables, create a Python config file:
 ```
@@ -273,6 +274,33 @@ PLANSCAPE_DATABASE_HOST = ...
 PLANSCAPE_DATABASE_PASSWORD = ...
 ```
 Ask one of the current Planscape developers for these secrets.
+
+### Frontend
+The angular code reads two kinds of files that can contain settings that are specific to the environment or development box.
+1. features.json
+The features.json file (found in src/interface/src/app/features) contains feature flags, which can be used to show or hide certain features in the UI.
+1. environment[.prod].ts
+The environment.ts file (or environment.prod.ts file), found in src/interface/src/environments/, contains server-side settings for the frontend (such as a Google Analytics ID).  You can edit your files such as:
+
+#### features.json sample
+```
+{
+  "login": true,
+  "unlaunched_layers": true,
+  "top_percent_slider":true,
+  "testFalseFeature": false,
+  "testTrueFeature": true
+}
+```
+
+#### environment.ts
+```
+export const environment = {
+  production: false,
+  backend_endpoint: 'http://localhost:8000/planscape-backend',
+  google_analytics_id: '' // Replace with actual ID.
+};
+```
 
 ## Test run some tests
 
