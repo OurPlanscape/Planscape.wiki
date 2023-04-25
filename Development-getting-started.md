@@ -293,7 +293,7 @@ The environment.ts file (or environment.prod.ts file), found in src/interface/sr
 }
 ```
 
-#### environment.ts
+#### environment.ts example
 ```
 export const environment = {
   production: false,
