@@ -191,7 +191,7 @@ To download the source code, run the following commands in your terminal window:
 cd env
 git init
 git remote add origin git@github.com:OurPlanscape/Planscape.git
-git clone https://github.com/OurPlanscape/Planscape.git
+git clone ssh://git@github.com/OurPlanscape/Planscape.git
 ```
 
 If you intend on making modifications, see instructions on how to make your own branch.
