@@ -278,18 +278,21 @@ Ask one of the current Planscape developers for these secrets.
 ### Frontend
 The angular code reads two kinds of files that can contain settings that are specific to the environment or development box.
 1. features.json
-The features.json file (found in src/interface/src/app/features) contains feature flags, which can be used to show or hide certain features in the UI.
+The features.json file (located in src/interface/src/app/features) contains feature flags, which can be used to show or hide certain features in the UI.  **You must add a features.json file for angular to behave correctly.**
+You can find more details in the [features.json readme](https://github.com/OurPlanscape/Planscape/blob/main/src/interface/src/app/features/README.md).
 1. environment[.prod].ts
 The environment.ts file (or environment.prod.ts file), found in src/interface/src/environments/, contains server-side settings for the frontend (such as a Google Analytics ID).  You can edit your files such as:
 
 #### features.json sample
+Add this to src/interface/src/app/features if you don't have it yet.
 ```
 {
   "login": true,
-  "unlaunched_layers": true,
-  "top_percent_slider":true,
+  "show_socal": false,
   "testFalseFeature": false,
-  "testTrueFeature": true
+  "testTrueFeature": true,
+  "unlaunched_layers": false,
+  "top_percent_slider": true,
 }
 ```
 
