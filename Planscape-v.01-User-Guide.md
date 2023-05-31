@@ -106,21 +106,14 @@ The map gives you the flexibility to choose three different map views. You can c
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
+![Fig2-TwoMapView](https://github.com/OurPlanscape/Planscape/assets/122407377/0a47f745-2555-42ad-adbf-4f85bb198a27)
 
 Figure 1: Two maps view
 
 
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-
-![alt_text](images/image3.png "image_tooltip")
-
+![Fig3-4MapView](https://github.com/OurPlanscape/Planscape/assets/122407377/8712b491-727f-4456-8a2f-dd3e18e7b782)
 
 Figure 2: Four maps showing four different perspectives for same area
 
