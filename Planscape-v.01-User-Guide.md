@@ -92,7 +92,7 @@ Share your feedback with us. Let us know what you want to see, what you liked, a
 ![Fig1-Feedback](https://github.com/OurPlanscape/Planscape/assets/125416076/afb524e2-6da9-426d-b59a-9dc20b1d1b77)
 
 
-Figure 3: Feedback option
+Figure 1: Feedback option
 
 
 ## Exploring Maps
@@ -108,14 +108,14 @@ The map gives you the flexibility to choose three different map views. You can c
 
 ![Fig2-TwoMapView](https://github.com/OurPlanscape/Planscape/assets/122407377/0a47f745-2555-42ad-adbf-4f85bb198a27)
 
-Figure 1: Two maps view
+Figure 2: Two maps view
 
 
 
 
 ![Fig3-4MapView](https://github.com/OurPlanscape/Planscape/assets/122407377/8712b491-727f-4456-8a2f-dd3e18e7b782)
 
-Figure 2: Four maps showing four different perspectives for same area
+Figure 3: Four maps showing four different perspectives for same area
 
 When you are looking at a specific area in the map, you can: 
 
