@@ -89,6 +89,7 @@ You can share your feedback on the tool with us.
 
 Share your feedback with us. Let us know what you want to see, what you liked, and what you don’t like about Planscape. We will do our best to incorporate features based on your feedback.
 
+![Fig1-Feedback](https://github.com/OurPlanscape/Planscape/assets/125416076/afb524e2-6da9-426d-b59a-9dc20b1d1b77)
 
     
 
