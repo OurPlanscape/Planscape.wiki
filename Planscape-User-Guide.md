@@ -18,7 +18,7 @@
 # 
 
 
-# Planscape User Guide for Early Release Version
+# Planscape User Guide
 
 
 ## Product Overview
