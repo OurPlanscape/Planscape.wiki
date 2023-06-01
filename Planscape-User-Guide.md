@@ -129,7 +129,7 @@ When you are looking at a specific area in the map, you can:
 ---
 
 
-    **Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
+**Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
 
 
 ---
@@ -145,13 +145,13 @@ Using the map controls on the left pane, you can change the base map and boundar
 ---
 
 
-    **Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with  **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
+**Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with  **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
 
 
 ---
 
 * **Recent Treatment Areas** - You can view existing recent treatment projects. For the Planscape preview, this data is sourced from CalMapper. When you are in the recent treatment areas, you can view a pop-up card that shows details of the project if they are populated in the database. This data will be replaced by data from the [Interagency Tracking System](https://wildfiretaskforce.org/forest-wildland-stewardship-interagency-tracking-system/) that was publicly released at the May 2023 Task Force meeting.
-* **Current Condition (Raw) **- The data ranges for these options are in different data units, available at Raw levels. These can only be viewed at the individual metric level.  The overall Current Condition data is represented based on data from 2021, organized by each Pillar of Resilience. You can click Current Conditions to view the data.
+* **Current Condition (Raw)** - The data ranges for these options are in different data units, available at Raw levels. These can only be viewed at the individual metric level.  The overall Current Condition data is represented based on data from 2021, organized by each Pillar of Resilience. You can click Current Conditions to view the data.
     * The map legend shows the color range and data units.
     * The icon layers provide more information into the data provider & source. You can click learn more to view the [data dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) of the data you are looking at. It gives how the data was collected and what the data you are viewing means.
 * **Current Condition (Normalized)** - After the data is normalized, Planscape can aggregate the data. 
