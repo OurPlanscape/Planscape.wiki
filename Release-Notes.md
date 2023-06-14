@@ -9,7 +9,13 @@
    </td>
   </tr>
   <tr>
-   <td>2023.05.31
+   <td>23.06.14
+   </td>
+   <td>Minor updates to metric names.
+   </td>
+  </tr>
+  <tr>
+   <td>23.05.31
    </td>
    <td>This is an early limited preview release of Planscape for you to explore the maps for Sierra Nevada and share feedback.
    </td>
@@ -24,7 +30,7 @@ Planscape is a wildfire resilience planning support and collaboration tool that 
 
 Planscape is intended to provide a holistic view of fire resilience information using the best available scientific data along with climate change modeling. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
 
-This 2023.05.31 early release version gives you an opportunity to review the user interface and explore data sets on maps. In this preview version, you can view and explore fire resilience status for the Sierra Nevada region.
+This early release version gives you an opportunity to review the user interface and explore data sets on maps. In this preview version, you can view and explore fire resilience status for the Sierra Nevada region.
 
 
 ## Features
@@ -43,9 +49,6 @@ This early release version of Planscape is tested on most recent versions of Goo
 ### Recommended Devices
 
 Planscape is optimized for desktop. It is not advised to use this tool on tablets. Also, Planscape is not intended to be used on smartphones.
-
-
-## 
 
 
 ## Known Issues 
@@ -77,7 +80,7 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
    </td>
   </tr>
   <tr>
-   <td>Some boundaries may extend beyond the region. This is an expected behavious in this version.
+   <td>Some boundaries may extend beyond the region. This is an expected behavior in this version.
    </td>
    <td>No workaround.
    </td>
