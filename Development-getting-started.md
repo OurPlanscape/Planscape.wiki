@@ -56,6 +56,7 @@ First you must install Python and GDAL.  On MacOS,
   ```
   brew reinstall python@3.10
   ```
+Please read the install output carefully since most of the installs are dependent on python 3.10+.  You can check to see if it installed properly in /usr/local/bin/.
 
 * Install GDAL (necessary for processing raster GIS data):
   ```
@@ -197,6 +198,14 @@ git clone ssh://git@github.com/OurPlanscape/Planscape.git
 If you intend on making modifications, see instructions on how to make your own branch.
 
 ## Install More Planscape-specific Libraries
+
+### Install pip
+If you do not have pip installed, this will fail:
+```
+pip --version
+```
+In that case, you will need to install pip.  For macOS, you will have to "bootstrap" pip; instructions
+can be found [here](https://www.geeksforgeeks.org/how-to-install-pip-in-macos/).
 
 ### Download the Django libraries:
 ```
