@@ -266,6 +266,9 @@ Some additional setup steps:
 1. In VS Code, install the Python and Pylance extensions (⇧⌘X).
 
 
+Helpful tip: VS Code also has useful linter extensions that can be installed for [Typescript](https://code.visualstudio.com/docs/languages/typescript#_linters) files and a built-in formatter for [JSON ](https://code.visualstudio.com/docs/languages/json#_formatting) files.
+
+
 ## Set environment variables
 
 ### Backend
