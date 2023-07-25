@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+   <td>23.07.25
+   </td>
+   <td>Added Southern California and UI enhancements.
+   </td>
+  </tr>
+  <tr>
    <td>23.06.14
    </td>
    <td>Minor updates to metric names.
@@ -30,12 +36,24 @@ Planscape is a wildfire resilience planning support and collaboration tool that 
 
 Planscape is intended to provide a holistic view of fire resilience information using the best available scientific data along with climate change modeling. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
 
-This early release version gives you an opportunity to review the user interface and explore data sets on maps. In this preview version, you can view and explore fire resilience status for the Sierra Nevada region.
+This 23.07.24 release version gives you an opportunity to view and explore fire resilience map data for the Sierra Nevada and Southern California regions.
+
+
+## What’s new?
+
+Pleanscape release 23.07.25 includes the following new changes:
+
+
+
+* Adds the ability to explore Southern California map data
+* Brings new map legend view added to each map when you choose a map dataset
+* Removes translated and future climate stability data from the tool
+* Updates transparency slider to reflect changes in all maps
 
 
 ## Features
 
-Explore and view maps for the Sierra Nevada region.
+Explore and view maps for the Sierra Nevada and Southern California regions.
 
 
 ## System Requirements
@@ -74,13 +92,7 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
    </td>
   </tr>
   <tr>
-   <td>The scale bar may not include enough details for  normalized data.
-   </td>
-   <td>See <a href="https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf">data dictionary</a> for more detail on how each layer was normalized. See Planscape.org science/data page for description of how future conditions were derived.
-   </td>
-  </tr>
-  <tr>
-   <td>Some boundaries may extend beyond the region. This is an expected behavior in this version.
+   <td>Some boundaries may extend beyond the region. This is an expected behavious in this version.
    </td>
    <td>No workaround.
    </td>
@@ -102,12 +114,11 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
 
 ## What’s coming?
 
-SoCal Raw data from RRK will be available to explore in the next release. 
+Central Coast Raw data from RRK will be available to explore in the next release. 
 
-Upcoming future releases will include both Raw and Normalized data for the following regions:
+Future releases will include both Raw and Normalized data for the following regions:
 
 
 
-* Southern California
 * Central Coast
 * Northern California
