@@ -92,8 +92,7 @@ Share your feedback with us. Let us know what you want to see, what you liked, a
 
 
 
-
-    Figure 1: Feedback option
+Figure 1: Feedback option
 
 
 ## Exploring Maps
@@ -107,20 +106,13 @@ The map gives you the flexibility to choose three different map views. You can c
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
+![July-23-2map view](https://github.com/OurPlanscape/Planscape/assets/122407377/29cb35a9-7040-4c10-92c9-d16d28c1d03a)
 
 
 Figure 2: Two maps view
 
 
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
+![July-23-4map view](https://github.com/OurPlanscape/Planscape/assets/122407377/f69145c4-a3e8-4b75-8714-886a71147106)
 
 
 Figure 3: Four maps showing four different perspectives for same area
