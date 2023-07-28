@@ -41,7 +41,7 @@ This 23.07.24 release version gives you an opportunity to view and explore fire 
 
 ## What’s new?
 
-Pleanscape release 23.07.25 includes the following new changes:
+Planscape release 23.07.25 includes the following new changes:
 
 
 
