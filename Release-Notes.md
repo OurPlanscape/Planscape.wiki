@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+   <td>23.08.08
+   </td>
+   <td>Added Central Coast.
+   </td>
+  </tr>
+  <tr>
    <td>23.07.25
    </td>
    <td>Added Southern California and UI enhancements.
@@ -36,24 +42,24 @@ Planscape is a wildfire resilience planning support and collaboration tool that 
 
 Planscape is intended to provide a holistic view of fire resilience information using the best available scientific data along with climate change modeling. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
 
-This 23.07.24 release version gives you an opportunity to view and explore fire resilience map data for the Sierra Nevada and Southern California regions.
+Version 23.08.08 gives you an opportunity to view and explore fire resilience map data for the Sierra Nevada, Southern California, and Central Coast regions.
 
 
 ## What’s new?
 
-Planscape release 23.07.25 includes the following new changes:
+Pleanscape release 23.08.07 includes the following new changes:
 
 
 
-* Adds the ability to explore Southern California map data
-* Brings new map legend view added to each map when you choose a map dataset
-* Removes translated and future climate stability data from the tool
-* Updates transparency slider to reflect changes in all maps
+* Adds the ability to explore Central Coast map data
+* Numeric metrics’ unit names now appear in map legends.
+* An issue with the region selection dropdown tool on Microsoft Edge on Windows and Linux was fixed.
+* Choosing a 1- or 2- map view will persist on your browser for the next time you visit Planscape.
 
 
 ## Features
 
-Explore and view maps for the Sierra Nevada and Southern California regions.
+Explore and view maps for the Sierra Nevada, Southern California, and Central Coast regions.
 
 
 ## System Requirements
@@ -114,11 +120,6 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
 
 ## What’s coming?
 
-Central Coast Raw data from RRK will be available to explore in the next release. 
+We are currently busy working in our next major milestone around planning recommendations.  Stay tuned!
 
-Future releases will include both Raw and Normalized data for the following regions:
-
-
-
-* Central Coast
-* Northern California
+Future releases will include Normalized data for all regions.
