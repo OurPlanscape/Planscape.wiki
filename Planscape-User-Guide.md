@@ -2,13 +2,13 @@
   <tr>
    <td><strong>Revision</strong>
    </td>
-   <td><strong>1.2</strong>
+   <td><strong>1.3</strong>
    </td>
   </tr>
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>July 25, 2023</strong>
+   <td><strong>August, 2023</strong>
    </td>
   </tr>
 </table>
@@ -30,7 +30,7 @@ Planscape is intended to provide a holistic view of fire resilience information 
 
 ## Introduction
 
-The 23.07.25 version of Planscape gives you an opportunity to explore data sets on maps for the Sierra Nevada and Southern California regions. Planscape features Raw data for both the regions to visualize the maps.
+The 23.08.08 version of Planscape gives you an opportunity to explore data sets on maps for the Sierra Nevada, Southern California, and Central Coast regions. Planscape features Raw data for both the regions to visualize the maps.
 
 
 ### Pillars of Resilience
@@ -59,7 +59,7 @@ To learn more, see [Framework For Resilience Tahoe-Central Sierra Initiative](ht
 
 Planscape uses these RRK data layers to visualize map views based on the options you choose. 
 
-To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) or [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) Regional Resource Kit.
+To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/),[Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
 
 
 ## Users
@@ -86,7 +86,7 @@ You can share your feedback on the tool with us.
 ## Feedback
 
 Share your feedback with us. Let us know what you want to see, what you liked, and what you don’t like about Planscape. We will do our best to incorporate features based on your feedback.
-
+   
 
 ![feedback](https://github.com/OurPlanscape/Planscape/assets/122407377/899dae76-1f25-462c-8e90-4afec9741d12)
 
@@ -110,6 +110,7 @@ The map gives you the flexibility to choose three different map views. You can c
 
 
 Figure 2: Two maps view
+
 
 
 ![July-23-4map view](https://github.com/OurPlanscape/Planscape/assets/122407377/f69145c4-a3e8-4b75-8714-886a71147106)
@@ -177,3 +178,4 @@ If the map is slow to load, use one of the following two recommended options to 
 Numeric data per pixel that describe ecological status, constrained to a range of possible values.
 
 **Example**: Number of large trees, with 0 as the minimum and 100 as the maximum.
+
