@@ -123,6 +123,18 @@ Before you can do something with the software, you'll want to install Postgres a
 ```
 brew install postgresql
 ```
+Note: you might need to provide the version number when installing: 
+```
+brew install postgresql@15
+```
+
+You will also need to install PostGIS if you installed postgresql via homebrew.
+```
+brew install postgis
+```
+
+Alternatively you can install postgresql from [postgresapp](https://postgresapp.com/downloads.html) which already includes PostGIS.
+
 
 ### Install R
 You'll want R, but you also need to install a bunch of prerequisite libraries through brew:
@@ -273,7 +285,7 @@ Helpful tip: VS Code also has useful linter extensions that can be installed for
 
 ### Backend
 Django requires some secrets that we can't include in public source control, since anyone could use it to break the
-encryption on our DB.  To set these variables, create a Python config file:
+encryption on our DB. To set these variables, copy the `.env-sample` and name it `.env` to create a Python config file:
 ```
 src/planscape/planscape/.env
 ```
