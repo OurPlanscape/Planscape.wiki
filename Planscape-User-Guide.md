@@ -64,7 +64,7 @@ To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-r
 
 ## Users
 
-Planscape considers everyone as guest users and does not require you to log in. As guest users you can access and explore the tool. Exploring the tools provides you the ability to preview basic functionalities that include: \
+Planscape considers everyone as guest users and does not require you to log in. As guest users you can access and explore the tool. Exploring the tools provides you the ability to preview basic functionalities that include:
  
 
 
