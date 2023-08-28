@@ -129,7 +129,7 @@ When you are looking at a specific area in the map, you can:
 ---
 
 
-    **Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
+**Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
 
 
 ---
@@ -144,9 +144,7 @@ Using the map controls on the left pane, you can change the base map and boundar
 
 ---
 
-
-    **Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with  **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
-
+**Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with  **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
 
 ---
 
