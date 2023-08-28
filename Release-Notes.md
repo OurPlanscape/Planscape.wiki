@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+   <td>23.08.28
+   </td>
+   <td>Updated UI term for Current Conditions to Regional Resource Kit Data.
+   </td>
+  </tr>
+  <tr>
    <td>23.08.08
    </td>
    <td>Added Central Coast.
@@ -42,19 +48,14 @@ Planscape is a wildfire resilience planning support and collaboration tool that 
 
 Planscape is intended to provide a holistic view of fire resilience information using the best available scientific data along with climate change modeling. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
 
-Version 23.08.08 gives you an opportunity to view and explore fire resilience map data for the Sierra Nevada, Southern California, and Central Coast regions.
-
 
 ## What’s new?
 
-Pleanscape release 23.08.07 includes the following new changes:
+Planscape release 23.08.28 includes the following new changes:
 
 
 
-* Adds the ability to explore Central Coast map data
-* Numeric metrics’ unit names now appear in map legends.
-* An issue with the region selection dropdown tool on Microsoft Edge on Windows and Linux was fixed.
-* Choosing a 1- or 2- map view will persist on your browser for the next time you visit Planscape.
+* The label for Current Conditions (Raw) is changed to Regional Resource Kit Data to remove data source ambiguity in the tool.
 
 
 ## Features
@@ -98,7 +99,7 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
    </td>
   </tr>
   <tr>
-   <td>Some boundaries may extend beyond the region. This is an expected behavious in this version.
+   <td>Some boundaries may extend beyond the region. This is an expected behavior in this version.
    </td>
    <td>No workaround.
    </td>
