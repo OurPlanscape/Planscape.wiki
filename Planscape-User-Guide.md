@@ -2,13 +2,13 @@
   <tr>
    <td><strong>Revision</strong>
    </td>
-   <td><strong>1.3</strong>
+   <td><strong>1.4</strong>
    </td>
   </tr>
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>August, 2023</strong>
+   <td><strong>August 28, 2023</strong>
    </td>
   </tr>
 </table>
@@ -30,7 +30,7 @@ Planscape is intended to provide a holistic view of fire resilience information 
 
 ## Introduction
 
-The 23.08.08 version of Planscape gives you an opportunity to explore data sets on maps for the Sierra Nevada, Southern California, and Central Coast regions. Planscape features Raw data for both the regions to visualize the maps.
+The 23.07.25 version of Planscape gives you an opportunity to explore data sets on maps for the Sierra Nevada and Southern California regions. Planscape features Raw data for both the regions to visualize the maps.
 
 
 ### Pillars of Resilience
@@ -59,12 +59,12 @@ To learn more, see [Framework For Resilience Tahoe-Central Sierra Initiative](ht
 
 Planscape uses these RRK data layers to visualize map views based on the options you choose. 
 
-To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/),[Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
+To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) or [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) Regional Resource Kit.
 
 
 ## Users
 
-Planscape considers everyone as guest users and does not require you to log in. As guest users you can access and explore the tool. Exploring the tools provides you the ability to preview basic functionalities that include:
+Planscape considers everyone as guest users and does not require you to log in. As guest users you can access and explore the tool. Exploring the tools provides you the ability to preview basic functionalities that include: \
  
 
 
@@ -86,13 +86,16 @@ You can share your feedback on the tool with us.
 ## Feedback
 
 Share your feedback with us. Let us know what you want to see, what you liked, and what you don’t like about Planscape. We will do our best to incorporate features based on your feedback.
-   
-
-![feedback](https://github.com/OurPlanscape/Planscape/assets/122407377/899dae76-1f25-462c-8e90-4afec9741d12)
 
 
+    
+![July-23-feedback](https://github.com/OurPlanscape/Planscape/assets/122407377/135d2591-210e-448b-92e6-2ec9d248fbec)
 
-Figure 1: Feedback option
+![alt_text](images/image1.png "image_tooltip")
+
+
+
+    Figure 1: Feedback option
 
 
 ## Exploring Maps
@@ -105,15 +108,18 @@ You can use the options on the left pane to visualize different boundaries and d
 The map gives you the flexibility to choose three different map views. You can choose to display a 1-, 2- or 4-map view on the screen by selecting one of the Map Views options.
 
 
+![Twomapsview](https://github.com/OurPlanscape/Planscape/assets/122407377/80ad71bf-77d1-4965-9289-45d9f98fda95)
 
-![July-23-2map view](https://github.com/OurPlanscape/Planscape/assets/122407377/29cb35a9-7040-4c10-92c9-d16d28c1d03a)
+![alt_text](images/image2.png "image_tooltip")
 
 
 Figure 2: Two maps view
 
 
 
-![July-23-4map view](https://github.com/OurPlanscape/Planscape/assets/122407377/f69145c4-a3e8-4b75-8714-886a71147106)
+![Fourmapsview](https://github.com/OurPlanscape/Planscape/assets/122407377/448db4b2-e17d-4d1a-8b71-52501727532a)
+
+![alt_text](images/image3.png "image_tooltip")
 
 
 Figure 3: Four maps showing four different perspectives for same area
@@ -154,7 +160,7 @@ Using the map controls on the left pane, you can change the base map and boundar
 ---
 
 * **Recent Treatment Areas** - You can view existing recent treatment projects. For the Planscape preview, this data is sourced from CalMapper. When you are in the recent treatment areas, you can view a pop-up card that shows details of the project if they are populated in the database. This data will be replaced by data from the [Interagency Tracking System](https://wildfiretaskforce.org/forest-wildland-stewardship-interagency-tracking-system/) that was publicly released at the May 2023 Task Force meeting.
-* **Current Condition (Raw) **- The data ranges for these options are in different data units, available at Raw levels. These can only be viewed at the individual metric level.  The overall Current Condition data is represented based on data from 2021, organized by each Pillar of Resilience. You can click Current Conditions to view the data.
+* **Regional Resource Kit Data **- The data ranges for these options are in different data units, available at Raw levels. These can only be viewed at the individual metric level.  The overall Current Condition data is represented based on data from 2021, organized by each Pillar of Resilience. You can click Current Conditions to view the data.
     * The map legend shows the color range and data units.
     * The icon layers provide more information into the data provider & source. You can click learn more to view the [data dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) of the data you are looking at. It gives how the data was collected and what the data you are viewing means.
 
@@ -178,4 +184,3 @@ If the map is slow to load, use one of the following two recommended options to 
 Numeric data per pixel that describe ecological status, constrained to a range of possible values.
 
 **Example**: Number of large trees, with 0 as the minimum and 100 as the maximum.
-
