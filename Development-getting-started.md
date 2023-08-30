@@ -322,12 +322,7 @@ This will run the suite of tests in the planning/ directory which will work with
 ## Set environment variables
 
 ### Backend
-Django requires some secrets that we can't include in public source control, since anyone could use it to break the
-encryption on our DB. To set these variables, copy the `.env-sample` and name it `.env` to create a Python config file:
-```
-src/planscape/planscape/.env
-```
-with the contents
+Create a Python config file: ```src/planscape/planscape/.env``` with the contents
 ```
 SECRET_KEY = 'some string'
 PLANSCAPE_DATABASE_HOST = 'localhost'
@@ -339,22 +334,28 @@ If you don't want to use your local database, there is a shared developer instan
 
 ### Frontend
 The angular code reads two kinds of files that can contain settings that are specific to the environment or development box.
-1. features.json
-The features.json file (located in src/interface/src/app/features) contains feature flags, which can be used to show or hide certain features in the UI.  **You must add a features.json file for angular to behave correctly.**
+1. features.dev.json
+The features.dev.json (and features.json) file (located in src/interface/src/app/features) contains feature flags, which can be used to show or hide certain features in the UI.  **You must add a features.dev.json file for angular to behave correctly.**
 You can find more details in the [features.json readme](https://github.com/OurPlanscape/Planscape/blob/main/src/interface/src/app/features/README.md).
 1. environment[.prod].ts
 The environment.ts file (or environment.prod.ts file), found in src/interface/src/environments/, contains server-side settings for the frontend (such as a Google Analytics ID).  You can edit your files such as:
 
-#### features.json sample
+#### features.dev.json sample (as of Aug 30 2023)
 Add this to src/interface/src/app/features if you don't have it yet.
 ```
 {
   "login": true,
-  "show_socal": false,
+  "new_navigation": true,  
+  "show_centralcoast": true,
+  "show_future_control_panel": false,
+  "show_socal": true,
+  "show_translated_control_panel": false,
   "testFalseFeature": false,
   "testTrueFeature": true,
-  "unlaunched_layers": false,
   "top_percent_slider": true,
+  "unlaunched_layers": false,
+  "upload_project_area": false,
+  "use_its": false
 }
 ```
 
@@ -363,7 +364,7 @@ Add this to src/interface/src/app/features if you don't have it yet.
 export const environment = {
   production: false,
   backend_endpoint: 'http://localhost:8000/planscape-backend',
-  google_analytics_id: '',
+  google_analytics_id: 'G-Q9DDPH2717',  // this is our "dev" Google Analytics measurement ID
   tile_endpoint: 'https://dev-geo.planscape.org/geoserver/',
   download_endpoint: 'https://dev-geo.planscape.org',
 };
