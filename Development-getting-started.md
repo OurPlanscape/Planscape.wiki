@@ -281,6 +281,41 @@ Some additional setup steps:
 Helpful tip: VS Code also has useful linter extensions that can be installed for [Typescript](https://code.visualstudio.com/docs/languages/typescript#_linters) files and a built-in formatter for [JSON ](https://code.visualstudio.com/docs/languages/json#_formatting) files.
 
 
+## Set Up PostGIS (Postgres)
+You will need to create the planscape user, database, and populate your DB with tabels.
+
+### Start the DB
+```
+brew services start postgresql
+```
+You might need to run ```brew tap homebrew/core``` beforehand.
+
+### Planscape users
+Connect to the database you just started.  You need to specify the postgres database:
+```
+psql -h localhost -d postgres
+```
+Now, create the planscape user and database in the psql command line:
+```
+create user planscape with createdb password='abcdefg';
+alter user planscape with Superuser;
+create database planscape with owner='planscape';
+```
+
+### Fill tables
+Now, go to src/planscape and run:
+```
+python manage.py migrate
+```
+This should run a bunch of database migration scripts and populate your database.
+
+### Test
+To test that the tables are working properly, run:
+```
+python manage.py test planning
+```
+This will run the suite of tests in the planning/ directory which will work with the planning area and scenario tables, along with the user tables.
+
 ## Set environment variables
 
 ### Backend
