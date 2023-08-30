@@ -301,8 +301,7 @@ psql -h localhost -d postgres
 ```
 Now, create the planscape user and database in the psql command line:
 ```
-create user planscape with createdb password='some_password_here';
-alter user planscape with Superuser;
+create user planscape with createdb superuser password 'some_password_here';
 create database planscape with owner='planscape';
 ```
 
