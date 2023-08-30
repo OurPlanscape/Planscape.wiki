@@ -364,7 +364,9 @@ Add this to src/interface/src/app/features if you don't have it yet.
 export const environment = {
   production: false,
   backend_endpoint: 'http://localhost:8000/planscape-backend',
-  google_analytics_id: '' // Replace with actual ID.
+  google_analytics_id: '',
+  tile_endpoint: 'https://dev-geo.planscape.org/geoserver/',
+  download_endpoint: 'https://dev-geo.planscape.org',
 };
 ```
 
