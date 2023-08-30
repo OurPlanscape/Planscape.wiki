@@ -2,10 +2,12 @@
 
 Planscape is structured as a classic REST-based web application.  The major components
 are
-* A Postgres database, with PostGIS extensions, for storing geometry, data layers, and user
-input in the form of plans, projects, and scenarios;
+* A Postgres database, with PostGIS extensions, for storing geometry, data layers, user
+input in the form of plans and scenarios, and user accounts;
 * A Django REST backend with GeoDjango extensions; and
 * An Angular frontend with Leaflet extensions for drawing maps.
+
+Planscape is also dependent on a Geoserver service for current condition data.
 
 Two helpful tutorials for learning about this stack:
 
@@ -282,7 +284,9 @@ Helpful tip: VS Code also has useful linter extensions that can be installed for
 
 
 ## Set Up PostGIS (Postgres)
-You will need to create the planscape user, database, and populate your DB with tabels.
+You will need to create the planscape user, database, and populate your DB with tables.
+<i>Alternatively</i>, as of Aug 29 2023 there exists a shared developer database running on AWS; please
+contact a team member if you want to use that instead.
 
 ### Start the DB
 ```
@@ -297,7 +301,7 @@ psql -h localhost -d postgres
 ```
 Now, create the planscape user and database in the psql command line:
 ```
-create user planscape with createdb password='abcdefg';
+create user planscape with createdb password='some_password_here';
 alter user planscape with Superuser;
 create database planscape with owner='planscape';
 ```
@@ -326,13 +330,13 @@ src/planscape/planscape/.env
 ```
 with the contents
 ```
-# SECURITY WARNING: keep the secret key used in production secret!
-# This file should remain untracked by version control.
-SECRET_KEY = ...
-PLANSCAPE_DATABASE_HOST = ...
-PLANSCAPE_DATABASE_PASSWORD = ...
+SECRET_KEY = 'some string'
+PLANSCAPE_DATABASE_HOST = 'localhost'
+PLANSCAPE_DATABASE_PASSWORD = 'your postgres password'
 ```
-Ask one of the current Planscape developers for these secrets.
+The SECRET_KEY is what django uses for signing requests, and provides protection against XSRF and other attacks.  You can set it to anything.  You can read [here](https://docs.djangoproject.com/en/4.2/ref/settings/#std:setting-SECRET_KEY) for more details.
+
+If you don't want to use your local database, there is a shared developer instance of postgres.  Please contact a team member to get the PLANSCAPE_DATABASE_.* values if you want to use that instance instead.
 
 ### Frontend
 The angular code reads two kinds of files that can contain settings that are specific to the environment or development box.
