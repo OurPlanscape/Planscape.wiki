@@ -254,13 +254,12 @@ code completion, and type checking.
 
 Some additional setup steps:
 
-1. Install mypy
+1. Install mypy and dmypy (the mypy daemon)
 ```
 brew install mypy
 ```
-This installs mypy and dmypy, the mypy daemon.
 
-1. Create a file
+2. Create a file
    ```
    env/.env
    ```
@@ -269,7 +268,7 @@ This installs mypy and dmypy, the mypy daemon.
    PYTHONPATH=Planscape/src/planscape
    ```
 
-1. Create a settings file
+3. Create a settings file
    ```
    env/.vscode/settings.json
    ```
@@ -282,8 +281,7 @@ This installs mypy and dmypy, the mypy daemon.
     "mypy.dmypyExecutable": "PATH_TO_ENV/env/bin/dmypy",
    }
    ```
-
-1. In VS Code, install the Python and Pylance extensions (⇧⌘X).
+4. In VS Code, install the Python and Pylance extensions (⇧⌘X).
 
 
 Helpful tip: VS Code also has useful linter extensions that can be installed for [Typescript](https://code.visualstudio.com/docs/languages/typescript#_linters) files and a built-in formatter for [JSON ](https://code.visualstudio.com/docs/languages/json#_formatting) files.
