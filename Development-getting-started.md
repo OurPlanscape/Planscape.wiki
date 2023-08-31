@@ -254,6 +254,12 @@ code completion, and type checking.
 
 Some additional setup steps:
 
+1. Install mypy
+```
+brew install mypy
+```
+This installs mypy and dmypy, the mypy daemon.
+
 1. Create a file
    ```
    env/.env
