@@ -338,11 +338,13 @@ If you don't want to use your local database, there is a shared developer instan
 
 ### Frontend
 The angular code reads two kinds of files that can contain settings that are specific to the environment or development box.
-1. features.dev.json
+1. features.json
 The features.dev.json (and features.json) file (located in src/interface/src/app/features) contains feature flags, which can be used to show or hide certain features in the UI.  **You must add a features.dev.json file for angular to behave correctly.**
 You can find more details in the [features.json readme](https://github.com/OurPlanscape/Planscape/blob/main/src/interface/src/app/features/README.md).
-1. environment[.prod].ts
-The environment.ts file (or environment.prod.ts file), found in src/interface/src/environments/, contains server-side settings for the frontend (such as a Google Analytics ID).  You can edit your files such as:
+1. environment.ts
+The environment.dev.ts file (or environment.prod.ts file), found in src/interface/src/environments/, contains server-side settings for the frontend (such as a Google Analytics ID). Similarly to `features.json` **you'll need to add a `environment.dev.ts` file for angular to load this variables on dev mode**.
+
+You can edit your files such as:
 
 #### features.dev.json sample (as of Aug 30 2023)
 Add this to src/interface/src/app/features if you don't have it yet.
