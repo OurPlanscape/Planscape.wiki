@@ -27,4 +27,4 @@ If you set up a password for the planscape user, you'll be prompted for the pass
 | describe a table's schema | \d table_name | \d auth_user |
 | list all tables | \dt | \dt |
 
-There are various psql cheat sheets like [this](https://www.postgresqltutorial.com/postgresql-cheat-sheet)
+There are various psql cheat sheets like [this](https://www.postgresqltutorial.com/postgresql-cheat-sheet).
