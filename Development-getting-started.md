@@ -160,6 +160,13 @@ After you have installed R, run r and install more libraries.  There are plenty 
 > install.packages("ragg")
 > install.packages("pkgdown")
 > install.packages("devtools")
+> install.packages("DBI")
+> install.packages("RPostgreSQL")
+> install.packages("optparse")
+> install.packages("rjson")
+> install.packages("glue")
+> install.packages("purrr")
+> install.packages("dplyr")
 ```
 
 Warning: devtools is enormous.  Get a cup of coffee when you do this.  You may encounter other missing
