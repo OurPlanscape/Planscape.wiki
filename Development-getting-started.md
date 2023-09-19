@@ -26,6 +26,7 @@ instructions below show how to see type errors in VSCode.
 * Write and maintain unit tests to go along with the code, with tests run automatically
 in GitHub.
 * Perform code reviews of GitHub pull requests using the github.com interface.
+* Use `black` to format the code.
 
 # GitHub Account
 While not specifically required, it is recommended that you use an account that will
@@ -228,7 +229,7 @@ pip --version
 In that case, you will need to install pip.  For macOS, you will have to "bootstrap" pip; instructions
 can be found [here](https://www.geeksforgeeks.org/how-to-install-pip-in-macos/).
 
-### Download the Django libraries:
+### Download the Python dependencies:
 ```
 cd Planscape/src/planscape/
 python -m pip install --upgrade pip
@@ -253,6 +254,20 @@ Depending on your operating system you can find the exact steps
 cd ../interface
 npm install -g @angular/cli
 ```
+
+## Linting & Formatting (Python)
+
+If you're not using VSCode, you will need to install `black` (automatically installed as part of the `requirements.txt`)
+and use it before commiting your code.
+
+To do so, you can do:
+
+```bash
+cd src/planscape
+black .
+```
+
+That will reformat any necessary files.
 
 ## Install VSCode (optional)
 
@@ -289,6 +304,8 @@ brew install mypy
    }
    ```
 4. In VS Code, install the Python and Pylance extensions (⇧⌘X).
+5. Install [black formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter)
+6. Configure VS Code to auto-format when saved.
 
 
 Helpful tip: VS Code also has useful linter extensions that can be installed for [Typescript](https://code.visualstudio.com/docs/languages/typescript#_linters) files and a built-in formatter for [JSON ](https://code.visualstudio.com/docs/languages/json#_formatting) files.
