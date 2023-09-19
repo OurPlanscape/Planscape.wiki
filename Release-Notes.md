@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+   <td>23.09.19
+   </td>
+   <td>Updated UI navigation.
+   </td>
+  </tr>
+  <tr>
    <td>23.08.28
    </td>
    <td>Updated UI term for Current Conditions to Regional Resource Kit Data.
@@ -51,11 +57,12 @@ Planscape is intended to provide a holistic view of fire resilience information 
 
 ## What’s new?
 
-Planscape release 23.08.28 includes the following new changes:
+Planscape release 23.09.19 includes the following new changes:
 
 
 
-* The label for Current Conditions (Raw) is changed to Regional Resource Kit Data to remove data source ambiguity in the tool.
+* The Feedback option is moved to the top of the screen, Explore option is included in with the Welcome message, and the Region selection is included in the Explore screen on the left pane. 
+* When you are exploring maps, you can navigate back to the Home screen using the Back arrow above the maps.
 
 
 ## Features
@@ -68,7 +75,7 @@ Explore and view maps for the Sierra Nevada, Southern California, and Central Co
 
 ### Supported Browsers
 
-This early release version of Planscape is tested on most recent versions of Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox.
+Planscape is tested on most recent versions of Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox.
 
 
 ### Recommended Devices
@@ -112,7 +119,7 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
 
 
 
-* [Planscape preview User’s Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
+* [Planscape User’s Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
 * [Frequently Asked Questions](https://www.planscape.org/faqs#h.hsgr5754lym3)
 * [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
 * [Data Dictionary for Sierra Nevada](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) 
