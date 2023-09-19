@@ -17,10 +17,6 @@
 
 # 
 
-
-# Planscape User Guide for Early Release Version
-
-
 ## Product Overview
 
 Planscape is a wildfire resilience planning support and collaboration tool that is intended to help regional land managers plan and prioritize landscape fire resilience treatments by leveraging the latest data and climate models. 
