@@ -2,13 +2,13 @@
   <tr>
    <td><strong>Revision</strong>
    </td>
-   <td><strong>1.4</strong>
+   <td><strong>1.5</strong>
    </td>
   </tr>
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>August 28, 2023</strong>
+   <td><strong>September 19, 2023</strong>
    </td>
   </tr>
 </table>
@@ -30,7 +30,7 @@ Planscape is intended to provide a holistic view of fire resilience information 
 
 ## Introduction
 
-The 23.07.25 version of Planscape gives you an opportunity to explore data sets on maps for the Sierra Nevada and Southern California regions. Planscape features Raw data for both the regions to visualize the maps.
+Planscape gives you an opportunity to explore data sets on maps Sierra Nevada, Southern California, and Central Coast regions. Planscape features Raw data for both the regions to visualize the maps.
 
 
 ### Pillars of Resilience
@@ -50,7 +50,8 @@ Planscape uses the following ten [Pillars of Resilience](https://sierranevada.ca
 * Water security
 * Wetland integrity
 
-To learn more, see [Framework For Resilience Tahoe-Central Sierra Initiative](https://sierranevada.ca.gov/wp-content/uploads/sites/326/2021/03/TCSI-FrameworkForResilience.pdf).
+To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/), [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
+
 
 
 ### Regional Resource Kits
@@ -86,11 +87,8 @@ You can share your feedback on the tool with us.
 ## Feedback
 
 Share your feedback with us. Let us know what you want to see, what you liked, and what you don’t like about Planscape. We will do our best to incorporate features based on your feedback.
-
-
     
-![July-23-feedback](https://github.com/OurPlanscape/Planscape/assets/122407377/135d2591-210e-448b-92e6-2ec9d248fbec)
-
+![Feedback_Sep18-23](https://github.com/OurPlanscape/Planscape/assets/122407377/82a15b39-2504-48db-be98-6ede0fbe4acc)
 
     Figure 1: Feedback option
 
@@ -105,13 +103,13 @@ You can use the options on the left pane to visualize different boundaries and d
 The map gives you the flexibility to choose three different map views. You can choose to display a 1-, 2- or 4-map view on the screen by selecting one of the Map Views options.
 
 
-![Twomapsview](https://github.com/OurPlanscape/Planscape/assets/122407377/80ad71bf-77d1-4965-9289-45d9f98fda95)
+![2MapviewSep1923](https://github.com/OurPlanscape/Planscape/assets/122407377/539ddee6-2c70-4d6f-a1ad-6e9375ad7679)
 
 Figure 2: Two maps view
 
 
 
-![Fourmapsview](https://github.com/OurPlanscape/Planscape/assets/122407377/448db4b2-e17d-4d1a-8b71-52501727532a)
+![4MapviewSep1923](https://github.com/OurPlanscape/Planscape/assets/122407377/120ee9a9-9bcb-4b2f-835c-3c68e19a33ca)
 
 Figure 3: Four maps
 
