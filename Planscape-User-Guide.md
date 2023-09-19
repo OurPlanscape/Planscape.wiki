@@ -46,9 +46,8 @@ Planscape uses the following ten [Pillars of Resilience](https://sierranevada.ca
 * Water security
 * Wetland integrity
 
-To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/), [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
 
-
+To learn more, see [Framework For Resilience Tahoe-Central Sierra Initiative](https://sierranevada.ca.gov/wp-content/uploads/sites/326/2021/03/TCSI-FrameworkForResilience.pdf).
 
 ### Regional Resource Kits
 
@@ -56,8 +55,7 @@ To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-r
 
 Planscape uses these RRK data layers to visualize map views based on the options you choose. 
 
-To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) or [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) Regional Resource Kit.
-
+To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/), [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
 
 ## Users
 
