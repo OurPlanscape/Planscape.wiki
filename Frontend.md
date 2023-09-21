@@ -53,6 +53,27 @@ To run unit tests, run:
 
 "f" can be appended to any describe block ("fdescribe") to focus on specific tests when running the tests.
 
+## Linting and code styles
+We use [ESLint](https://eslint.org/) and [Prettier](https://prettier.io/) for code formatting and linting.
+The configuration files can be found on `src/interface/.eslintrc.json` and `src/interface/.prettierrc`. 
+
+To lint and format your code you can run 
+
+
+
+To check for errors you can run on your terminal:
+```
+npm run lint
+```
+
+To fix lint and format automatically
+```
+npm run lint:fix
+```
+
+Additionally this can be configured to be run at save in your IDE/Editor. [Here is a guide on how to do it on VScode or Webstorm](https://itnext.io/configure-prettier-and-eslint-with-angular-e7b4ce979cd8).
+
+
 
 # Design (as of 3/22/23)
 
