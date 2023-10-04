@@ -168,6 +168,7 @@ After you have installed R, run r and install more libraries.  There are plenty 
 > install.packages("glue")
 > install.packages("purrr")
 > install.packages("dplyr")
+> install.packages("logger")
 ```
 
 Warning: devtools is enormous.  Get a cup of coffee when you do this.  You may encounter other missing
