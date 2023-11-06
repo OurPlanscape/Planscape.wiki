@@ -124,5 +124,25 @@ Example:
 python manage.py load_rasters --condition-ids 1 2 3
 ```
 
-
 ### Load Metrics v2
+
+Given that we have our conditions in place and all the rasters inside the database, we can start calculating `stands_standmetric` values. For each stand, we try to intersect and aggregate values from a condition in the database. In this process we extract basic information, such as `min`, `avg`, `max`, `sum` and `count` (of pixels).
+
+This command processes each condition against all the intersecting stands, and inserts the corresponding records in the `stands_standmetric table`.
+
+**warning: there are two versions of this command. the first version is very slow and will be deprecated**.
+
+Parameters:
+
+* `--condition-ids` - list of integers, each id identifying a specific condition. Defaults to all conditions.
+* `--size` - one of `SMALL`, `MEDIUM` or `LARGE`, defaults to medium.
+* `--clear`, boolean determining if we should delete the data for a certain condition being processed and a stand size.
+* `--max-workers`, number of maximum workers used by the program to insert the data. defaults to 4. Increase it if you have more threads available in your system.
+
+Example:
+
+```bash
+python manage.py load_conditions --size MEDIUM --condition-ids 1 2 3 --clear
+```
+
+**the example above will clear the data before loading, only for the specified conditions and stand size.**
