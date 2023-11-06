@@ -29,8 +29,100 @@ All of these commands and functions takes up several parameters, allowing you to
 
 ### Create Stands
 
+To create the stands, we use a SQL function that should be installed in your database by our migrations. The system is configured to run the creation of `LARGE` stands automatically, but not for the rest of the stand sizes (`MEDIUM`, `SMALL`), because they take a long time to be created.
+
+This supports the following parameters:
+1. Extent (this extent represents the whole state of California)
+1. Length of the Hexagon. These magic numbers will give us extents with specific areas
+1. Size of the stand. Enumeration [here](https://github.com/OurPlanscape/Planscape/blob/main/src/planscape/stands/models.py#L8)
+1. Boolean flag to reset the stands of this size, before recreating them.
+
+#### Large Stands
+
+```sql
+SELECT * FROM
+create_stands(
+    ST_MakeEnvelope(
+        -2356881.4306262177415192,
+         1242364.3072737671900541,
+        -1646662.6679147812537849,
+         2452712.7869634097442031,
+         5070),
+    877.38267558,
+    'LARGE',
+    TRUE
+);
+```
+
+#### Medium Stands
+
+```sql
+SELECT * FROM
+create_stands(
+    ST_MakeEnvelope(
+        -2356881.4306262177415192,
+         1242364.3072737671900541,
+        -1646662.6679147812537849,
+         2452712.7869634097442031,
+         5070),
+    392.377463,
+    'MEDIUM',
+    TRUE
+);
+```
+
+#### Small Stands
+
+```sql
+SELECT * FROM
+create_stands(
+    ST_MakeEnvelope(
+        -2356881.4306262177415192,
+         1242364.3072737671900541,
+        -1646662.6679147812537849,
+         2452712.7869634097442031,
+         5070),
+    124.0806483,
+    'SMALL',
+    TRUE
+);
+```
+
 ### Load Conditions
 
+Our system depends on many conditions. This is another term for metric. Conditions represent some sort of phenomenon, that can be represented by a raster layer.
+
+Each condition has a few attributes and are accurately described in [this file](https://github.com/OurPlanscape/Planscape/blob/main/src/planscape/config/conditions.json). The load conditions management command parses this JSON (also allows you to specify a different JSON input) and creates the corresponding data in `conditions_basecondition` and `conditions_condition` tables.
+
+With these conditions in place, we can load the rasters.
+
+Parameters:
+
+* `--conditions-file`, not required, defaults to [this file (https://github.com/OurPlanscape/Planscape/blob/main/src/planscape/config/conditions.json)
+* `--dry-run`, not required, defaults to false
+
+This command will `upsert` all the conditions found in the JSON file. This is run every time the system is deployed.
+
+Example:
+
+```bash
+python manage.py load_conditions
+```
+
 ### Load Rasters
+
+Conditions contains metadata about our rasters. After we load our conditions, we can load the actual data for each of these. This command is not triggered automatically, because it takes a long time to load all of the data.
+
+Parameters:
+
+* `--conditions-ids`, not required, defaults to all conditions. You can specify multiple condition ids with `--condition-ids 1 2 3`, where `1 2 3` are the primary key for the `conditions_condition` table.
+* `--clear`, not required, defaults to true. If you set this to true, the data for a specific condition will be removed before inserting the new calculate data.
+
+Example:
+
+```bash
+python manage.py load_rasters --condition-ids 1 2 3
+```
+
 
 ### Load Metrics v2
