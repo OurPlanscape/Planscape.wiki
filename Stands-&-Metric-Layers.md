@@ -27,6 +27,16 @@ We have a list of Django management commands in order to load this data. They sh
 
 All of these commands and functions takes up several parameters, allowing you to tweak how you want to run it.
 
+## How long does it take?
+
+To load `stands` the runtime is not that bad. Last measurement is less than one hour for all stand sizes. Loading raster's also takes quite a while (separate 1 day for this - as this process cannot be run in parallel).
+
+To load all the metrics, we have the following run-times, per condition:
+
+1. LARGE: approximately 2 minutes, per condition
+2. MEDIUM: approximately 10 minutes, per condition
+3. SMALL: approximately 60-80 minutes, per condition
+
 ### Create Stands
 
 To create the stands, we use a SQL function that should be installed in your database by our migrations. The system is configured to run the creation of `LARGE` stands automatically, but not for the rest of the stand sizes (`MEDIUM`, `SMALL`), because they take a long time to be created.
