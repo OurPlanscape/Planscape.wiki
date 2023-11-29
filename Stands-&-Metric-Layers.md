@@ -156,3 +156,18 @@ python manage.py load_conditions --size MEDIUM --condition-ids 1 2 3 --clear
 ```
 
 **the example above will clear the data before loading, only for the specified conditions and stand size.**
+
+
+### Reviewing conditions that have been processed
+
+If this process gets interrupted, you can review the conditions that have been processed with an SQL statement like the following statement.
+For instance, this will show the condition_ids for SMALL stands that relate to the Southern California region:
+```SQL
+SELECT DISTINCT stands_standmetric.condition_id as condition_id
+FROM stands_standmetric 
+JOIN stands_stand ON stands_stand.id = stands_standmetric.stand_id
+JOIN conditions_condition ON stands_standmetric.condition_id = conditions_condition.id 
+JOIN conditions_basecondition ON conditions_condition.condition_dataset_id = conditions_basecondition.id 
+WHERE conditions_basecondition.region_name = 'southern-california'
+AND stands_stand.size = 'SMALL';
+```
