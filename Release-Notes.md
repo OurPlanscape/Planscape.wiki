@@ -57,17 +57,15 @@ Planscape is intended to provide a holistic view of fire resilience information 
 
 ## What’s new?
 
-Planscape release 23.09.19 includes the following new changes:
+Planscape release 23.12.11 includes Northern California and the following new changes:
+The Feedback option is moved to the top of the screen, Explore option is included in with the Welcome message, and the Region selection is included in the Explore screen on the left pane. 
+When you are exploring maps, you can navigate back to the Home screen using the Back arrow above the maps.
 
-
-
-* The Feedback option is moved to the top of the screen, Explore option is included in with the Welcome message, and the Region selection is included in the Explore screen on the left pane. 
-* When you are exploring maps, you can navigate back to the Home screen using the Back arrow above the maps.
 
 
 ## Features
 
-Explore and view maps for the Sierra Nevada, Southern California, and Central Coast regions.
+Explore and view maps for the Sierra Nevada, Southern California, Central Coast and Northern California regions.
 
 
 ## System Requirements
