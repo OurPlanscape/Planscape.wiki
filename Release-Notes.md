@@ -134,5 +134,5 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
 
 ## What’s coming?
 
-We are currently busy working in our next major milestone around planning recommendations.  Stay tuned!
+We are currently busy working on our next major milestone around planning recommendations.  Stay tuned!
 
