@@ -123,13 +123,16 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
 
 * [Planscape User’s Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
 * [Frequently Asked Questions](https://www.planscape.org/faqs#h.hsgr5754lym3)
-* [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
-* [Data Dictionary for Sierra Nevada](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) 
-* [Sierra Nevada Regional Resource Kit Metric Dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf)
-
+* [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) 
+* [Sierra Nevada Regional Resource Kit Metric Dictionary](https://rrk.sdsc.edu/sierra/p/SN_RRK_Metric%20Dictionary_v2023Oct18.pdf)
+* [Regional Resource Kit for Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) 
+* [Southern California Regional Resource Kit Metric Dictionary](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf)
+* [Regional Resource Kit for Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) 
+* [Central Coast Regional Resource Kit Metric Dictionary](https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf)
+* [Regional Resource Kit for Northern California](https://wildfiretaskforce.org/northern-california-regional-resource-kit/) 
+* [Northern California Regional Resource Kit Metric Dictionary](https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf)
 
 ## What’s coming?
 
 We are currently busy working in our next major milestone around planning recommendations.  Stay tuned!
 
-Future releases will include Normalized data for all regions.
