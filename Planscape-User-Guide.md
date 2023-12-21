@@ -8,7 +8,7 @@
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>September 19, 2023</strong>
+   <td><strong>December 19, 2023</strong>
    </td>
   </tr>
 </table>
@@ -26,7 +26,7 @@ Planscape is intended to provide a holistic view of fire resilience information 
 
 ## Introduction
 
-Planscape gives you an opportunity to explore data sets on maps Sierra Nevada, Southern California, and Central Coast regions. Planscape features Raw data for both the regions to visualize the maps.
+Planscape gives you an opportunity to explore data sets on maps for the Sierra Nevada, Southern California, Northern California, and Central Coast regions. Planscape features Raw data for both the regions to visualize the maps.
 
 
 ### Pillars of Resilience
@@ -55,7 +55,7 @@ To learn more, see [Framework For Resilience Tahoe-Central Sierra Initiative](ht
 
 Planscape uses these RRK data layers to visualize map views based on the options you choose. 
 
-To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/), [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
+To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/), [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/), [Northern California](https://wildfiretaskforce.org/northern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kit.
 
 ## Users
 
