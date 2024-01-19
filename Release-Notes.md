@@ -3,9 +3,21 @@
 
 <table>
   <tr>
-   <td>Release
+   <td><strong>Release</strong>
    </td>
-   <td>Description
+   <td><strong>Description</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>24.01.22
+   </td>
+   <td>Added Account Creation and Management, and Planning for the Sierra Nevada region.
+   </td>
+  </tr>
+  <tr>
+   <td>23.12.11
+   </td>
+   <td>Added the Northern California Regional Resource Kit data.
    </td>
   </tr>
   <tr>
@@ -50,26 +62,29 @@
 
 ## Planscape Overview
 
-Planscape is a wildfire resilience planning support and collaboration tool that is intended to help regional land managers plan and prioritize landscape fire resilience treatments by leveraging the latest data and climate models. 
+Planscape is a wildfire resilience decision support and collaboration tool that is intended to help regional land managers plan and prioritize landscape fire resilience treatments by leveraging the latest data and climate models. 
 
 Planscape is intended to provide a holistic view of fire resilience information using the best available scientific data along with climate change modeling. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
 
 
 ## What’s new?
 
-Planscape release 23.12.11 includes the following new changes:
+Planscape release 24.01.22 includes account creation, account management and landscape planning capabilities for Sierra Nevada and the following new changes:
 
-The Northern California Regional Resource Kit is now available.
 
-The Feedback option is moved to the top of the screen, Explore option is included in with the Welcome message, and the Region selection is included in the Explore screen on the left pane. 
 
-When you are exploring maps, you can navigate back to the Home screen using the Back arrow above the maps.
-
+* Account management - Ability to create, edit, and deactivate Planscape user account
+* Complete planning capability for Sierra Nevada - Ability to create/delete plans and scenarios for Sierra Nevada using the data from [Sierra Nevada Regional Resource Kit](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
 
 
 ## Features
 
-Explore and view maps for the Sierra Nevada, Southern California, Central Coast and Northern California regions.
+This Planscape release has two major features: 
+
+
+
+* Users can now create a Planscape account, and edit that account. Note that an account is required in order to save Plans and create scenarios. 
+* Users can now create plans and scenarios for the Sierra Nevada region. Users can either draw a planning area or upload a shapefile, review that area on the relevant maps provided by the Regional Resource Kit, and then run a variety of planning scenarios related to fire dynamics, biodiversity and carbon on that planning area.
 
 
 ## System Requirements
@@ -82,7 +97,7 @@ Planscape is tested on most recent versions of Google Chrome, Apple Safari, Micr
 
 ### Recommended Devices
 
-Planscape is optimized for desktop. It is not advised to use this tool on tablets. Also, Planscape is not intended to be used on smartphones.
+Planscape is optimized for browser use on a desktop. It is not advised to use this tool on tablets or mobile devices. 
 
 
 ## Known Issues 
@@ -96,21 +111,15 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
    </td>
   </tr>
   <tr>
-   <td>Color Ramps look continuous for all datasets including those that are discrete.
-   </td>
-   <td>In this version, interpret the value of discrete groups. The legends will be modified in the future releases.
-   </td>
-  </tr>
-  <tr>
-   <td>The scale bar may not include enough details for raw data.
-   </td>
-   <td>See <a href="https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf">data dictionary</a> for more details.
-   </td>
-  </tr>
-  <tr>
    <td>Some boundaries may extend beyond the region. This is an expected behavior in this version.
    </td>
    <td>No workaround.
+   </td>
+  </tr>
+  <tr>
+   <td>Selecting exclusion areas may limit the planning acreage and cause the scenario runs to fail.
+   </td>
+   <td>Do not select an exclusion area.
    </td>
   </tr>
 </table>
@@ -123,16 +132,11 @@ Planscape is optimized for desktop. It is not advised to use this tool on tablet
 
 * [Planscape User’s Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
 * [Frequently Asked Questions](https://www.planscape.org/faqs#h.hsgr5754lym3)
-* [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) 
-* [Sierra Nevada Regional Resource Kit Metric Dictionary](https://rrk.sdsc.edu/sierra/p/SN_RRK_Metric%20Dictionary_v2023Oct18.pdf)
-* [Regional Resource Kit for Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/) 
-* [Southern California Regional Resource Kit Metric Dictionary](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf)
-* [Regional Resource Kit for Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) 
-* [Central Coast Regional Resource Kit Metric Dictionary](https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf)
-* [Regional Resource Kit for Northern California](https://wildfiretaskforce.org/northern-california-regional-resource-kit/) 
-* [Northern California Regional Resource Kit Metric Dictionary](https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf)
+* [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
+* [Data Dictionary for Sierra Nevada](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) 
+* [Sierra Nevada Regional Resource Kit Metric Dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf)
+
 
 ## What’s coming?
 
-We are currently busy working on our next major milestone around planning recommendations.  Stay tuned!
-
+The next major release will add planning support for the Southern California region.
