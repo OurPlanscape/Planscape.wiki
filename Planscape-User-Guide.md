@@ -381,22 +381,24 @@ Fig10: Create scenario
 
 Fig11: Treatment Goals
 
-    * **Constraints** -  You can choose either **Max acres to be treated** or **Max budget **as one of your constraints per scenario. 
 
-        **Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. 
+ * **Constraints** -  You can choose either **Max acres to be treated** or **Max budget **as one of your constraints per scenario. 
 
-        * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly.
-        * You can enter your maximum slope and distance from roads. Note that the more constraints that you input, the fewer acres the tool can identify for treatment. For initial scenarios, you may want to input only one of these variables.
-        * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there.
+**Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. 
 
-            **Note**: The stand sizes represent the number of acres per stand. **Small **stand size equates to 10 acres/stand, **Medium** stand size is 100 acres/stand, and **Large **equates to 500 acres/stand. 
+    * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly.
+    * You can enter your maximum slope and distance from roads. Note that the more constraints that you input, the fewer acres the tool can identify for treatment. For initial scenarios, you may want to input only one of these variables.
+    * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there.
+
+**Note**: The stand sizes represent the number of acres per stand. **Small **stand size equates to 10 acres/stand, **Medium** stand size is 100 acres/stand, and **Large **equates to 500 acres/stand. 
 
 
 ![Figure12-Constraints](https://github.com/OurPlanscape/Planscape/assets/154492566/98b1e8d6-6acd-4791-aec1-72db8621cd44)
 
 Fig12: Scenario Constraints
 
-    * **Exclude Areas** - If you want to exclude any of the six listed areas from your scenario, select them. You can choose more than one exclusion, although the more you exclude, the less land that Planscape will be able to identify for treatment. 
+
+ * **Exclude Areas** - If you want to exclude any of the six listed areas from your scenario, select them. You can choose more than one exclusion, although the more you exclude, the less land that Planscape will be able to identify for treatment. 
 
         
 ![Figure13-ExcludeAreas](https://github.com/OurPlanscape/Planscape/assets/154492566/abfee061-e1a0-492f-818f-180d085fa908)
