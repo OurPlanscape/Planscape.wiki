@@ -373,7 +373,7 @@ Fig12: Your plans page.
 
 ![Figure10-Create-Scenario](https://github.com/OurPlanscape/Planscape/assets/154492566/6dbdb905-e54a-458e-8f79-c7b6dc8dfe78)
 
-Fig10: Create scenario
+Fig13: Create scenario
 
 3. In the left pane, enter a name for your scenario and select options for the following based on your treatment goals:
     * **Name your Scenario - ** When you name your scenario, it is** **recommended to include treatment type/acreage/stand size to make sure you can find specific information easily among multiple scenarios. For example: HiSev, 100k, Med to represent a scenario comprised of High Severity Fire Areas, 100K acres and Medium stand size.
@@ -382,7 +382,7 @@ Fig10: Create scenario
 
 ![Figure11-TreatmentGoals](https://github.com/OurPlanscape/Planscape/assets/154492566/72942aaa-2479-47cc-9c65-1bf7fc3ba3f2)
 
-Fig13: Treatment Goals
+Fig14: Treatment Goals
 
 
  * **Constraints** -  You can choose either **Max acres to be treated** or **Max budget **as one of your constraints per scenario. 
@@ -398,7 +398,7 @@ Fig13: Treatment Goals
 
 ![Figure12-Constraints](https://github.com/OurPlanscape/Planscape/assets/154492566/98b1e8d6-6acd-4791-aec1-72db8621cd44)
 
-Fig14: Scenario Constraints
+Fig15: Scenario Constraints
 
 
  * **Exclude Areas** - If you want to exclude any of the six listed areas from your scenario, select them. You can choose more than one exclusion, although the more you exclude, the less land that Planscape will be able to identify for treatment. 
@@ -407,7 +407,7 @@ Fig14: Scenario Constraints
 ![Figure13-ExcludeAreas](https://github.com/OurPlanscape/Planscape/assets/154492566/abfee061-e1a0-492f-818f-180d085fa908)
 
 
-Fig15: Exclude Areas
+Fig16: Exclude Areas
 
 4. Click **Generate**. This will give you the results of your query on the **Results** page. 
     * The map shows a maximum of 10 numbered areas. These numbers on the project area listing correspond to the numbers for each project area and are listed in priority from 1-10, based on effectiveness. You can see the information for each project area - acreage, cost and ranking in terms of how effective it will be in achieving the goal you chose on the configuration page. 
@@ -417,7 +417,7 @@ Fig15: Exclude Areas
 
 ![Figure14-Scenariowith-Results](https://github.com/OurPlanscape/Planscape/assets/154492566/72844fa4-ee62-4bd0-a60f-113e1916c53b)
 
-Fig16: Scenario with results
+Fig17: Scenario with results
 
 **Note**: if your scenario fails, it is likely because there are too many constraints applied. Constraints reduce the amount of available land on which the project areas can be identified. To reduce failure events, ensure that you set the maximum available acreage, limit constraints and exclusion areas. If your scenario continues to fail, eliminate all constraints and then add them back in iteratively. It can be challenging to identify which constraint is causing the failure.
 
@@ -432,13 +432,13 @@ To create another scenario:
 
 ![Figure15-Optiontogoback-to-scenario](https://github.com/OurPlanscape/Planscape/assets/154492566/b447a9df-87d6-4cd2-a67c-b37e6b464fb0)
 
-Fig17: Options to back to create New Scenario
+Fig18: Options to back to create New Scenario
 
 2. Similar to the Plan home page, you can either double click on a scenario or click the view button to bring that scenario back into view. If you have scenarios that have either failed or that you don’t need, you can also delete them from this page.
 
 ![Figure16-ListofScenarios](https://github.com/OurPlanscape/Planscape/assets/154492566/e4c89079-e652-4de7-adb0-6a9ac1d02124)
 
-Fig18: List of scenarios
+Fig19: List of scenarios
 
 
 ### Understanding Project Areas
@@ -449,7 +449,7 @@ Project areas are derived from the treatment goal and constraints such as budget
 
 ![Figure17-ProjectAreas](https://github.com/OurPlanscape/Planscape/assets/154492566/6b67b175-43ae-48c0-8611-d4a21215e7a9)
 
-Fig19: Project areas
+Fig20: Project areas
 
 
 In Figure 17 above, the score column lists the score derived by the calculation behind the treatment goal question, combined with the available acreage and stand size. It’s important to understand what has gone into the formula to derive these outputs. For more information, see [How ForSys Supports Deriving Treatment Questions](#how-forsys-supports-deriving-treatment-questions-22).
