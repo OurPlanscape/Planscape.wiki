@@ -91,6 +91,7 @@ At a high level, you will use Planscape to perform the following tasks:
 
 ![PlanscapeTasks](https://github.com/OurPlanscape/Planscape/assets/154492566/825e06e6-4ae6-485b-9acc-324c36981237)
 
+Fig1: Planscape Tasks
 
 When you launch Planscape, you are considered as a Guest User. You can explore the maps as a guest user. When you want to create and save plans and scenarios, you will need to create a Planscape Account. 
 
@@ -104,14 +105,14 @@ The map view gives you the flexibility to choose three different map layouts. Yo
 
 ![Figure1-Twomaps](https://github.com/OurPlanscape/Planscape/assets/154492566/76b79c14-3612-4688-ab8a-3aa38ae4743e)
 
-Figure 1: Two maps view
+Figure 2: Two maps view
 
 
 
 
 ![Figure2-Fourmaps](https://github.com/OurPlanscape/Planscape/assets/154492566/554f2550-9657-42fd-a3b9-ca98334215b1)
 
-Figure 2: Four maps showing four different perspectives for same area
+Figure 3: Four maps showing four different perspectives for same area
 
 When you are looking at a specific area in the map, you can: 
 
@@ -210,7 +211,7 @@ To create a user account:
 
 ![Figure3-Createaccount](https://github.com/OurPlanscape/Planscape/assets/154492566/2961a121-f718-4219-b170-4d36f089ef4e)
 
-Fig3: Link to create an account on Home page.
+Fig4: Link to create an account on Home page.
 
 You can also click on **Sign In** on the menu bar.
 
@@ -224,14 +225,14 @@ You can also click on **Sign In** on the menu bar.
 
 ![Figure4-Confirmation-email](https://github.com/OurPlanscape/Planscape/assets/154492566/1d430bd0-5f2a-4002-836a-5f43b5b91be3)
 
-Fig4: Confirmation that the registration went successfully.
+Fig5: Confirmation that the registration went successfully.
 
 4. Check your email inbox. You should see an email similar to the one below:
 
  
 ![Figure5-Samplevalidationemail](https://github.com/OurPlanscape/Planscape/assets/154492566/63a53244-b01a-482e-83bd-cd457f6e7dd3)
 
-Fig5: Sample of validation email in your inbox.
+Fig6: Sample of validation email in your inbox.
 
 5. Click the link to validate your email. This takes you to the **Sign in to Planscape** screen. Enter your email and password to log into Planscape. 
 
@@ -286,6 +287,8 @@ Reviewing the data displayed in the maps helps you to identify your treatment pl
 
 ![Newplanname-nonumber](https://github.com/OurPlanscape/Planscape/assets/154492566/2c865a03-1c5b-4f53-a4d8-be1184af685a)
 
+Fig7: New plan's name
+
 ### Creating a New Plan by Drawing a Polygon
 
 To draw a new plan:
@@ -296,7 +299,7 @@ To draw a new plan:
 
 ![Figure6-Blueoutline-Mapselection](https://github.com/OurPlanscape/Planscape/assets/154492566/9477d9fb-7f61-45b7-9a88-f474eecfbf27)
 
-Fig6: Blue outline on the selected map.
+Fig8: Blue outline on the selected map.
 
 3. Mouse over to the area you want to select and click. Follow the directions on the screen to complete the drawing.
 
@@ -307,7 +310,7 @@ Fig6: Blue outline on the selected map.
 
 ![Figure7-New-Area](https://github.com/OurPlanscape/Planscape/assets/154492566/e4b984dc-21f9-4ff3-9410-9c3ae4a1f0d8)
 
-Fig7: Drawing of a new area.
+Fig9: Drawing of a new area.
 
 
 
@@ -319,7 +322,7 @@ Fig7: Drawing of a new area.
 
 ![Figure8-New-PlanPage](https://github.com/OurPlanscape/Planscape/assets/154492566/8fec3b7b-4675-4e13-a1da-1094cba7ef8f)
 
-Fig8: New plan page.
+Fig10: New plan page.
 
 You can create scenarios for your plans from this page. As you create new scenarios for your planning area, they will show up here.
 
@@ -335,7 +338,7 @@ In many instances you will have an existing shapefile for your area of interest.
 
 ![Figure9-UploadShapefile](https://github.com/OurPlanscape/Planscape/assets/154492566/776cf36c-0352-4466-a9d0-8086332e95aa)
 
-Fig9: Upload a Shape File.
+Fig11: Upload a Shape File.
 
 
 
@@ -362,7 +365,7 @@ To create a new scenario:
 
 ![Figure9-Your-PlansPage](https://github.com/OurPlanscape/Planscape/assets/154492566/f0474d13-3b24-474c-ac8b-ba6b3faf6a12)
 
-Fig9: Your plans page.
+Fig12: Your plans page.
 
 2. Click **New Scenario**. The **Planning Areas / &lt;your plan name> / New Scenario** page opens and shows the map view panel your planning area.
 
@@ -379,7 +382,7 @@ Fig10: Create scenario
 
 ![Figure11-TreatmentGoals](https://github.com/OurPlanscape/Planscape/assets/154492566/72942aaa-2479-47cc-9c65-1bf7fc3ba3f2)
 
-Fig11: Treatment Goals
+Fig13: Treatment Goals
 
 
  * **Constraints** -  You can choose either **Max acres to be treated** or **Max budget **as one of your constraints per scenario. 
@@ -395,7 +398,7 @@ Fig11: Treatment Goals
 
 ![Figure12-Constraints](https://github.com/OurPlanscape/Planscape/assets/154492566/98b1e8d6-6acd-4791-aec1-72db8621cd44)
 
-Fig12: Scenario Constraints
+Fig14: Scenario Constraints
 
 
  * **Exclude Areas** - If you want to exclude any of the six listed areas from your scenario, select them. You can choose more than one exclusion, although the more you exclude, the less land that Planscape will be able to identify for treatment. 
@@ -404,7 +407,7 @@ Fig12: Scenario Constraints
 ![Figure13-ExcludeAreas](https://github.com/OurPlanscape/Planscape/assets/154492566/abfee061-e1a0-492f-818f-180d085fa908)
 
 
-Fig13: Exclude Areas
+Fig15: Exclude Areas
 
 4. Click **Generate**. This will give you the results of your query on the **Results** page. 
     * The map shows a maximum of 10 numbered areas. These numbers on the project area listing correspond to the numbers for each project area and are listed in priority from 1-10, based on effectiveness. You can see the information for each project area - acreage, cost and ranking in terms of how effective it will be in achieving the goal you chose on the configuration page. 
@@ -414,7 +417,7 @@ Fig13: Exclude Areas
 
 ![Figure14-Scenariowith-Results](https://github.com/OurPlanscape/Planscape/assets/154492566/72844fa4-ee62-4bd0-a60f-113e1916c53b)
 
-Fig14: Scenario with results
+Fig16: Scenario with results
 
 **Note**: if your scenario fails, it is likely because there are too many constraints applied. Constraints reduce the amount of available land on which the project areas can be identified. To reduce failure events, ensure that you set the maximum available acreage, limit constraints and exclusion areas. If your scenario continues to fail, eliminate all constraints and then add them back in iteratively. It can be challenging to identify which constraint is causing the failure.
 
@@ -429,13 +432,13 @@ To create another scenario:
 
 ![Figure15-Optiontogoback-to-scenario](https://github.com/OurPlanscape/Planscape/assets/154492566/b447a9df-87d6-4cd2-a67c-b37e6b464fb0)
 
-Fig15: Options to back to create New Scenario
+Fig17: Options to back to create New Scenario
 
 2. Similar to the Plan home page, you can either double click on a scenario or click the view button to bring that scenario back into view. If you have scenarios that have either failed or that you don’t need, you can also delete them from this page.
 
 ![Figure16-ListofScenarios](https://github.com/OurPlanscape/Planscape/assets/154492566/e4c89079-e652-4de7-adb0-6a9ac1d02124)
 
-Fig16: List of scenarios
+Fig18: List of scenarios
 
 
 ### Understanding Project Areas
@@ -446,7 +449,7 @@ Project areas are derived from the treatment goal and constraints such as budget
 
 ![Figure17-ProjectAreas](https://github.com/OurPlanscape/Planscape/assets/154492566/6b67b175-43ae-48c0-8611-d4a21215e7a9)
 
-Fig17: Project areas
+Fig19: Project areas
 
 
 In Figure 17 above, the score column lists the score derived by the calculation behind the treatment goal question, combined with the available acreage and stand size. It’s important to understand what has gone into the formula to derive these outputs. For more information, see [How ForSys Supports Deriving Treatment Questions](#how-forsys-supports-deriving-treatment-questions-22).
