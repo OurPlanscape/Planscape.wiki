@@ -93,7 +93,7 @@ At a high level, you will use Planscape to perform the following tasks:
 
 Fig1: Planscape Tasks
 
-When you launch Planscape, you are considered as a Guest User. You can explore the maps as a guest user. When you want to create and save plans and scenarios, you will need to create a Planscape Account. 
+When you launch Planscape, you are considered as a Guest User. You can explore the maps as a guest user. When you want to create and save plans and scenarios, you will need to create a Planscape Account. To get started with Planscape, go to https://app.planscape.org
 
 
 ### Map Views
