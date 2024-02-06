@@ -419,7 +419,7 @@ Fig16: Exclude Areas
 
 Fig17: Scenario with results
 
-**Note**: if your scenario fails, it is likely because there are too many constraints applied. Constraints reduce the amount of available land on which the project areas can be identified. To reduce failure events, ensure that you set the maximum available acreage, limit constraints and exclusion areas. If your scenario continues to fail, eliminate all constraints and then add them back in iteratively. It can be challenging to identify which constraint is causing the failure.
+**Note**: if your scenario fails, it is likely because there are too many constraints applied. Constraints reduce the amount of available land on which the project areas can be identified. To reduce failure events, ensure that you set the maximum available acreage, limit constraints and exclusion areas. If your scenario continues to fail, eliminate all constraints and then add them back in iteratively. It can be challenging to identify which constraint is causing the failure. We recommend running all biodiversity questions, and the "Reduce fire risk to the WUI" question with SMALL stand size selected. 
 
 You can save the metrics output as a .csv file for input into Excel or Google Sheets for further analysis. You can also print or save the map as a shape file.
 
