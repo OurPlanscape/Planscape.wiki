@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+   <td>24.02.28
+   </td>
+   <td>Added Collaboration for Explore Map sharing, Planning improvements, and Account/Password Management bug fixes.
+   </td>
+  </tr>
+  <tr>
    <td>24.01.22
    </td>
    <td>Added Account Creation and Management, and Planning for the Sierra Nevada region.
@@ -62,29 +68,30 @@
 
 ## Planscape Overview
 
-Planscape is a wildfire resilience decision support and collaboration tool that is intended to help regional land managers plan and prioritize landscape fire resilience treatments by leveraging the latest data and climate models. 
+Planscape is a wildland resilience decision support and collaboration tool that is intended to help regional land managers plan and prioritize landscape resilience treatments by leveraging the latest data and climate models. 
 
-Planscape is intended to provide a holistic view of fire resilience information using the best available scientific data along with climate change modeling. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
+Planscape is intended to provide a holistic view of wildland resilience information using the best available scientific data. Planscape uses an advanced scientific framework and data sources to bring you the information that will help you make and visualize treatment decisions.
 
 
 ## What’s new?
 
-Planscape release 24.01.22 includes account creation, account management and landscape planning capabilities for Sierra Nevada and the following new changes:
+Planscape release 24.02.28 includes collaboration, updates to WUI and Spotted Owl planning and updates to account management:
 
 
-
-* Account management - Ability to create, edit, and deactivate Planscape user account
-* Complete planning capability for Sierra Nevada - Ability to create/delete plans and scenarios for Sierra Nevada using the data from [Sierra Nevada Regional Resource Kit](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
+* Collaboration - Ability to share Explore maps with other users.
+* Account management - Removal of password expiration and bug fixes.
+* Updates to ForSys scenarios for WUI and California Spotted Owl Habit planning configurations.
+* Interface update to the Planning area page.
+* Email improvements for users trying to reset their password before they have an account.
 
 
 ## Features
 
-This Planscape release has two major features: 
+This Planscape release has one primary feature: 
 
 
 
-* Users can now create a Planscape account, and edit that account. Note that an account is required in order to save Plans and create scenarios. 
-* Users can now create plans and scenarios for the Sierra Nevada region. Users can either draw a planning area or upload a shapefile, review that area on the relevant maps provided by the Regional Resource Kit, and then run a variety of planning scenarios related to fire dynamics, biodiversity and carbon on that planning area.
+* Users can now share maps that are created in Explore with other users.
 
 
 ## System Requirements
