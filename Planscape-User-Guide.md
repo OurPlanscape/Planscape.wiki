@@ -2,13 +2,13 @@
   <tr>
    <td><strong>Revision</strong>
    </td>
-   <td><strong>1.5</strong>
+   <td><strong>1.6</strong>
    </td>
   </tr>
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>January 22, 2024</strong>
+   <td><strong>February 29, 2024</strong>
    </td>
   </tr>
 </table>
@@ -127,7 +127,7 @@ When you are looking at a specific area in the map, you can:
 * You have a transparency controller to adjust the opacity of the data layer for all conditions
 
 
-    **Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
+    > **Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
 
 
 
@@ -138,7 +138,7 @@ Using the map controls on the left pane, you can change the base map and boundar
 * **Basemaps** - The default option displays Roads. Select one of the other options to change the view.
 * **Boundaries** - The boundary layers are the predefined boundaries based on the data Planscape receives from different data sources. By default, the option is set to None. Select different options to change the map view.
 
-    **Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
+  >   **Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
 
 * **Recent Treatment Areas** - This data is sourced from CalMapper. When you are in the recent treatment areas, you can view a pop-up card that shows details of the project if they are populated in the database. 
 * **Current Conditions**- The data ranges for these options are in different data units, which is the raw data unit for each metric type. These can only be viewed at the individual metric level.  The overall Current Condition data is represented based on data from 2021, organized by each Pillar of Resilience. You can click Current Conditions to view the data.
@@ -148,13 +148,13 @@ Using the map controls on the left pane, you can change the base map and boundar
 
 ---
 
-If the map is slow to load, use one of the following two recommended options to improve loading time:
+> If the map is slow to load, use one of the following two recommended options to improve loading time:
 
 
 
-* Turn off Existing projects, HUC-12 boundary, Prescribed Burns boundary, and Fires boundary. These layers use more computer memory, so loading time will improve with these options turned off.
-* Switch to the One Map view - the leftmost icon above the map tabs on the panel
-* Use built-in map zoon tools rather than mouse scroll to zoom.
+> * Turn off Existing projects, HUC-12 boundary, Prescribed Burns boundary, and Fires boundary. These layers use more computer memory, so loading time will improve with these options turned off.
+> * Switch to the One Map view - the leftmost icon above the map tabs on the panel
+> * Use built-in map zoon tools rather than mouse scroll to zoom.
 
 
 ---
@@ -236,7 +236,7 @@ Fig6: Sample of validation email in your inbox.
 
 5. Click the link to validate your email. This takes you to the **Sign in to Planscape** screen. Enter your email and password to log into Planscape. 
 
-**Note**: if you don’t receive a validation email, please check your spam folder.
+> **Note**: if you don’t receive a validation email, please check your spam folder.
 
 After creating your user account, you can edit your information or deactivate your user account at any time.
 
@@ -283,7 +283,7 @@ When you are creating a new plan, you should first review the areas you are inte
 
 Reviewing the data displayed in the maps helps you to identify your treatment planning area that meets the criteria you are looking to treat on the maps. 
 
-**Note**: It’s helpful to think about Plans and Scenarios as folders and files. A Plan acts like a folder, in which you can place all your Scenarios for this planning area. In the top navigation, you can jump from scenarios to plans the same way you navigate file folders. In the example below, you can click on “nyack to foresthill” to go back to the scenario listing page, and “Planning Areas” to return to the Plan home page.
+> **Note**: It’s helpful to think about Plans and Scenarios as folders and files. A Plan acts like a folder, in which you can place all your Scenarios for this planning area. In the top navigation, you can jump from scenarios to plans the same way you navigate file folders. In the example below, you can click on “nyack to foresthill” to go back to the scenario listing page, and “Planning Areas” to return to the Plan home page.
 
 ![Newplanname-nonumber](https://github.com/OurPlanscape/Planscape/assets/154492566/2c865a03-1c5b-4f53-a4d8-be1184af685a)
 
@@ -303,7 +303,7 @@ Fig8: Blue outline on the selected map.
 
 3. Mouse over to the area you want to select and click. Follow the directions on the screen to complete the drawing.
 
-    **Note**: When you have selected the area you want, click on the starting point to complete the drawing.
+    > **Note**: When you have selected the area you want, click on the starting point to complete the drawing.
 
 
 
@@ -317,7 +317,7 @@ Fig9: Drawing of a new area.
 4. Click **Done**. This opens the **Name your plan** dialog box on the screen.
 5. Give a name to the plan and click** Save**. This takes you to the Plan page. You can view the details of the area you have selected and add notes for your later reference.
 
-**Note**: It’s important to note the size of the planning area that you have created. When drawing a polygon, it’s very easy to create a planning area that is larger in acreage than you may want or need. Additionally, when you start creating scenarios, it’s important to remember the size of your planning area, as the scenario acreage needs to be between 20 and 80% of your overall planning area. For example, if your planning area is 100,000 acres, your scenario acreage needs to be between 20,000 and 80,000 acres.
+> **Note**: It’s important to note the size of the planning area that you have created. When drawing a polygon, it’s very easy to create a planning area that is larger in acreage than you may want or need. Additionally, when you start creating scenarios, it’s important to remember the size of your planning area, as the scenario acreage needs to be between 20 and 80% of your overall planning area. For example, if your planning area is 100,000 acres, your scenario acreage needs to be between 20,000 and 80,000 acres.
 
 
 ![Figure8-New-PlanPage](https://github.com/OurPlanscape/Planscape/assets/154492566/8fec3b7b-4675-4e13-a1da-1094cba7ef8f)
@@ -387,13 +387,13 @@ Fig14: Treatment Goals
 
  * **Constraints** -  You can choose either **Max acres to be treated** or **Max budget **as one of your constraints per scenario. 
 
-**Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. 
+> **Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. 
 
-    * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly.
-    * You can enter your maximum slope and distance from roads. Note that the more constraints that you input, the fewer acres the tool can identify for treatment. For initial scenarios, you may want to input only one of these variables.
-    * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there.
+ > * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly.
+ >  * You can enter your maximum slope and distance from roads. Note that the more constraints that you input, the fewer acres the tool can identify for treatment. For initial scenarios, you may want to input only one of these variables.
+ >  * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there.
 
-**Note**: The stand sizes represent the number of acres per stand. **Small **stand size equates to 10 acres/stand, **Medium** stand size is 100 acres/stand, and **Large **equates to 500 acres/stand. 
+> **Note**: The stand sizes represent the number of acres per stand. **Small** stand size equates to 10 acres/stand, **Medium** stand size is 100 acres/stand, and **Large** equates to 500 acres/stand. 
 
 
 ![Figure12-Constraints](https://github.com/OurPlanscape/Planscape/assets/154492566/98b1e8d6-6acd-4791-aec1-72db8621cd44)
@@ -419,7 +419,7 @@ Fig16: Exclude Areas
 
 Fig17: Scenario with results
 
-**Note**: if your scenario fails, it is likely because there are too many constraints applied. Constraints reduce the amount of available land on which the project areas can be identified. To reduce failure events, ensure that you set the maximum available acreage, limit constraints and exclusion areas. If your scenario continues to fail, eliminate all constraints and then add them back in iteratively. It can be challenging to identify which constraint is causing the failure. We recommend running all biodiversity questions, and the "Reduce fire risk to the WUI" question with SMALL stand size selected. 
+> **Note**: if your scenario fails, it is likely because there are too many constraints applied. Constraints reduce the amount of available land on which the project areas can be identified. To reduce failure events, ensure that you set the maximum available acreage, limit constraints and exclusion areas. If your scenario continues to fail, eliminate all constraints and then add them back in iteratively. It can be challenging to identify which constraint is causing the failure. We recommend running all biodiversity questions, and the "Reduce fire risk to the WUI" question with SMALL stand size selected. 
 
 You can save the metrics output as a .csv file for input into Excel or Google Sheets for further analysis. You can also print or save the map as a shape file.
 
@@ -464,6 +464,29 @@ The graphs on the Results page in Figure 17 provide information on the secondary
 
 All of the metrics output is available in a .csv file for import into other tools. A shapefile of the project areas can also be generated.
 
+## Collaboration
+
+Planscape supports collaborating with other members of your planning team easier for you.
+
+
+### Map Sharing
+
+Map views that are created in Explore can easily be shared with anyone. Users do not need to have an account or be logged in to share or open shared maps. 
+
+To share map views created in Explore, simply click on the “Share” button in the menu bar. 
+
+
+![Figure18-Sharemap](https://github.com/OurPlanscape/Planscape/assets/154492566/d7e7a366-c332-4250-93cc-7b9e6a84a277)
+
+_Fig 18: Share option when you explore maps_
+
+The “Share” button will open a dialog box that will allow you to copy the URL to share out the link with other users. 
+
+![Figure19-Mapsharelink](https://github.com/OurPlanscape/Planscape/assets/154492566/35d0314f-976b-47eb-8bb7-846e0ca13ea6)
+
+_Fig 19: Map link to share_
+
+When the other users you share the link with receives and activates the link, they will be taken into the Planscape application and directly to the map view that was shared with them.
 
 ## How ForSys Supports Deriving Treatment Questions
 
