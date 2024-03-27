@@ -724,10 +724,10 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    <td><strong>Reduce Fire Risk to Riparian Habitat</strong>
    </td>
    <td>Where are the priority opportunities to effectively reduce high severity fire risk to riparian habitats? 
-<p>
-1) Probability of Fire Severity (High)
  </td>
-1) Total Fuel Exposed to Fire is > 0, 
+<td>1) Probability of Fire Severity (High)
+ </td>
+<td>1) Total Fuel Exposed to Fire is > 0, 
 <p>
 2) CWHR Vegetation - CWHR Code is not ASP or DRI or MHC or VRI or POS or MRI or DSW or WTM or EST or MAR or RIV
    </td>
@@ -737,8 +737,7 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    </td>
    <td>For a selected area of interest, ForSys results should show areas adjacent to/along the margins of spotted owl habitats with high severity fire risk.
    </td>
-<p>
-1) Probability of Fire Severity (High), 
+<td>1) Probability of Fire Severity (High), 
    </td>
    <td>1) Probability of Fire Severity (High) is > 0, 
 <p>
