@@ -2,13 +2,13 @@
   <tr>
    <td><strong>Revision</strong>
    </td>
-   <td><strong>1.6</strong>
+   <td><strong>1.7</strong>
    </td>
   </tr>
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>February 29, 2024</strong>
+   <td><strong>April 1, 2024</strong>
    </td>
   </tr>
 </table>
@@ -267,6 +267,8 @@ The planning capabilities of Planscape are built on top of [ForSys](https://www.
 
 ### Creating New Plans
 
+Currently, plan creation is only available for the Sierra Nevada and Southern California regions. New regions will be added in spring of 2024. If you are in Explore in North Coast or Central California and try to start to create a plan, you’ll receive an error message in your scenario results. 
+
 You can create a new plan by doing one of the following:
 
 
@@ -454,7 +456,7 @@ Fig20: Project areas
 
 In Figure 17 above, the score column lists the score derived by the calculation behind the treatment goal question, combined with the available acreage and stand size. It’s important to understand what has gone into the formula to derive these outputs. For more information, see [How ForSys Supports Deriving Treatment Questions](#how-forsys-supports-deriving-treatment-questions-22).
 
-Different treatment goals will generate different project areas within a planning area. For example, determining where to best treat the land to prevent high severity fire may have very different results from determining where to best treat to protect spotted owl habitat. This is why it’s important to run multiple different scenarios per planning area to understand the optimal treatment areas for different needs. 
+Different treatment goals will generate different project areas within a planning area. For example, determining where to best treat the land to prevent high severity fire may have very different results from determining where to best treat to protect spotted owl habitat. This is why it’s important to run multiple different scenarios per planning area to understand the optimal treatment areas for different needs. Also note that the treatment goal questions are different based on the region in which you are doing your planning, based on the ecology of regions. Some treatment goals may not be applicable to all regions.
 
 Total available acreage is another important variable in determining project areas. If you run a budget constrained scenario, it’s likely that you will have fewer project areas. For larger available acreage, it’s likely that more project areas will be identified.
 
@@ -493,6 +495,7 @@ When the other users you share the link with receives and activates the link, th
 As mentioned above, [ForSys](http://www.forsysplanning.org) is used to calculate the project areas for the defined scenarios. ForSys calculates treatment areas based on the input of specific **Primary Metrics** and **Thresholds**. For the **Treatment Goals** used in Scenario Planning, Planscape has pre-determined the primary metrics and thresholds for each question. At this time, these are not user modifiable parameters. However, it is important for the planner to understand the metrics that are used in each of these questions. 
 
 Note that the primary metrics are derived from a specific RRK data layer. The thresholds are also derived from the RRKs, however some of those parameters are operational layers that are not available to view in the map view, but can be found in the specific metrics dictionary for that region. 
+
 
 **Treatment Question Detail for the Sierra Nevada Region**
 
@@ -669,6 +672,143 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    </td>
   </tr>
 </table>
+
+
+**Treatment Question Detail for the Southern California Region**
+
+
+<table>
+  <tr>
+   <td><strong>Treatment Goal</strong>
+   </td>
+   <td><strong>Detail</strong>
+   </td>
+   <td><strong>Primary Metrics</strong>
+   </td>
+   <td><strong>Threshold Layers</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>High Severity Fire Areas</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results will identify areas with the highest probability of high severity fire
+   </td>
+   <td>Probability of Fire Severity (High)
+   </td>
+   <td>Probability of Fire Severity (High) > 0
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Reduce WUI Fire Risk</strong>
+   </td>
+   <td>For a selected area of interest, ForSys should identify areas for fuels reduction treatment within Wildland Urban Interface (Intermix and Interface/Defense Zone).
+   </td>
+   <td>Equal Weighting Of: 
+<p>
+1) Structure Exposure Score
+<p>
+2) Damage Potential
+<p>
+3) Probability of Fire Severity (High)
+   </td>
+   <td>1) Wildland Urban Interface is = "1" and "2"   
+<p>
+2) Probability of Fire Severity (High) is > "0", 
+<p>
+3) Structure Exposure Score is not "SES 1", 
+<p>
+4) WUI Damage Potential is not "0", (and is 1, 2, 3, 4, or 5),  
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Reduce Fire Risk to Riparian Habitat</strong>
+   </td>
+   <td>Where are the priority opportunities to effectively reduce high severity fire risk to riparian habitats? 
+<p>
+1) Probability of Fire Severity (High)
+ </td>
+1) Total Fuel Exposed to Fire is > 0, 
+<p>
+2) CWHR Vegetation - CWHR Code is not ASP or DRI or MHC or VRI or POS or MRI or DSW or WTM or EST or MAR or RIV
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Reduce Fire Risk in Owl Habitat</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas adjacent to/along the margins of spotted owl habitats with high severity fire risk.
+   </td>
+<p>
+1) Probability of Fire Severity (High), 
+   </td>
+   <td>1) Probability of Fire Severity (High) is > 0, 
+<p>
+2) California Spotted Owl habitat  = 0 (areas suitable for treatment should not be associated with owl habitat and  stands closest to habitat should get priority)
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Identify Wildlife Rich Areas Exposed to Fire</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas that have both relatively high native wildlife species richness (fauna) and high severity fire risk
+   </td>
+   <td>Equal weighting of: 
+<p>
+1) Probability of Fire Severity (High) 
+<p>
+2) Wildlife Species Richness 
+   </td>
+   <td>1) Probability of Fire Severity (High) is > 0 
+<p>
+2) Wildlife Species Richness is > 0
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Threatened/Endangered Species Exposed to Fire</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas that have both relatively high threatened/ endangered species richness (fauna) and high severity fire risk
+   </td>
+   <td>Equal weighting of:
+<p>
+1) Probability of Fire Severity (High) 
+<p>
+2) Threatened/Endangered Vertebrate Species Richness
+   </td>
+   <td>1) Probability of Fire Severity (High) is > 0, and 
+<p>
+2) Threatened/Endangered Vertebrate Species Richness is > 0
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Areas with Long Term Carbon Storage</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas with relatively elevated tree biomass carbon 
+   </td>
+   <td>Equal weighting of:
+<p>
+   <td>1) Aboveground Live Tree Carbon
+<p>
+   <td>1) Probability of Fire Severity (High)
+   </td>
+   <td>Total Aboveground Carbon > 0 Mg C/ha
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Reduce Fire Risk in Carbon Sinks</strong>
+   </td>
+   <td>What areas support elevated above ground carbon and could be managed to reduce exposure to high severity fire events?
+   </td>
+   <td>Equal Weighting of:
+<p>
+1) Probability of Fire Severity (High)
+<p>
+2) Total Aboveground Carbon 
+   </td>
+   <td>1) Probability of Fire Severity (High) > 0, 
+<p>
+2) Total Aboveground Carbon > 0 Mg C/ha
+   </td>
+  </tr>
+</table>
+
 
 
 In future versions of Planscape, we will enable users to choose their own variables directly. That capability is not available at this time. 
