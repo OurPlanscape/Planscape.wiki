@@ -783,7 +783,7 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    </td>
    <td>Equal weighting of:
 <p>
-   <td>1) Aboveground Live Tree Carbon, and
+   1) Aboveground Live Tree Carbon, and
 <p>
   2) Probability of Fire Severity (High)
    </td>
