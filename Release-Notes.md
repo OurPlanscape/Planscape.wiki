@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+ <td>24.04.01
+   </td>
+   <td>Added Planning capabilities for the Southern California Region. RRK layers are updated in Explore for Southern California, Central Coast and North Coast regions.
+   </td>
+  </tr>
+  <tr>
    <td>24.02.28
    </td>
    <td>Added Collaboration for Explore Map sharing, Planning improvements, and Account/Password Management bug fixes.
@@ -75,14 +81,12 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.02.28 includes collaboration, updates to WUI and Spotted Owl planning and updates to account management:
+Planscape release 24.04.01 adds Planning capabilities for the Southern California region:
 
 
-* Collaboration - Ability to share Explore maps with other users.
-* Account management - Removal of password expiration and bug fixes.
-* Updates to ForSys scenarios for WUI and California Spotted Owl Habit planning configurations.
-* Interface update to the Planning area page.
-* Email improvements for users trying to reset their password before they have an account.
+* Planning: full functionality for Southern California
+* Explore: updates to the Southern California, Central Coast and North Coast regions to match the most recent RRK updates from the taskforce.
+* Minor bug fixes.
 
 
 ## Features
@@ -91,7 +95,7 @@ This Planscape release has one primary feature:
 
 
 
-* Users can now share maps that are created in Explore with other users.
+* Users can now do planning in the Southern California region.
 
 
 ## System Requirements
@@ -142,8 +146,11 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 * [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
 * [Data Dictionary for Sierra Nevada](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) 
 * [Sierra Nevada Regional Resource Kit Metric Dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf)
+* [Regional Resource Kit for Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/)
+* [Data Dictionary for Southern California](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf) 
+* [Southern California Regional Resource Kit Data](https://rrk.sdsc.edu/socal.html)
 
 
 ## What’s coming?
 
-The next major release will add planning support for the Southern California region.
+The next major release will add collaboration support.
