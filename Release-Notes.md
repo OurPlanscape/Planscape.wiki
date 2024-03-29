@@ -143,8 +143,7 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 
 * [Planscape User’s Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
 * [Frequently Asked Questions](https://www.planscape.org/faqs#h.hsgr5754lym3)
-* [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/)
-* [Data Dictionary for Sierra Nevada](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) 
+* [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) 
 * [Sierra Nevada Regional Resource Kit Metric Dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf)
 * [Regional Resource Kit for Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/)
 * [Data Dictionary for Southern California](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf) 
