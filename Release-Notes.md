@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+ <td>24.04.15
+   </td>
+   <td>Added Planning Collaboration capabilities, including the ability to share plans at different access levels, have collaborators create scenarios, add notes and archive plans. 
+   </td>
+  </tr>
+  <tr>
  <td>24.04.01
    </td>
    <td>Added Planning capabilities for the Southern California Region. RRK layers are updated in Explore for Southern California, Central Coast and North Coast regions.
@@ -81,21 +87,25 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.04.01 adds Planning capabilities for the Southern California region:
+Planscape release 24.04.15 adds Collaboration capabilities to Planning:
 
 
-* Planning: full functionality for Southern California
-* Explore: updates to the Southern California, Central Coast and North Coast regions to match the most recent RRK updates from the taskforce.
-* Minor bug fixes.
+* Share Plans
+* Assign different user level types to users: Owner, Collaborator, Viewer
+* Allows collaborators and owners to make new scenarios in shared plans
+* Expands note functionality for use by all user levels
+* Allows owners and creators to archive existing plans.
 
 
 ## Features
 
-This Planscape release has one primary feature: 
+This Planscape release has three primary feature: 
 
 
 
-* Users can now do planning in the Southern California region.
+* Users can now collaborate within shared planning areas
+* Expanded note functionality
+* Plan archival
 
 
 ## System Requirements
