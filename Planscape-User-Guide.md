@@ -468,7 +468,7 @@ All of the metrics output is available in a .csv file for import into other tool
 
 ## Collaboration
 
-Planscape supports collaborating with other members of your planning team easier for you.
+Planscape makes collaborating with other members of your planning team easier.
 
 
 ### Map Sharing
@@ -489,6 +489,82 @@ The “Share” button will open a dialog box that will allow you to copy the UR
 _Fig 19: Map link to share_
 
 When the other users you share the link with receives and activates the link, they will be taken into the Planscape application and directly to the map view that was shared with them.
+
+### Sharing and Collaborating on Planning Areas
+
+Collaboration is a key part of developing landscape treatment plans. Because you will want to both allow other people to look at your plans, and create their own scenarios based on their expertise, Planscape allows you to share your Planning Areas, and their associated Scenarios, with other users that you select. There are four access levels for Plans with different capabilities:
+
+* Creator
+> Creates the original planning area. Creator cannot be assigned to any other users. If a “Creator” leaves the project, the Owner can facilitate their tasks.
+> Can access planning area
+> Can delete planning areas
+> Can create scenarios
+> Can view all scenarios
+> Can invite others to planning areas
+* Owner
+> Can access planning area
+> Can view all scenarios
+> Create scenarios
+> Can invite others to planning areas
+> Can change Collaborator and Viewer access permissions
+* Collaborator
+> Can access planning area
+> Can view all scenarios
+> Create scenarios
+* Viewer
+> Can access planning area
+> Can view all scenarios
+
+#### How to share a Planning Area
+There are two ways to share a Planning area. 
+1. Start from the Planning Area main page which lists all of your plans, select the plan you want to share, and then select the “Share” button at the bottom of the screen. A popup will then let you enter the email address of the person you want to share with, with options to let them be “Owner”, “Collaborator” or “Viewer”. Enter the email address and select the access level, then select “Done”. This will send an email to invite the shared user into the plan. This popup also lists the other collaborators in that Plan and their access levels.
+
+(insert Share screen image)
+
+2. Start from the Plan Scenario list page, and select “Share” from the menu bar. Note that you are not just sharing a scenario, you are sharing the entire Plan. The same popup will appear after you select “Share”, prompting you to add an email address and select the access level. 
+
+(insert scenario list page with sharing circled)
+
+If a Creator or Owner wants to change access permissions, they will need to select the “Share” button, which lists the users and their access levels. They can then change permissions from that screen, including removing access.
+
+**Receiving Collaboration Invitations**
+
+After sending the invitation to join in the plan, the user(s) will receive email invitations.  Those invitations will include a link to the planning area. 
+
+Users need to be logged in to access a plan. If the invitee is not yet a user, then they will need to create an account by selecting “Create an Account” or “Sign In” on the Planscape home page. If the invitee was issued an invitation to collaborate, then the email will read “You have been invited to **collaborate** on Planning Area xyz.”  If the invitee is a viewer, then the email will read “You have been invited to **view** “Planning Area xyz.”
+
+If your invitee does not receive an email, please have them check their spam folder. 
+
+**Viewing Shared Plans and Scenarios**
+
+Once a plan has been shared, you will be able to see plans that you have been invited to on your Planning Areas page. When you go into that planning area, you will see any scenarios that have been created by your plan collaborators. Note in the image above that you will be able to use the toggle to show only your scenarios, or all scenarios. 
+
+Likewise on the Planning Areas page, if you click on the “Creator” title at the top of that column, it will toggle between showing most recent plans, or plans listed by the creator in alphabetical order.
+
+### Planning Area Notes
+
+To facilitate collaboration, “Notes” can be added to planning areas by any plan collaborator. Notes are simple text comments that are made by users to add context or information about the plan.
+
+(insert notes image)
+
+To add a note, click on the “Notes” tab at the top left of the scenarios screen, and start to type your note into the “Add a Note” box at the bottom of the column. The user name and date the note was created will be added to the Notes list, in sequential order by time. Notes can be deleted by clicking on the ellipse next to the note.
+
+**Archiving Scenarios**
+
+Because plans may contain many scenarios, some of which may become outdated, scenarios may be archived. Scenarios have two states: Active and Archived. Any scenario can be archived, and archived scenarios can be restored.
+
+Planning area creators, owners, and scenario creators can archive and restore scenarios. Viewers cannot archive or restore scenarios. However, anyone who has access to a plan can view all scenarios, including archived scenarios. 
+
+(insert archive screen)
+
+Scenarios can be archived by selecting a scenario and clicking on the “Archive” button.
+
+(insert restore screen)
+
+Archived scenarios can be restored to the active column by selecting the scenario and clicking on the “Restore” button. 
+
+
+
 
 ## How ForSys Supports Deriving Treatment Questions
 
