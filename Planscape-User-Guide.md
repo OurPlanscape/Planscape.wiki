@@ -495,6 +495,7 @@ When the other users you share the link with receives and activates the link, th
 Collaboration is a key part of developing landscape treatment plans. Because you will want to both allow other people to look at your plans, and create their own scenarios based on their expertise, Planscape allows you to share your Planning Areas, and their associated Scenarios, with other users that you select. There are four access levels for Plans with different capabilities:
 
 **Creator**
+
 <li> Creates the original planning area. Creator cannot be assigned to any other users. If a “Creator” leaves the project, the Owner can facilitate their tasks.</li>
 <li> Can access planning area</li>
 <li> Can delete planning areas</li>
@@ -503,6 +504,7 @@ Collaboration is a key part of developing landscape treatment plans. Because you
 <li> Can invite others to planning areas</li>
 
 **Owner**
+
 <li> Can access planning area</li>
 <li> Can view all scenarios</li>
 <li> Create scenarios</li>
@@ -510,11 +512,13 @@ Collaboration is a key part of developing landscape treatment plans. Because you
 <li> Can change Collaborator and Viewer access permissions</li>
 
 **Collaborator**
+
 <li> Can access planning area</li>
 <li> Can view all scenarios</li>
 <li> Create scenarios</li>
 
 **Viewer**
+
 <li> Can access planning area</li>
 <li> Can view all scenarios</li>
 
