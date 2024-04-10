@@ -526,11 +526,15 @@ Collaboration is a key part of developing landscape treatment plans. Because you
 There are two ways to share a Planning area. 
 1. Start from the Planning Area main page which lists all of your plans, select the plan you want to share, and then select the “Share” button at the bottom of the screen. A popup will then let you enter the email address of the person you want to share with, with options to let them be “Owner”, “Collaborator” or “Viewer”. Enter the email address and select the access level, then select “Done”. This will send an email to invite the shared user into the plan. This popup also lists the other collaborators in that Plan and their access levels.
 
-(insert Share screen image)
+<img width="1512" alt="Main plan screen sharing with popup" src="https://github.com/OurPlanscape/Planscape/assets/153860764/e347c298-0a55-456e-94e9-208780da3359">
+
+_Collaboration Figure 1_
 
 2. Start from the Plan Scenario list page, and select “Share” from the menu bar. Note that you are not just sharing a scenario, you are sharing the entire Plan. The same popup will appear after you select “Share”, prompting you to add an email address and select the access level. 
 
-(insert scenario list page with sharing circled)
+<img width="1512" alt="collab sharing images" src="https://github.com/OurPlanscape/Planscape/assets/153860764/aba3653f-10fe-4844-9f1b-10ca907a569b">
+
+_Collaboration Figure 2_
 
 If a Creator or Owner wants to change access permissions, they will need to select the “Share” button, which lists the users and their access levels. They can then change permissions from that screen, including removing access.
 
@@ -552,7 +556,9 @@ Likewise on the Planning Areas page, if you click on the “Creator” title at 
 
 To facilitate collaboration, “Notes” can be added to planning areas by any plan collaborator. Notes are simple text comments that are made by users to add context or information about the plan.
 
-(insert notes image)
+<img width="1508" alt="notes screenshot" src="https://github.com/OurPlanscape/Planscape/assets/153860764/6896b86c-e4e6-42dc-b826-67785799efb8">
+
+_Collaboration Figure 3_
 
 To add a note, click on the “Notes” tab at the top left of the scenarios screen, and start to type your note into the “Add a Note” box at the bottom of the column. The user name and date the note was created will be added to the Notes list, in sequential order by time. Notes can be deleted by clicking on the ellipse next to the note.
 
@@ -562,11 +568,15 @@ Because plans may contain many scenarios, some of which may become outdated, sce
 
 Planning area creators, owners, and scenario creators can archive and restore scenarios. Viewers cannot archive or restore scenarios. However, anyone who has access to a plan can view all scenarios, including archived scenarios. 
 
-(insert archive screen)
+<img width="1508" alt="first archive page" src="https://github.com/OurPlanscape/Planscape/assets/153860764/4350cbc0-733d-4bc9-b1b0-aae8533a612f">
+
+_Collaboration Figure 4_
 
 Scenarios can be archived by selecting a scenario and clicking on the “Archive” button.
 
-(insert restore screen)
+<img width="1508" alt="archived scenario list" src="https://github.com/OurPlanscape/Planscape/assets/153860764/6a8511ab-85af-4df8-8f7b-7ecd4e46c700">
+
+_Collaboration Figure 5_
 
 Archived scenarios can be restored to the active column by selecting the scenario and clicking on the “Restore” button. 
 
