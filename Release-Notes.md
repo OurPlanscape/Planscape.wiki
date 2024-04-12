@@ -11,7 +11,7 @@
   <tr>
  <td>24.04.15
    </td>
-   <td>Added Planning Collaboration capabilities, including the ability to share plans at different access levels, have collaborators create scenarios, add notes and archive plans. 
+   <td>Added Planning Collaboration capabilities, including the ability to share plans at different access levels, have collaborators create scenarios, add notes and archive plans. New home page.
    </td>
   </tr>
   <tr>
@@ -96,16 +96,21 @@ Planscape release 24.04.15 adds Collaboration capabilities to Planning:
 * Expands note functionality for use by all user levels
 * Allows owners and creators to archive existing plans.
 
+It also includes an updated home page, improved error messages and updated metrics for the Central California RRK.
+
 
 ## Features
 
-This Planscape release has three primary feature: 
+This Planscape release has six primary features: 
 
 
 
 * Users can now collaborate within shared planning areas
 * Expanded note functionality
 * Plan archival
+* Updated metrics for Central California RRKs
+* New home page
+* Improved scenario error messages
 
 
 ## System Requirements
@@ -162,4 +167,4 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 
 ## What’s coming?
 
-The next major release will add collaboration support.
+The next major release will add support for planning in the North Coast region.
