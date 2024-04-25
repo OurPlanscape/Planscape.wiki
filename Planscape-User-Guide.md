@@ -968,10 +968,10 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    <td>For a selected area of interest, ForSys results should show areas with greatest probability of high severity fire and lowest quality Pacific Fisher habitat. 
    </td>
    <td>Probability of High Severity Fire
-</td>
- </td>1) Probability of Fire Severity (High) is > "0", 
+   </td>
+   <td>1) Probability of High Severity Fire is > 0 
 <p>
-2) Pacific Fisher Predicted Habitat > 0 and < 0.25  (areas suitable for treatment should not be associated with higher quality pacific fisher habitat).
+2) Pacific Fisher Predicted Habitat > 0 and < 0.25  (areas suitable for treatment should not be associated with higher quality pacific fisher habitat)
   </td>
   </tr>
   <tr>
