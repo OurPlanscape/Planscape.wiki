@@ -951,14 +951,14 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
 <td><strong>Areas for Prescribed Burns</strong>
    </td>
    <td>For a selected area of interest, ForSys should identify where existing conditions would allow for prescribed burning with minimal pre-treatment of vegetation.
-   </td> 
-FRID Condition Class for Departure
    </td>
-   <td>1) FRID Condition Class is "1" (i.e., 0 to 33% departure)
+   <td>FRID Condition Class for Departure
+   </td>
+   <td>1) Probability of High Severity Fire is > 0 and &lt; 0.2, 
 <p>
-2) Probability of High Fire Severity is > 0 and < 0.2 
+2) FRID Condition Class is "1" (i.e., 0 to 33% departure)
 <p>
-3) Is Not Wildland Urban Interface (WUI = "0") This is an operational layer 
+3) is Not Wildland Urban Interface (WUI = "0";) an operational layer 
    </td>
   </tr>
   <tr>
