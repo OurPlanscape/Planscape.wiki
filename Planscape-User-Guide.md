@@ -8,7 +8,7 @@
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>April 1, 2024</strong>
+   <td><strong>April 29, 2024</strong>
    </td>
   </tr>
 </table>
@@ -267,7 +267,7 @@ The planning capabilities of Planscape are built on top of [ForSys](https://www.
 
 ### Creating New Plans
 
-Currently, plan creation is only available for the Sierra Nevada and Southern California regions. New regions will be added in spring of 2024. If you are in Explore in North Coast or Central California and try to start to create a plan, you’ll receive an error message in your scenario results. 
+Currently, plan creation is only available for the Sierra Nevada, Southern California and Northern California regions. The Central Coast region will be added in spring of 2024. If you are in Explore in the Central Coast region and try to start to create a plan, you’ll receive an error message in your scenario results. 
 
 You can create a new plan by doing one of the following:
 
@@ -319,7 +319,7 @@ Fig9: Drawing of a new area.
 4. Click **Done**. This opens the **Name your plan** dialog box on the screen.
 5. Give a name to the plan and click** Save**. This takes you to the Plan page. You can view the details of the area you have selected and add notes for your later reference.
 
-> **Note**: It’s important to note the size of the planning area that you have created. When drawing a polygon, it’s very easy to create a planning area that is larger in acreage than you may want or need. Additionally, when you start creating scenarios, it’s important to remember the size of your planning area, as the scenario acreage needs to be between 20 and 80% of your overall planning area. For example, if your planning area is 100,000 acres, your scenario acreage needs to be between 20,000 and 80,000 acres.
+> **Note**: It’s important to note the size of the planning area that you have created. When drawing a polygon, it’s very easy to create a planning area that is larger in acreage than you may want or need. Additionally, when you start creating scenarios, it’s important to remember the size of your planning area, as the scenario acreage needs to be between 20 and 80% of your overall planning area. For example, if your planning area is 100,000 acres, your scenario acreage needs to be between 20,000 and 80,000 acres. The minimum planning area size is 100 acres.
 
 
 ![Figure8-New-PlanPage](https://github.com/OurPlanscape/Planscape/assets/154492566/8fec3b7b-4675-4e13-a1da-1094cba7ef8f)
@@ -379,7 +379,7 @@ Fig13: Create scenario
 
 3. In the left pane, enter a name for your scenario and select options for the following based on your treatment goals:
     * **Name your Scenario - ** When you name your scenario, it is** **recommended to include treatment type/acreage/stand size to make sure you can find specific information easily among multiple scenarios. For example: HiSev, 100k, Med to represent a scenario comprised of High Severity Fire Areas, 100K acres and Medium stand size.
-    * **Treatment Goals** - You can select only one treatment goal per scenario. Select one treatment goal from the options. 
+    * **Treatment Goals** - You can select only one treatment goal per scenario. Select one treatment goal from the options. Note, the treatment goals differ for each region.
 
 
 ![Figure11-TreatmentGoals](https://github.com/OurPlanscape/Planscape/assets/154492566/72942aaa-2479-47cc-9c65-1bf7fc3ba3f2)
@@ -403,7 +403,7 @@ Fig14: Treatment Goals
 Fig15: Scenario Constraints
 
 
- * **Exclude Areas** - If you want to exclude any of the six listed areas from your scenario, select them. You can choose more than one exclusion, although the more you exclude, the less land that Planscape will be able to identify for treatment. 
+ * **Exclude Areas** - If you want to exclude any of the six listed areas from your scenario, select them. You can choose more than one exclusion, although the more you exclude, the less land that Planscape will be able to identify for treatment. Choosing too many exclusions will increase the likelihood that your scenario may fail due to lack of available land to treat. 
 
         
 ![Figure13-ExcludeAreas](https://github.com/OurPlanscape/Planscape/assets/154492566/abfee061-e1a0-492f-818f-180d085fa908)
@@ -901,6 +901,185 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
   </tr>
 </table>
 
+**Treatment Question Detail for the Northern California Region**
+
+
+<table>
+  <tr>
+   <td><strong>Treatment Goal</strong>
+   </td>
+   <td><strong>Detail</strong>
+   </td>
+   <td><strong>Primary Metrics</strong>
+   </td>
+   <td><strong>Threshold Layers</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>High Severity Fire Areas</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results will identify areas with the highest probability of high severity fire
+   </td>
+   <td>Probability of Fire Severity (High)
+   </td>
+   <td>Probability of Fire Severity (High) > 0
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Reduce WUI Fire Risk</strong>
+   </td>
+   <td>For a selected area of interest, ForSys should identify areas for fuels reduction treatment within Wildland Urban Interface (Intermix and Interface/Defense Zone).
+   </td>
+   <td>Equal Weighting Of: 
+<p>
+1) Structure Exposure Score
+<p>
+2) Damage Potential
+   </td>
+   <td>1) Damage Potential is greater than "Very Low" (is equal to 1, 2, 3, 4, or 5),  
+<p>
+2) Probability of Fire Severity (High) is > "0", 
+<p>
+3) Structure Exposure Score is > "0", 
+  </td>
+  </tr>
+  <tr>
+
+<td><strong>Areas for Prescribed Burns</strong>
+   </td>
+   <td>For a selected area of interest, ForSys should identify where existing conditions would allow for prescribed burning with minimal pre-treatment of vegetation.
+   </td> 
+FRID Condition Class for Departure
+   </td>
+   <td>1) FRID Condition Class is "1" (i.e., 0 to 33% departure)
+<p>
+2) Probability of High Fire Severity is > 0 and < 0.2 
+<p>
+3) Is Not Wildland Urban Interface (WUI = "0") This is an operational layer 
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Reduce Fire Risk to Pacific Fisher Habitat</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas with greatest probability of high severity fire and lowest quality Pacific Fisher habitat. 
+   </td>
+   <td>Probability of High Severity Fire
+ </td>1) Probability of Fire Severity (High) is > "0", 
+<p>
+2) Pacific Fisher Predicted Habitat > 0 and < 0.25  (areas suitable for treatment should not be associated with higher quality pacific fisher habitat).
+  </td>
+  </tr>
+  <tr>
+
+<td><strong>Reduce Fire Risk to Riparian Habitat</strong>
+   </td>
+   <td>For a selected area of interest, ForSys should identify the priority opportunities to effectively reduce high severity fire risk to riparian habitats.
+   </td> 
+   <td>Equal weighting of:
+1) Probability of High Fire Severity
+<p>
+2) Wildfire Hazard Potential 
+ </td> 
+1) Probability of High Fire Severity is > 0  
+<p>
+2) Wildlife Hazard Potential is > 0
+<p>
+3) Riparian Habitat (is not Riparian Habitat code = "0")
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Reduce Fire Risk to Northern Spotted Owl Habitat</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas with greatest probability of high severity fire and lowest quality NSPO nesting/roosting habitat.
+ </td>
+ <td>Equal weighting of:
+1) Probability of High Fire Severity
+<p>
+2) Invert of NSO nesting/roosting
+ </td> 
+<td>1) Probability of High Severity Fire is > 0, 
+<p>
+2) Northern Spotted Owl Nesting/Roosting Forest <= 800
+<p>
+3) Cover Type Suitability Index is > 0 and < 800 (areas suitable for treatment should not be associated with high suitability northern spotted owl nesting/roosting habitat).
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Identify Wildlife Rich Areas Exposed to Fire</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas that have both relatively high native wildlife species richness (fauna) and high severity fire risk
+   </td>
+   <td>Equal weighting of: 
+<p>
+1) Probability of Fire Severity (High) 
+<p>
+2) Wildlife Species Richness 
+   </td>
+   <td>1) Probability of Fire Severity (High) is > 0 
+<p>
+2) Wildlife Species Richness is > 0
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Threatened/Endangered Species Exposed to Fire</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas that have both relatively high threatened/ endangered species richness (fauna) and high severity fire risk
+   </td>
+   <td>Equal weighting of:
+<p>
+1) Probability of High Severity Fire
+<p>
+2) Threatened/Endangered Vertebrate Species Richness
+   </td>
+   <td>1) Probability of High Severity Fire is > 0 
+<p>
+2) Threatened/Endangered Vertebrate Species Richness is > 0
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Areas Supporting Elevated Aboveground Carbon</strong>
+   </td>
+   <td>FFor a selected area of interest, ForSys results should show areas with the greatest levels of Total Aboveground Carbon
+   </td>
+   <td>Equal weighting of:
+<p>
+   1) Aboveground Live Tree Carbon
+<p>
+  2) Aboveground Carbon Turnover Time
+   </td>
+   <td>1) Total Aboveground Carbon > 0 Mg C/ha
+<p>
+2) Aboveground Carbon Turnover Time > 0 years
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Reduce Fire Risk in Carbon Sinks</strong>
+   </td>
+   <td>For a selected area of interest, show areas with the greatest levels of Total Aboveground Carbon and elevated probability of high severity fire.
+   </td>
+   <td>Equal Weighting of:
+<p>
+1) Probability of High Severity Fire
+<p>
+2) Total Aboveground Carbon
+<p>
+3) Aboveground Carbon Turnover Time 
+   </td>
+   <td>1) Probability of High Severity Fire > 0, 
+<p>
+2) Total Aboveground Carbon > 0 Mg C/ha
+<p>
+3) Aboveground Carbon Turnover Time > 0 years
+   </td>
+  </tr>
+</table>
 
 
 In future versions of Planscape, we will enable users to choose their own variables directly. That capability is not available at this time. 
