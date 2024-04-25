@@ -976,23 +976,25 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
   </tr>
   <tr>
 
-<td><strong>Reduce Fire Risk to Riparian Habitat</strong>
+   <td><strong>Reduce Fire Risk to Riparian Habitat</strong>
    </td>
-   <td>For a selected area of interest, ForSys should identify the priority opportunities to effectively reduce high severity fire risk to riparian habitats.
-   </td> 
-   <td>Equal weighting of:
-1) Probability of High Fire Severity
+   <td>Where are the priority opportunities to effectively reduce high severity fire risk to riparian habitats? 
+ </td>
+<td>Equal Weighting of:
+<p> 
+1) Probability of Fire Severity (High)
 <p>
-2) Wildfire Hazard Potential 
-</td>
- </td>1) Probability of High Fire Severity is > 0  
+2) Wildfire Hazard Potential
+ </td>
+<td>1) Probability of High Severity Fire is > 0
 <p>
-2) Wildlife Hazard Potential is > 0
+2) Wildfire Hazard Potential > 0
 <p>
 3) Riparian Habitat (is not Riparian Habitat code = "0")
    </td>
   </tr>
   <tr>
+  
 
    <td><strong>Reduce Fire Risk to Northern Spotted Owl Habitat</strong>
    </td>
