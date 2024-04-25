@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+<td>24.04.29
+   </td>
+   <td>Added Planning capabilities for the Northern California region. Updates made to better handle small planning areas.
+   </td>
+  </tr>
+  <tr>
  <td>24.04.15
    </td>
    <td>Added Planning Collaboration capabilities, including the ability to share plans at different access levels, have collaborators create scenarios, add notes and archive plans. New home page.
@@ -87,30 +93,20 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.04.15 adds Collaboration capabilities to Planning:
+Planscape release 24.04.29 adds planning capabilities for the Northern California region.
 
-
-* Share Plans
-* Assign different user level types to users: Owner, Collaborator, Viewer
-* Allows collaborators and owners to make new scenarios in shared plans
-* Expands note functionality for use by all user levels
-* Allows owners and creators to archive existing plans.
-
-It also includes an updated home page, improved error messages and updated metrics for the Central California RRK.
+It also includes updates to the planning logic to better handle small planning regions, 100-500 acres.
 
 
 ## Features
 
-This Planscape release has six primary features: 
+This Planscape release has three primary features: 
 
 
 
-* Users can now collaborate within shared planning areas
-* Expanded note functionality
-* Plan archival
-* Updated metrics for Central California RRKs
-* New home page
-* Improved scenario error messages
+* Creation of planning areas in Northern California
+* Creation of different scenario types in Northern California
+* Expanded secondary metrics are available for Northern California
 
 
 ## System Requirements
@@ -163,8 +159,10 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 * [Regional Resource Kit for Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/)
 * [Data Dictionary for Southern California](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf) 
 * [Southern California Regional Resource Kit Data](https://rrk.sdsc.edu/socal.html)
+* [Data Dictionary for Northern California](https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf)
+* [Northern California Regional Resource Kit Data] (https://rrk.sdsc.edu/norcal.html)
 
 
 ## What’s coming?
 
-The next major release will add support for planning in the North Coast region.
+The next major release will add support for planning in the Central Coast region.
