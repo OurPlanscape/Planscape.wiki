@@ -901,6 +901,7 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
   </tr>
 </table>
 
+
 **Treatment Question Detail for the Northern California Region**
 
 
@@ -916,6 +917,7 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    </td>
   </tr>
   <tr>
+
    <td><strong>High Severity Fire Areas</strong>
    </td>
    <td>For a selected area of interest, ForSys results will identify areas with the highest probability of high severity fire
@@ -966,6 +968,7 @@ FRID Condition Class for Departure
    <td>For a selected area of interest, ForSys results should show areas with greatest probability of high severity fire and lowest quality Pacific Fisher habitat. 
    </td>
    <td>Probability of High Severity Fire
+</td>
  </td>1) Probability of Fire Severity (High) is > "0", 
 <p>
 2) Pacific Fisher Predicted Habitat > 0 and < 0.25  (areas suitable for treatment should not be associated with higher quality pacific fisher habitat).
@@ -981,8 +984,8 @@ FRID Condition Class for Departure
 1) Probability of High Fire Severity
 <p>
 2) Wildfire Hazard Potential 
- </td> 
-1) Probability of High Fire Severity is > 0  
+</td>
+ </td>1) Probability of High Fire Severity is > 0  
 <p>
 2) Wildlife Hazard Potential is > 0
 <p>
