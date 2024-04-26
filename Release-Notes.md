@@ -104,9 +104,9 @@ This Planscape release has three primary features:
 
 
 
-* Creation of planning areas in Northern California
-* Creation of different scenario types in Northern California
-* Expanded secondary metrics are available for Northern California
+* Creation of planning areas and scenarios in Northern California
+* Ability to see acreage when drawing a planning area.
+* Help popup to identify when you have created a planning area that is too small.
 
 
 ## System Requirements
