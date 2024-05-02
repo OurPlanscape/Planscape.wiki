@@ -5,9 +5,8 @@ are
 * A Postgres database, with PostGIS extensions, for storing geometry, data layers, user
 input in the form of plans and scenarios, and user accounts;
 * A Django REST backend with GeoDjango extensions; and
-* An Angular frontend with Leaflet extensions for drawing maps.
-
-Planscape is also dependent on a Geoserver service for current condition data.
+* An Angular frontend with Leaflet extensions for drawing maps;
+* GeoServer - for serving raster and vector dataset to our map client.
 
 Two helpful tutorials for learning about this stack:
 
@@ -21,7 +20,7 @@ it's still helpful.
 
 We try to maintain the following development standards:
 
-* Use the Python 3.0 type system to catch errors early in the Django backend.  The
+* Use the Python type system to catch errors early in the Django backend.  The
 instructions below show how to see type errors in VSCode.
 * Write and maintain unit tests to go along with the code, with tests run automatically
 in GitHub.
@@ -37,6 +36,43 @@ You will need to ask a member of the
 group in order to make changes to the repository.
 
 # Development environment
+
+## Docker & Docker Compose
+
+We structured Planscape to have a corresponding Dockerfile, that includes all the necessary
+dependencies to run and develop Planscape locally. Right now, only the backend part of Planscape
+is  being built with Docker. We have a plan to create another Dockerfile to enable front-end
+developer to easily collaborate.
+
+### Requirements
+
+1. Docker & Docker Compose
+
+### How to develop using Docker
+
+Make sure you have all the requirements in the previous section installed in your machine.
+
+1. Clone the repository from GitHub
+1. Create your `.env` file in the project repository root. You can copy the `.env.sample` file
+   and tweak some of the environment variables, if necessary. All the `PLANSCAPE_DATABASE_*` variables are
+   correctly configured for the Dockerfile.
+
+After cloning the repository, and setting up your `.env` file you can spin an environment
+by issuing the following commands in your terminal of choice.  We assume that `<project-root>`
+is the root of the repository. 
+
+```
+cd ~/<project-root>
+make docker-build
+make docker-migrate
+make docker-run
+```
+
+That is all it should take for you to have the running server on your machine. The repository root
+is mapped to the root docker volume, so any changes you make in your repository will be reflected
+instantly in the running application.
+
+## Local development environment
 
 The instructions below have been developed using MacOS.  It should be straightforward
 to adapt them to other environments (Linux, Windows).
