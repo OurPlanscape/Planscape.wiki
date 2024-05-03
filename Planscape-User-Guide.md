@@ -8,7 +8,7 @@
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>April 29, 2024</strong>
+   <td><strong>May 13, 2024</strong>
    </td>
   </tr>
 </table>
@@ -267,8 +267,6 @@ The planning capabilities of Planscape are built on top of [ForSys](https://www.
 
 ### Creating New Plans
 
-Currently, plan creation is only available for the Sierra Nevada, Southern California and Northern California regions. The Central Coast region will be added in spring of 2024. If you are in Explore in the Central Coast region and try to start to create a plan, you’ll receive an error message in your scenario results. 
-
 You can create a new plan by doing one of the following:
 
 
@@ -310,7 +308,7 @@ Fig8: Blue outline on the selected map.
 
 
 
-![Figure7-New-Area](https://github.com/OurPlanscape/Planscape/assets/154492566/e4b984dc-21f9-4ff3-9410-9c3ae4a1f0d8)
+![Figure7-New-Area](<img width="1512" alt="Screenshot 2024-05-03 at 10 32 31 AM" src="https://github.com/OurPlanscape/Planscape/assets/153860764/1f04915d-176f-4766-90e9-87a3826025dd">)
 
 Fig9: Drawing of a new area.
 
@@ -319,7 +317,7 @@ Fig9: Drawing of a new area.
 4. Click **Done**. This opens the **Name your plan** dialog box on the screen.
 5. Give a name to the plan and click** Save**. This takes you to the Plan page. You can view the details of the area you have selected and add notes for your later reference.
 
-> **Note**: It’s important to note the size of the planning area that you have created. When drawing a polygon, it’s very easy to create a planning area that is larger in acreage than you may want or need. Additionally, when you start creating scenarios, it’s important to remember the size of your planning area, as the scenario acreage needs to be between 20 and 80% of your overall planning area. For example, if your planning area is 100,000 acres, your scenario acreage needs to be between 20,000 and 80,000 acres. The minimum planning area size is 100 acres.
+> **Note**: It’s important to note the size of the planning area that you have created. When drawing a polygon, it’s very easy to create a planning area that is larger in acreage than you may want or need. Additionally, when you start creating scenarios, it’s important to remember the size of your planning area, as the scenario acreage needs to be between 20 and 80% of your overall planning area. For example, if your planning area is 100,000 acres, your scenario acreage needs to be between 20,000 and 80,000 acres. The minimum planning area size is 100 acres. You can see your planning area acreage in the header bar once you have completed the polygon. You can see your planning area acreage in the header bar once you have completed the polygon.
 
 
 ![Figure8-New-PlanPage](https://github.com/OurPlanscape/Planscape/assets/154492566/8fec3b7b-4675-4e13-a1da-1094cba7ef8f)
@@ -389,11 +387,12 @@ Fig14: Treatment Goals
 
  * **Constraints** -  You can choose either **Max acres to be treated** or **Max budget **as one of your constraints per scenario. 
 
-> **Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. 
+> **Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. If your acreage is outside this range, you’ll see a pop-up telling you the available acreage range for your plan.
 
- > * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly.
+ > * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly. This is an average across the state and across treatment types. We recommend that you modify it to a more accurate number for your plan.
  >  * You can enter your maximum slope and distance from roads. Note that the more constraints that you input, the fewer acres the tool can identify for treatment. For initial scenarios, you may want to input only one of these variables.
- >  * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there.
+ >  * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there. However, choosing small stand size tends to deliver more accurate results.
+
 
 > **Note**: The stand sizes represent the number of acres per stand. **Small** stand size equates to 10 acres/stand, **Medium** stand size is 100 acres/stand, and **Large** equates to 500 acres/stand. 
 
@@ -739,6 +738,7 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
    </td>
   </tr>
   <tr>
+
    <td><strong>Areas with Long Term Carbon Storage</strong>
    </td>
    <td>For a selected area of interest, ForSys results should show areas with relatively elevated tree biomass carbon 
@@ -1078,6 +1078,125 @@ Note that the primary metrics are derived from a specific RRK data layer. The th
 3) Aboveground Carbon Turnover Time 
    </td>
    <td>1) Probability of High Severity Fire > 0, 
+<p>
+2) Total Aboveground Carbon > 0 Mg C/ha
+<p>
+3) Aboveground Carbon Turnover Time > 0 years
+   </td>
+  </tr>
+</table>
+
+
+**Treatment Question Detail for the Central Coast Region**
+
+
+<table>
+  <tr>
+   <td><strong>Treatment Goal</strong>
+   </td>
+   <td><strong>Detail</strong>
+   </td>
+   <td><strong>Primary Metrics</strong>
+   </td>
+   <td><strong>Threshold Layers</strong>
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>High Severity Fire Areas</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results will identify areas with the highest probability of high severity fire
+   </td>
+   <td>Probability of Fire Severity (High)
+   </td>
+   <td>Probability of Fire Severity (High) > 0
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Reduce WUI Fire Risk</strong>
+   </td>
+   <td>For a selected area of interest, ForSys should identify areas for fuels reduction treatment within Wildland Urban Interface (Intermix and Interface/Defense Zone).
+   </td>
+   <td>Equal Weighting Of: 
+<p>
+1) Structure Exposure Score
+<p>
+2) Damage Potential
+<p>
+3) Probability of Fire Severity (High)
+   </td>
+   <td>1) Wildland Urban Interface is = "1" and "2"   
+<p>
+2) Probability of Fire Severity (High) is > "0", 
+<p>
+3) Structure Exposure Score is not "SES 1", 
+<p>
+4) WUI Damage Potential is not "0", (and is 1, 2, 3, 4, or 5),  
+   </td>
+  </tr>
+  <tr>
+
+  
+   <td><strong>Identify Wildlife Rich Areas Exposed to Fire</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas that have both relatively high native wildlife species richness (fauna) and high severity fire risk
+   </td>
+   <td>Equal weighting of: 
+<p>
+1) Probability of Fire Severity (High) 
+<p>
+2) Wildlife Species Richness 
+   </td>
+   <td>1) Probability of Fire Severity (High) is > 0 
+<p>
+2) Wildlife Species Richness is > 0
+   </td>
+  </tr>
+  <tr>
+
+
+   <td><strong>Threatened/Endangered Species Exposed to Fire</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas that have both relatively high threatened/ endangered species richness (fauna) and high severity fire risk
+   </td>
+   <td>Equal weighting of:
+<p>
+1) Probability of Fire Severity (High) 
+<p>
+2) Threatened/Endangered Vertebrate Species Richness
+   </td>
+   <td>1) Probability of Fire Severity (High) is > 0, and 
+<p>
+2) Threatened/Endangered Vertebrate Species Richness is > 0
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Areas with Long Term Carbon Storage</strong>
+   </td>
+   <td>For a selected area of interest, ForSys results should show areas with relatively elevated tree biomass carbon 
+   </td>
+   <td>Aboveground Live Tree Carbon
+   </td>
+   <td>Total Aboveground Carbon > 0 Mg C/ha
+   </td>
+  </tr>
+  <tr>
+
+   <td><strong>Reduce Fire Risk in Carbon Sinks</strong>
+   </td>
+   <td>What areas support elevated above ground carbon and could be managed to reduce exposure to high severity fire events?
+   </td>
+   <td>Equal Weighting of:
+<p>
+1) Probability of Fire Severity (High)
+<p>
+2) Total Aboveground Carbon 
+<p>
+3) Aboveground Carbon Turnover Time
+   </td>
+   <td>1) Probability of Fire Severity (High) > 0, 
 <p>
 2) Total Aboveground Carbon > 0 Mg C/ha
 <p>
