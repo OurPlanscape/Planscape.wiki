@@ -84,7 +84,7 @@ You will use the RRK data to create plans and scenarios.
 
 Planscape is a free, open source web based software application, built on tools and data provided by state and federal governments. 
 
-This beta version of Planscape gives you an opportunity to explore data sets on maps for all of California, and allows you to do planning to identify optimal treatment areas for the Sierra Nevada region. Planning capability for the other three regions will be available soon.  
+Planscape gives you an opportunity to explore data sets on maps for all of California, and allows you to do planning to identify optimal treatment areas across the state. 
 
 At a high level, you will use Planscape to perform the following tasks:
 
