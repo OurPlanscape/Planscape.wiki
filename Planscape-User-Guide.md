@@ -308,7 +308,7 @@ Fig8: Blue outline on the selected map.
 
 
 
-![Figure7-New-Area](<img width="1512" alt="Screenshot 2024-05-03 at 10 32 31 AM" src="https://github.com/OurPlanscape/Planscape/assets/153860764/1f04915d-176f-4766-90e9-87a3826025dd">)
+![Figure7-New-Area](<https://github.com/OurPlanscape/Planscape/assets/153860764/1f04915d-176f-4766-90e9-87a3826025dd>)
 
 Fig9: Drawing of a new area.
 
