@@ -78,6 +78,22 @@ That is all it should take for you to have the running server on your machine. T
 is mapped to the root docker volume, so any changes you make in your repository will be reflected
 instantly in the running application.
 
+### Useful commands
+
+Most of the common operations needed to maintain a Django application have been wrapped in the Makefile.
+Using make commands you can generate migrations, apply them, spin up the server and clean docker images if necessary.
+
+Here's a list of the commands implemented so far:
+
+* `make docker-clean` - shuts down docker compose and remove all information about the containers
+* `make docker-hard-clean` - runs `docker-clean` and prunes the images for this project
+* `make docker-build` - builds all the containers listed in the docker compose file
+* `make docker-test` - runs all python's tests inside the container
+* `make docker-run` - spins up docker compose and starts the server in port 8000
+* `make docker-shell` - opens up a terminal inside the container
+* `make docker-makemigrations` - creates all pending migrations. you can specify an `APP_LABEL` to choose specific Django apps
+* `make docker-migrate` - executes all pending migrations
+
 ## Local development environment
 
 The instructions below have been developed using MacOS.  It should be straightforward
