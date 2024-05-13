@@ -11,7 +11,7 @@
   <tr>
 <td>24.05.13
    </td>
-   <td>Added Planning capabilities for the Central Coast region. Improvements in planning capabilities added.
+   <td>Added Planning capabilities for the Central Coast region. Additional improvements in planning capabilities.
    </td>
   </tr>
   <tr>
