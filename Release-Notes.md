@@ -165,9 +165,9 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 * [Data Dictionary for Southern California](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf) 
 * [Southern California Regional Resource Kit Data](https://rrk.sdsc.edu/socal.html)
 * [Data Dictionary for Northern California](https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf)
-* [Northern California Regional Resource Kit Data] (https://rrk.sdsc.edu/norcal.html)
-* [Data Dictionary for Central Coast] (https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf)
-* [Central Coast Regional Resource Kit Data] (https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/)
+* [Northern California Regional Resource Kit Data](https://rrk.sdsc.edu/norcal.html)
+* [Data Dictionary for Central Coast](https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf)
+* [Central Coast Regional Resource Kit Data](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/)
 
 ## What’s coming?
 
