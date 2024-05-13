@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+<td>24.05.13
+   </td>
+   <td>Added Planning capabilities for the Central Coast region. Improvements in planning capabilities added.
+   </td>
+  </tr>
+  <tr>
 <td>24.04.29
    </td>
    <td>Added Planning capabilities for the Northern California region. Updates made to better handle small planning areas.
@@ -93,20 +99,19 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.04.29 adds planning capabilities for the Northern California region.
+Planscape release 24.05.13 adds planning capabilities for the Central Coast of California region.
 
-It also includes updates to the planning logic to better handle small planning regions, 100-500 acres.
+It also includes updates to show the planning acreage in the area of interest that is drawn or uploaded on the Explore page, so it can be adjusted if necessary.
 
 
 ## Features
 
-This Planscape release has three primary features: 
+This Planscape release has two primary features: 
 
 
 
-* Creation of planning areas and scenarios in Northern California
-* Ability to see acreage when drawing a planning area.
-* Help popup to identify when you have created a planning area that is too small.
+* Creation of planning areas and scenarios in the Central Coast region of California.
+* Ability to see acreage of a drawn or uploaded planning area on the Explore page.
 
 
 ## System Requirements
@@ -161,8 +166,9 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 * [Southern California Regional Resource Kit Data](https://rrk.sdsc.edu/socal.html)
 * [Data Dictionary for Northern California](https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf)
 * [Northern California Regional Resource Kit Data] (https://rrk.sdsc.edu/norcal.html)
-
+* [Data Dictionary for Central Coast](https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf)
+* [Central Coast Regional Resource Kit Data] (https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/)
 
 ## What’s coming?
 
-The next major release will add support for planning in the Central Coast region.
+The next major release will add the ability to implement treatment plans.
