@@ -9,6 +9,12 @@
    </td>
   </tr>
   <tr>
+<td>24.05.29
+   </td>
+   <td>Updated Plan with new map controls.   
+   </td>
+  </tr>
+  <tr>
 <td>24.05.13
    </td>
    <td>Added Planning capabilities for the Central Coast region. Additional improvements in planning capabilities.
@@ -99,19 +105,16 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.05.13 adds planning capabilities for the Central Coast of California region.
-
-It also includes updates to show the planning acreage in the area of interest that is drawn or uploaded on the Explore page, so it can be adjusted if necessary.
+Planscape release 24.05.29 adds new map controls in Plan. 
 
 
 ## Features
 
-This Planscape release has two primary features: 
+This Planscape release has on primary feature: 
 
 
 
-* Creation of planning areas and scenarios in the Central Coast region of California.
-* Ability to see acreage of a drawn or uploaded planning area on the Explore page.
+* In Plan, the new Map Control toggle allows users to choose between road, terrain or satellite layers.
 
 
 ## System Requirements
