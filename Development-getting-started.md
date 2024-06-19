@@ -53,7 +53,7 @@ developer to easily collaborate.
 Make sure you have all the requirements in the previous section installed in your machine.
 
 1. Clone the repository from GitHub
-1. Create your `.env` file in the project repository root. You can copy the `.env.sample` file
+1. Create your `.env` file in the project repository root. You can copy the `.sample.env` file
    and tweak some of the environment variables, if necessary. All the `PLANSCAPE_DATABASE_*` variables are
    correctly configured for the Dockerfile.
 1. Create a new `features.dev.json` file. This file should be located in `<repo>/src/interface/src/app/features/`. You
