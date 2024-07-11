@@ -115,11 +115,11 @@ Planscape release 24.07.11 adds the Operational Layers for Wildland Urban Interf
 
 ## Features
 
-This Planscape release has on primary feature: 
+This Planscape release has one primary feature: 
 
 
 
-* In Explore, the Operational Layers for Wildland Urban Interface can now be viewed in Explore. For Southern California the layer can be accessed by going to the Fire Adapted Community pillar, selecting Hazard, and then selecting Wildland Urban Interface. For all other regions, the layer can be found at the bottom of the layers listing under "Operational". 
+* The Operational Layers for Wildland Urban Interface can now be viewed in Explore. For Southern California, the layer can be accessed by going to the Fire Adapted Communities pillar, selecting Hazard, and then selecting Wildland Urban Interface. For all other regions, the layer can be found at the bottom of the layers listing under the "Operational" pillar. 
 
 
 ## System Requirements
