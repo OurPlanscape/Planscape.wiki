@@ -6,7 +6,12 @@
    <td><strong>Release</strong>
    </td>
    <td><strong>Description</strong>
-   </td>
+ </td>
+  </tr>
+  <tr> 
+<td>24.07.11
+  <td>Update to Explore to add Operational Layers for Wildland Urban Interface for all regsions.
+ </td>
   </tr>
   <tr>
 <td>24.05.29
@@ -105,7 +110,7 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.05.29 adds new map controls in Plan. 
+Planscape release 24.07.11 adds the Operational Layers for Wildland Urban Interface to Explore. These layers are used in the WUI Scenario for Planning, and now can be viewed during planning. 
 
 
 ## Features
@@ -114,7 +119,7 @@ This Planscape release has on primary feature:
 
 
 
-* In Plan, the new Map Control toggle allows users to choose between road, terrain or satellite layers.
+* In Explore, the Operational Layers for Wildland Urban Interface can now be viewed in Explore. For Southern California the layer can be accessed by going to the Fire Adapted Community pillar, selecting Hazard, and then selecting Wildland Urban Interface. For all other regions, the layer can be found at the bottom of the layers listing under "Operational". 
 
 
 ## System Requirements
@@ -174,4 +179,4 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 
 ## What’s coming?
 
-The next major release will add the ability to implement treatment plans.
+The next major release will add the ability to implement treatment plans for California.
