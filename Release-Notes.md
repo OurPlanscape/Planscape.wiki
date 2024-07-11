@@ -10,7 +10,7 @@
   </tr>
   <tr> 
 <td>24.07.11
-  <td>Update to Explore to add Operational Layers for Wildland Urban Interface for all regsions.
+  <td>Update to Explore to add Operational Layers for Wildland Urban Interface for all regions.
  </td>
   </tr>
   <tr>
