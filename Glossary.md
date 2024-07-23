@@ -1,16 +1,23 @@
-# Values
+#Wildland Urban Interface 
+The Wildland-Urban Interface (WUI) is a zone of transition between unoccupied land and human development. It is where homes and other structures are built near or among lands prone to wildland fires. The WUI is significant because it represents areas where the risk of wildfires is heightened due to the proximity of human activities and infrastructure to fire-prone vegetation. The main characteristics of the WUI include:
 
-- **Raw Values (RV)**: Numeric data per pixel that describe ecological status, constrained to a range of possible values.
-  - Example: Number of large trees, with 0 as the minimum and 100 as the maximum.
+1. **Residential Development:** Homes and communities situated near forests, grasslands, or other natural areas.
+2. **Increased Fire Risk:** The mix of human activity and natural vegetation increases the likelihood of wildfires starting and spreading.
+3. **Resource Management Challenges:** Managing fire risk in the WUI involves balancing the protection of human lives and property with ecological health and natural resource management.
 
-- **Normalized Values (NV)**: Raw Values scaled linearly from –1 to 1.
-  - Example: For the RV of large trees, 0 large trees is –1, 100 large trees is 1, and the midpoint of 50 is 0.
+Efforts to mitigate wildfire risks in the WUI include creating defensible space around homes, implementing fire-resistant building codes, and community planning to reduce the exposure of people and property to wildfire hazards.
 
-- **Interpreted Values (IV)**: Raw Values interpreted on the range from –1 to 1, where –1 means "undesirable conditions" and 1 means "desirable conditions".
-  - Example: For the RV of large trees, 0 large trees is –1, 1 large tree is 0, and 10 or more large trees is 1.
+#Fuel Break 
+A fuel break, also known as a firebreak, is a strategically created gap in vegetation or other combustible material. Its purpose is to act as a barrier to slow or stop the progress of a wildfire. These breaks can be natural, like rivers and roads, or they can be constructed by humans through various methods, including:
 
-- **(Un)desired condition**: Undesirable condition and desirable conditions that are assigned as "-1" and "1" based on 1) literature, 2) expert opinion, 3) available data
-  - Other name: target condition, reference condition
+1. **Clearing Vegetation:** Removing trees, shrubs, and other plants to create a gap that lacks the fuel necessary for a fire to continue spreading.
+2. **Controlled Burns:** Deliberately burning a strip of land under controlled conditions to eliminate combustible material.
+3. **Mechanical Methods:** Using machinery to clear or thin vegetation, such as bulldozers or chainsaws.
+4. **Chemical Treatments:** Applying fire-retardant chemicals to vegetation to make it less flammable.
+
+Fuel breaks are often part of larger fire management strategies and are used in conjunction with other techniques to protect life, property, and natural resources from wildfires.
+
+
 
 # Conditions and Scores
 
@@ -82,7 +89,7 @@ Raw Values are available only for metrics. There are several kinds of condition 
 
   - **Constraint**: Constraints for the planning algorithm, e.g., exclude private land or stop when hit a budget maximum.
 
-- **Project** : A project is an area prioritized by ForSys based on a user defined scenario
+- **Project Area** : A project area is an area prioritized by ForSys based on a user defined scenario
   (objective + constraints). A project can have multiple treatments.
   - ITS ([Interagency tracking system](https://wildfiretaskforce.org/wp-content/uploads/2022/05/WFR-TF-Tracking-System-Plan-V1.pdf)) 
     definition: Largest discrete unit used for planning and implementation purposes; a project may be
