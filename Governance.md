@@ -25,9 +25,11 @@ The Governance Team guides overall project direction and works directly with the
 8. Coordinate resourcing and funding for Planscape.org development and delivery. 
  
 ## Current Governance Team Membership 
-1. Patrick Wright, California Wildfire and Forest Resilience Task Force 2. Lisa Lien-Mager, California Natural Resources Agency 
+1. Patrick Wright, California Wildfire and Forest Resilience Task Force 
+2. Lisa Lien-Mager, California Natural Resources Agency 
 3. Matthew Reischman, CAL FIRE 
-4. Juliann Aukema, USDA Forest Service, Pacific Southwest Research Station 5. Sherry Hazelhurst, USDA Forest Service, Region 5 
+4. Juliann Aukema, USDA Forest Service, Pacific Southwest Research Station 
+5. Sherry Hazelhurst, USDA Forest Service, Region 5 
 6. Danny Lee, USDA Forest Service, Washington Office 
 7. Mark Finney, Rocky Mountain Research Station 
 8. Erin Hattersley, Google.org 
