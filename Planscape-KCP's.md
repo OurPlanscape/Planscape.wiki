@@ -1,4 +1,4 @@
-### Below are the files with detailed information on the KCP's used for the Planscape Treatment Impacts. Each file can be downloaded to your computer and reviewed. If you need additional information or the raw KCP file, contact feedback@planscape.org.
+Below are the files with detailed information on the KCP's used for the Planscape Treatment Impacts. Each file can be downloaded to your computer and reviewed. If you need additional information or the raw KCP file, contact feedback@planscape.org.
 
 [Seq_5_PS_2024_2034.txt](https://github.com/user-attachments/files/18662004/Seq_5_PS_2024_2034.txt)
 
