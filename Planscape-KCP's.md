@@ -18,6 +18,31 @@
 
 [Seq_4_PS_2024_2034.txt](https://github.com/user-attachments/files/18662513/Seq_4_PS_2024_2034.txt)
 
+[global_PS.txt](https://github.com/user-attachments/files/18662518/global_PS.txt)
+
+[Seq_3_PS_2024_2034.txt](https://github.com/user-attachments/files/18662531/Seq_3_PS_2024_2034.txt)
+
+[Seq_2_PS_2024_2034.txt](https://github.com/user-attachments/files/18662520/Seq_2_PS_2024_2034.txt)
+
+[Treatment_9_mastication_Rx_fire_PS_2024.txt](https://github.com/user-attachments/files/18662523/Treatment_9_mastication_Rx_fire_PS_2024.txt)
+
+[Treatment_6_heavy_mastication_PS_2024.txt](https://github.com/user-attachments/files/18662526/Treatment_6_heavy_mastication_PS_2024.txt)
+
+[Treatment_8_heavy_thinning_Rx_fire_PS_2024.txt](https://github.com/user-attachments/files/18662537/Treatment_8_heavy_thinning_Rx_fire_PS_2024.txt)
+
+[regen_PS.txt](https://github.com/user-attachments/files/18662540/regen_PS.txt)
+
+[Seq_8_PS_2024_2034.txt](https://github.com/user-attachments/files/18662547/Seq_8_PS_2024_2034.txt)
+
+[Seq_7_PS_2024_2034.txt](https://github.com/user-attachments/files/18662554/Seq_7_PS_2024_2034.txt)
+
+[Treatment_1_moderate_thinning_biomass_removal_PS_2024.txt](https://github.com/user-attachments/files/18662561/Treatment_1_moderate_thinning_biomass_removal_PS_2024.txt)
+
+
+
+
+
+
 
 
 
