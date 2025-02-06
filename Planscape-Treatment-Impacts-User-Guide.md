@@ -53,10 +53,10 @@ Treatment plans are created by applying available treatments at the stand level.
 > To remove a stand from selection, click it again.
 3. **Apply a Treatment Type** –
 Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
-* **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
-* **Sequenced Treatment** – Allows for a two-step approach:
-> **Initial treatment** (Year 0)
-> **Reentry treatment** (Year 10)
+1.  **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
+2.  **Sequenced Treatment** – Allows for a two-step approach:
+    * **Initial treatment** (Year 0)
+    * **Reentry treatment** (Year 10)
 * Treatments are **color-coded** for easy differentiation.
 * Once selections are made, click **“Apply”** to assign treatments.
 
