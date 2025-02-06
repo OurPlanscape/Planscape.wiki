@@ -182,4 +182,33 @@ Extreme | > 150 | > 25
 *Source: RMRS GTR153 Table 5
 </div></b>
 
+## Forested Landscape Outputs
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-ee7caa47-7fff-2cbb-a503-a12face6ef7e"><div dir="ltr" style="margin-left:0pt;" align="center">
+Metric | Description
+-- | --
+Crown Bulk Density | the weight of the crown per unit volume
+Canopy Base Height | the average height above the ground where the tree crowns begin.
+Canopy Cover | the percentage of the ground covered by the vertical projection of the tree crowns.
+Large Tree Biomass | the amount of woody material (weight or volume) contained in trees above a certain size threshold. This threshold can vary depending on the forest type and management objectives
+Merchantable Biomass | the weight of the stem and branches of a tree that can be used for lumber or pulp.
+Non-merchantable Biomass | the weight of the other parts of a tree, such as the leaves, needles, and roots.
+Mortality | the number of trees that die in a stand.
+Potential Smoke | the amount of smoke that could be produced by a fire in a stand.
+Probability of Torching | the likelihood that a tree crown will ignite and burn intensely. Canopy Base Height, Canopy Bulk Density, Fuel Moisture and Fire Intensity all impact the output of the probability of torching.
+Quadratic Mean Diameter | the average diameter of the trees in a stand, calculated by taking the square root of the average of the squared diameters of the trees.
+Stand Density Index | a measure of the number of trees per acre.
+Total Height | the height of the tallest tree in a stand.
+Total Flame Severity | a measure of the intensity of a fire in a stand.
+Total Carbon | the amount of carbon stored in a stand.
+
+All metrics for forested stands are calculated in FVS at each five-year timestep using FVS default equations specific to the particular FVS variant being modeled.
+
+## Non-Forested Landscape Outputs
+
+For non-forested areas, the Impacts tool provides outputs for Rate of Spread (ROS) and Flame Length, which differ from the metrics used for forested areas. These results are generated using the **LANDFIRE Total Fuel Change Tool (LFTFCT)** to assess fuel treatment impacts.
+
+The **LFTFCT** applies disturbance codes to determine changes in the Fire Behavior Fuel Model 40 (FM40). The modified FM40 values are then used to classify and display the Flame Length and Rate of Spread adjective classes for non-forested stands. The outputs for non-forested areas are based on the standard fire behavior surface fuel models ([Scott and Burgan 2005](https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr153.pdf)). 
+
+**Note**: _Non-burnable fuel models will not display Flame Length or Rate of Spread outputs._
 
