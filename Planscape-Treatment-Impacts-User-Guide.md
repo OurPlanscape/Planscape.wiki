@@ -24,19 +24,11 @@ When you create a new treatment plan, you will be prompted to **Name Your Treatm
 
 The **Treatment Plans** tab will show the treatment tool along with any treatment plans that are in progress or completed.
 
-To begin using Impacts, you must first define a Planning Area—either by drawing one or by uploading a shapefile, in Explore.  For detailed instructions on creating a Planning Area, refer to the Planscape User Guide section on [Creating New Plans](https://www.planscape.org/documentation/user-guide/#new-plans). Once your Planning Area is created, you can either run a new scenario or upload  existing project areas.
-To upload an existing project area, select “Upload Scenario” and provide the shapefile containing the project area(s) you wish to use.
-Creating a new Treatment Plan
-To create a new treatment plan, select “+ New Treatment Plan” from either:
-* The Scenario Card, or
-* The Treatment Plans tab within a scenario.
 
-When you create a new treatment plan, you will be prompted to Name Your Treatment Plan. Processing may take a few minutes, depending on the size of the area.
 
-The Treatment Plans tab will show the treatment tool along with any treatment plans that are in progress or completed.
 ![mugu treatment plans](https://github.com/user-attachments/assets/2a159b37-f9b6-486d-9329-178c23679c49)
 
-##Treatment Planning Page
+## Treatment Planning Page
 
 Once a treatment plan is created and named, the **Treatment Plan Overview** page will display the **Planning Area** and its associated **Project Areas**. This page provides an overview of all project areas and the status of treatments applied to each. It updates automatically whenever new treatments are added.
 
@@ -56,9 +48,8 @@ The **Treatment Summary** provides a breakdown of the total acreage for each tre
 Treatment plans are created by applying available treatments at the stand level. To begin:
 
 1. **Select a Project Area** – Click on a project area on the map or from the project area list. This will zoom into the selected area, allowing you to start applying treatments.
-2. **Choose Stands for Treatment** –
-> Click on a **single hexagon** (representing a stand) to apply treatment.
-> To select multiple stands, **click and drag** over the hexagons you want to include.
+2. **Choose Stands for Treatment** – +Click on a **single hexagon** (representing a stand) to apply treatment.
+-To select multiple stands, **click and drag** over the hexagons you want to include.
 > To remove a stand from selection, click it again.
 3. **Apply a Treatment Type** –
 Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
