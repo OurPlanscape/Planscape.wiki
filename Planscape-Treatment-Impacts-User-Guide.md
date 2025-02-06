@@ -109,6 +109,7 @@ To get an overview of where treatments have been applied across all project area
 ![mugu treatment plan view treatments](https://github.com/user-attachments/assets/9f0cf016-eff7-4b54-93ab-b0ae08f6cd25)
 
 **Finalizing the Treatment Plan**
+
 Once all treatments are applied and the plan is finalized, select “Run Treatment Analysis”.
 
 Before running the analysis, you will be **prompted to review your treatment plan** to ensure all desired treatments have been applied.
@@ -149,6 +150,20 @@ This section provides both a map and a graph to visualize where specific treatme
 * Use **map controls** to pan and select **individual stands** for more detailed analysis.
 * Selecting a stand will update the **Stand Level Data Graph** on the left, displaying its direct effects.
 
+![stand results overlay](https://github.com/user-attachments/assets/70b7a148-edda-4766-84dd-6303abff020f)
+
+#### Stand Level Data graph
+Once a stand is selected, this graph provides a detailed stand-level view of direct effects based on treatment type and landscape characteristics.
+
+**Forested Stands**
+* Displays the same data as the Percentage Change from Baseline graph but at the individual stand level.
+* Users can view one metric at a time, adjustable via the metric selector at the bottom.
+
+**Non-Forested Stands**
+Instead of showing percentage change from baseline, this graph presents a **table** displaying:
+* Rate of Spread (ROS) adjective class
+* Flame Length adjective class
+These values represent the actual post-treatment classification of the stand at each 5-year time step, rather than a comparison to baseline conditions.
 
 
 (update for Non-forested after input in UG from dave/noah)
