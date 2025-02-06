@@ -1,6 +1,6 @@
-#Planscape Treatment Impacts User Guide
+# Planscape Treatment Impacts User Guide
 
-##Overview
+## Overview
 The Impacts tool in Planscape helps planners assess the direct effects of treatments within their project areas. With an intuitive interface, users can create and compare multiple treatment plans to evaluate their impacts and identify the optimal arrangement that supports their resiliency goals.
 
 Planscape's treatment analysis is powered by the Forest Vegetation Simulator (FVS), a growth and yield model developed by the USDA Forest Service. FVS provides regionally specific estimates of forest conditions over time under both treated and untreated scenarios. This tool leverages the USFS TreeMap dataset within the FVS framework to simulate the effects of various fuel treatments on every forested acre in California.
@@ -8,7 +8,7 @@ Planscape's treatment analysis is powered by the Forest Vegetation Simulator (FV
 For non-forested areas, the Impacts tool utilizes the LANDFIRE Total Fuel Change Tool, which estimates post-treatment surface fuel characteristics to support comprehensive treatment analysis.
 Once a treatment plan is finalized, Impacts generates a 20-year analysis showing direct effects at 5-year time steps (0, 5, 10, 15, and 20 years). More details on the methodology for calculating direct effects for both forested and non-forested areas can be found [here] 
 
-###Collaboration
+### Collaboration
 Users with creator, owner, or collaborator roles for the Planning Area can create, edit and run Treatment Plans.
 
 ##Getting Started
