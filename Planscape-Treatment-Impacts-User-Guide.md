@@ -80,18 +80,28 @@ Once treatments have been applied, the **Treatments** tab will update to show:
 
 
 ##Treatment Type Definitions
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-216cea58-7fff-2e92-fc33-5f12a5946416"><div dir="ltr" style="margin-left:0pt;" align="left">
-Treatment type | Treatment details | Vegetation types where applied | Land usages where applied
--- | -- | -- | --
-Clearcut | Thin all trees | Conifer forest | Utility corridor (50 ft buffer)
-Shaded fuel break + pile burn | Thin from below to residual 40% canopy cover, retain all wood on site, pile burn 80% of surface fuels | Conifer forest | Road buffer, WUI interface (slopes 0-49%)
-Hand thin + pile burn | Moderate thinning & no biomass removal, pile burn stems & branchwood | Conifer forest | Road buffer, WUI interface, private industrial, and non-conservation wildland including WUI intermix and influence zone (slopes 50-69%). Sensitive areas where WHP is high and very high (slopes 0-69%).
-Mechanical thin + rx fire | Thin to overall residual SDI=35% of max for 0-30in DBH; leave branchwood only; simulate early spring prescribed fire following thinning | Conifer forest | Private industrial and non-conservation wildland including WUI intermix and influence zone (slopes 0-49%)
-Prescribed fire | Early spring prescribed fire, wind speed 8 mph, temp 70 degrees, dry moisture condition, 70% of stand burned | Conifer forest, conifer woodland, hardwood forest, hardwood woodlands | Wilderness (0-69% slope where WHP is low or moderate), sensitive habitat (0-69% slope where WHP is low or moderate), road buffer, WUI interface, and non-conservation wildland (0-69% slope)
-Salvage logging + herbicide application | Salvage all species snags of both hard and soft decay class; mimic herbicide | Conifer forest; large patch (>100 acres) high severity burned in 2020-2022 | 100% of area in  private industrial lands for all scenarios; 20% or 80% on public lands, depending on scenario.
-Non-forest treatment | Simulate annual mowing or mastication by replacing surface fuel model with model characterized by low flame length and rate of spread. | Annual grassland | Road buffer
+
+Treatment types were developed in cooperation with land managers to represent the most relevant treatments that are likely to be applied in forested and non-forested systems with the goal of reducing fuel loading and wildfire likelihood and severity. 
+
+Planscape Treatment KCPs used in FVS can be found [here](https://github.com/OurPlanscape/Planscape/wiki/Planscape-KCP's).
+
+Thinning treatments, with the exception of mastication, are followed either by biomass removal or pile burning in the same year or prescribed fire simulated in the subsequent year of treatment.
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-00115e03-7fff-e7a2-827c-b8bba766a1a7"><div dir="ltr" style="margin-left:0pt;" align="left">
+Treatment type | Treatment details
+-- | --
+Moderate thinning and biomass removal | For trees 0”-4” DBH, thin to a 5 TPA target.For trees 4”-10” DBH, thin to a 2 TPA target.For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.Remove stem biomass and pile burn branch wood.
+Heavy thinning and biomass removal | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Remove stem biomass and pile burn branch wood.
+Moderate thinning and pile burn | For trees 0”-4” DBH, thin to a 5 TPA target.For trees 4”-10” DBH, thin to a 2 TPA target.For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.Pile burn stem and branch wood.
+Heavy thinning and pile burn | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Pile burn stem and branch wood.
+Moderate mastication | Masticate trees <10" DBH to 2 TPA target in 0-4" DBH size classSize of masticated fuels: 1"-3"Proportion of surface fuel composed of masticated pieces: 0.7
+Heavy mastication | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size classSize of masticated fuels: 1"-3"Proportion of surface fuel composed of masticated pieces: 0.7
+Prescribed fire | Wind speed: 8 mphMoisture level: 2 (Dry)Temperature: 70° F70% of stand is burnedBurning occurs in early spring
+Heavy thinning and prescribed fire | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Prescribed fire in subsequent year with settings described above.
+Mastication and prescribed fire | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size classSize of masticated fuels: 1"-3"Proportion of surface fuel composed of masticated pieces: 0.7Prescribed fire in subsequent year with settings described above.
 
 </div></b>
+
 
 ##Treatment Analysis
 The Planscape Treatment Impacts provides extensive analytical capabilities for both forested and non-forested areas.  
