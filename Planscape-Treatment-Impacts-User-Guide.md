@@ -89,7 +89,8 @@ Thinning treatments, with the exception of mastication, are followed either by b
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-00115e03-7fff-e7a2-827c-b8bba766a1a7"><div dir="ltr" style="margin-left:0pt;" align="left">
 Treatment type | Treatment details
 -- | --
-Moderate thinning and biomass removal | <td><p>test</p></td>For trees 0”-4” DBH, thin to a 5 TPA target. * For trees 4”-10” DBH, thin to a 2 TPA target. * For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target. * Remove stem biomass and pile burn branch wood.
+Moderate thinning and biomass removal | * For trees 0”-4” DBH, thin to a 5 TPA target.    * For trees 4”-10” DBH, thin to a 2 TPA target.   
+ * For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.    * Remove stem biomass and pile burn branch wood.
 Heavy thinning and biomass removal | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Remove stem biomass and pile burn branch wood.
 Moderate thinning and pile burn | For trees 0”-4” DBH, thin to a 5 TPA target.For trees 4”-10” DBH, thin to a 2 TPA target.For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.Pile burn stem and branch wood.
 Heavy thinning and pile burn | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Pile burn stem and branch wood.
