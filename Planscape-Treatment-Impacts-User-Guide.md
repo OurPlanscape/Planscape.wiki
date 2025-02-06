@@ -165,8 +165,21 @@ Instead of showing percentage change from baseline, this graph presents a **tabl
 * Flame Length adjective class
 These values represent the actual post-treatment classification of the stand at each 5-year time step, rather than a comparison to baseline conditions.
 
+![mugu results non-forested zoomed in](https://github.com/user-attachments/assets/13e440c5-2e86-4377-a4e6-403904f19d03)
 
-(update for Non-forested after input in UG from dave/noah)
+Per RMRS GTR153, spread rates and flame lengths are referred to as being very low, low, moderate, high, very high, and extreme—assuming two-thirds cured herbaceous, dry dead fuels (moisture scenario D2L2), a midflame wind speed of 5 mi/h, and zero slope. See the following table:
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-7a1a5e74-7fff-5585-84d6-a6b4431d065e"><div dir="ltr" style="margin-left:0pt;" align="center">
+Adjective Class | ROS (ch/h) | FL (ft)
+-- | -- | --
+Very Low | 0-2 | 0-1
+Low | 2-5 | 1-4
+Moderate | 5-20 | 4-8
+High | 20-50 | 8-12
+Very High | 50-150 | 12-25
+Extreme | > 150 | > 25
+
+*Source: RMRS GTR153 Table 5
+</div></b>
 
 
