@@ -96,13 +96,13 @@ Heavy thinning and pile burn | For trees 0”-2” DBH, thin to a 5 TPA target. 
 Moderate mastication | Masticate trees <10" DBH to 2 TPA target in 0-4" DBH size class. Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7
 Heavy mastication | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class. Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7
 Prescribed fire | Wind speed: 8 mph  Moisture level: 2 (Dry). Temperature: 70° F. 70% of stand is burned. Burning occurs in early spring
-Heavy thinning and prescribed fire | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.  For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.  Prescribed fire in subsequent year with settings described above.
-Mastication and prescribed fire | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class. Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7. Prescribed fire in subsequent year with settings described above.
+Heavy thinning and prescribed fire | For trees 0”-2” DBH, thin to a 5 TPA target.  For trees 2”-10” DBH, thin to a 1 TPA target.  For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.  Prescribed fire in subsequent year with settings described above.
+Mastication and prescribed fire | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class.    Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7.    Prescribed fire in subsequent year with settings described above.
 
 </div><br /></b>
 
 
-##Treatment Analysis
+## Treatment Analysis
 The Planscape Treatment Impacts provides extensive analytical capabilities for both forested and non-forested areas.  
 
 After selecting “Run Treatment Analysis”, a 20 year analysis of the treatment plans will be generated. Again, note that for forested areas, this analysis is generated using FVS. For non-forested landscapes, the analysis is generated using the LFTFCT. The results will provide extensive data to be reviewed and analyzed. Note that depending on the size of the landscape and number of treatments, it may take up to an hour for results to be available.
