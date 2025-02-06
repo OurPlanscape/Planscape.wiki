@@ -45,12 +45,13 @@ The **Treatment Summary** provides a breakdown of the total acreage for each tre
 
 Treatment plans are created by applying available treatments at the stand level. To begin:
 
-1. **Select a Project Area** – Click on a project area on the map or from the project area list. This will zoom into the selected area, allowing you to start applying treatments.
-2. **Choose Stands for Treatment** – 
+1. **Select a Project Area**  
+Click on a project area on the map or from the project area list. This will zoom into the selected area, allowing you to start applying treatments.
+2. **Choose Stands for Treatment**  
    * Click on a **single hexagon** (representing a stand) to apply treatment.
    * To select multiple stands, **click and drag** over the hexagons you want to include.
    * To remove a stand from selection, click it again.
-3. **Apply a Treatment Type** –
+3. **Apply a Treatment Type** 
 * Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
     * **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
     *  **Sequenced Treatment** – Allows for a two-step approach:
@@ -87,15 +88,15 @@ Thinning treatments, with the exception of mastication, are followed either by b
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-bd0f7abc-7fff-c823-32ef-1609a376b771"><div dir="ltr" style="margin-left:0pt;" align="left">
 Treatment type | Treatment details
 -- | --
-Moderate thinning and biomass removal | For trees 0”-4” DBH, thin to a 5 TPA target. For trees 4”-10” DBH, thin to a 2 TPA target. For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target. Remove stem biomass and pile burn branch wood.
-Heavy thinning and biomass removal | For trees 0”-2” DBH, thin to a 5 TPA target.  For trees 2”-10” DBH, thin to a 1 TPA target.  For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.  Remove stem biomass and pile burn branch wood.
-Moderate thinning and pile burn | For trees 0”-4” DBH, thin to a 5 TPA target.  For trees 4”-10” DBH, thin to a 2 TPA target.  For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.  Pile burn stem and branch wood.
-Heavy thinning and pile burn | For trees 0”-2” DBH, thin to a 5 TPA target.  For trees 2”-10” DBH, thin to a 1 TPA target.  For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.  Pile burn stem and branch wood.
-Moderate mastication | Masticate trees <10" DBH to 2 TPA target in 0-4" DBH size class. Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7
-Heavy mastication | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class. Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7
-Prescribed fire | Wind speed: 8 mph  Moisture level: 2 (Dry). Temperature: 70° F. 70% of stand is burned. Burning occurs in early spring
-Heavy thinning and prescribed fire | For trees 0”-2” DBH, thin to a 5 TPA target.  For trees 2”-10” DBH, thin to a 1 TPA target.  For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.  Prescribed fire in subsequent year with settings described above.
-Mastication and prescribed fire | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class.    Size of masticated fuels: 1"-3". Proportion of surface fuel composed of masticated pieces: 0.7.    Prescribed fire in subsequent year with settings described above.
+Moderate thinning and biomass removal | - For trees 0”-4” DBH, thin to a 5 TPA target. <br>-For trees 4”-10” DBH, thin to a 2 TPA target. <br>- For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target. <br>- Remove stem biomass and pile burn branch wood.
+Heavy thinning and biomass removal | - For trees 0”-2” DBH, thin to a 5 TPA target. <br>- For trees 2”-10” DBH, thin to a 1 TPA target. <br>- For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target. <br>- Remove stem biomass and pile burn branch wood.
+Moderate thinning and pile burn | - For trees 0”-4” DBH, thin to a 5 TPA target. <br>- For trees 4”-10” DBH, thin to a 2 TPA target. <br>- For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target. <br>- Pile burn stem and branch wood.
+Heavy thinning and pile burn | - For trees 0”-2” DBH, thin to a 5 TPA target. <br>- For trees 2”-10” DBH, thin to a 1 TPA target. <br>- For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target. <br>- Pile burn stem and branch wood.
+Moderate mastication | - Masticate trees <10" DBH to 2 TPA target in 0-4" DBH size class. <br>- Size of masticated fuels: 1"-3". <br>- Proportion of surface fuel composed of masticated pieces: 0.7
+Heavy mastication | - Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class. <br>- Size of masticated fuels: 1"-3". <br>- Proportion of surface fuel composed of masticated pieces: 0.7
+Prescribed fire | - Wind speed: 8 mph  <br>- Moisture level: 2 (Dry). <br>- Temperature: 70° F. <br>- 70% of stand is burned. <br>- Burning occurs in early spring
+Heavy thinning and prescribed fire | - For trees 0”-2” DBH, thin to a 5 TPA target.  <br>- For trees 2”-10” DBH, thin to a 1 TPA target.  <br>- For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.  <br>- Prescribed fire in subsequent year with settings described above.
+Mastication and prescribed fire | - Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size class. <br>- Size of masticated fuels: 1"-3". <br>- Proportion of surface fuel composed of masticated pieces: 0.7. <br>- Prescribed fire in subsequent year with settings described above.
 
 </div><br /></b>
 
