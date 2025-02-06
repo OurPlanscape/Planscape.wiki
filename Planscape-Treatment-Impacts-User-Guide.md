@@ -48,20 +48,21 @@ The **Treatment Summary** provides a breakdown of the total acreage for each tre
 Treatment plans are created by applying available treatments at the stand level. To begin:
 
 1. **Select a Project Area** – Click on a project area on the map or from the project area list. This will zoom into the selected area, allowing you to start applying treatments.
-2. **Choose Stands for Treatment** – +Click on a **single hexagon** (representing a stand) to apply treatment.
--To select multiple stands, **click and drag** over the hexagons you want to include.
-> To remove a stand from selection, click it again.
+2. **Choose Stands for Treatment** – 
+    *Click on a **single hexagon** (representing a stand) to apply treatment.
+      *To select multiple stands, **click and drag** over the hexagons you want to include.
+      *To remove a stand from selection, click it again.
 3. **Apply a Treatment Type** –
-Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
-1.  **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
-2.  **Sequenced Treatment** – Allows for a two-step approach:
-    * **Initial treatment** (Year 0)
-    * **Reentry treatment** (Year 10)
+* Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
+    * **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
+    *  **Sequenced Treatment** – Allows for a two-step approach:
+      * **Initial treatment** (Year 0)
+      * **Reentry treatment** (Year 10)
 * Treatments are **color-coded** for easy differentiation.
 * Once selections are made, click **“Apply”** to assign treatments.
 
 **Saving and Editing Treatments:**
-Incomplete treatment plans are **automatically saved** and can be modified or completed before running the **Treatment Analysis**.
+* Incomplete treatment plans are **automatically saved** and can be modified or completed before running the **Treatment Analysis**.
 
 ![mugu select treatments](https://github.com/user-attachments/assets/477a1704-31b8-4f9f-9b10-f72c346acfd6)
 
