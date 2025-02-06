@@ -70,9 +70,9 @@ Treatment plans are created by applying available treatments at the stand level.
 
 Once treatments have been applied, the **Treatments** tab will update to show:
 * **Treatment types assigned**
-> **Percentage of the project area** with each treatment
-> **Total acres targeted for treatment**
-> *Updates may take a few seconds to process.
+    * **Percentage of the project area** with each treatment
+    * **Total acres targeted for treatment**
+    * *Updates may take a few seconds to process.
 
 **Navigating Back to the Main Planning Window**
 * To return to the main planning window, click **“Back to Overview”** in the lower right-hand corner of the screen.
