@@ -1,9 +1,15 @@
 #Planscape Treatment Impacts User Guide
 
-The Impacts tool helps planners determine the direct impact treatments on their project areas and planning areas, respectively. Through an easy-to-use tool, planners can create any number of treatment scenarios to compare the impacts of their applied treatments and choose the optimal arrangement of treatments that meet their resiliency goals.
-
 ##Overview
-Planscape treatment analysis is generated using FVS and the USFS TreeMap tool to spatially simulate the effects of a variety of fuel treatments on every forested acre of California. This is the same methodology used to generate treatment results for planning purposes in the California Million Acre Strategy, the details of which can be found here.  For treatment analysis of non-forested areas we are using the LandFire Total Fuel Change Tool, 
+The Impacts tool in Planscape helps planners assess the direct effects of treatments within their project areas. With an intuitive interface, users can create and compare multiple treatment plans to evaluate their impacts and identify the optimal arrangement that supports their resiliency goals.
+
+Planscape's treatment analysis is powered by the Forest Vegetation Simulator (FVS), a growth and yield model developed by the USDA Forest Service. FVS provides regionally specific estimates of forest conditions over time under both treated and untreated scenarios. This tool leverages the USFS TreeMap dataset within the FVS framework to simulate the effects of various fuel treatments on every forested acre in California.
+
+For non-forested areas, the Impacts tool utilizes the LANDFIRE Total Fuel Change Tool, which estimates post-treatment surface fuel characteristics to support comprehensive treatment analysis.
+Once a treatment plan is finalized, Impacts generates a 20-year analysis showing direct effects at 5-year time steps (0, 5, 10, 15, and 20 years). More details on the methodology for calculating direct effects for both forested and non-forested areas can be found [here] 
+
+###Collaboration
+Users with creator, owner, or collaborator roles for the Planning Area can create, edit and run Treatment Plans.
 
 ##Getting Started
 To begin Impact planning, either create a new shapefile in Planscape, or upload an existing planning area where treatments can be applied.  Refer to ___ in the User Guide to get started. 
