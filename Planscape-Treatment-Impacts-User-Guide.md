@@ -11,39 +11,81 @@ Once a treatment plan is finalized, Impacts generates a 20-year analysis showing
 ### Collaboration
 Users with creator, owner, or collaborator roles for the Planning Area can create, edit and run Treatment Plans.
 
-##Getting Started
-To begin Impact planning, either create a new shapefile in Planscape, or upload an existing planning area where treatments can be applied.  Refer to ___ in the User Guide to get started. 
+## Getting Started
+To begin using Impacts, you must first define a Planning Area—either by drawing one or by uploading a shapefile, in Explore.  For detailed instructions on creating a Planning Area, refer to the Planscape User Guide section on [Creating New Plans](https://www.planscape.org/documentation/user-guide/#new-plans). Once your Planning Area is created, you can either **run a new scenario** or **upload existing project areas**.
+* To upload an existing project area, select “Upload Scenario” and provide the shapefile containing the project area(s) you wish to use.
 
-Once you have created your plan, you need to either run a new scenario or upload an existing scenario. To upload an existing scenario, select “Upload Scenario” and upload the shapefile of the project area(s) to be used for the scenario. 
+**Creating a new Treatment Plan**
+To create a new treatment plan, select **“+ New Treatment Plan”** from either:
+* The **Scenario Card**, or
+* The **Treatment Plans** tab within a scenario.
 
-To start applying treatments, go to the scenario and select either Create New Treatment from the scenario card, or from the Treatment Plans tab. Selecting “+New Treatment Plan” prompts you to name the new treatment area. Once named, the treatment plan will be created, displaying the planning area and its associated project areas. This may take a few minutes, depending on the size of the treatment area. If a shapefile was uploaded, the project areas will show in that shapefile.
+When you create a new treatment plan, you will be prompted to **Name Your Treatment Plan**. Processing may take a few minutes, depending on the size of the area.
 
+The **Treatment Plans** tab will show the treatment tool along with any treatment plans that are in progress or completed.
 
-The Treatment Plans tab will display the treatment tool and any treatments that are in process or completed.
+To begin using Impacts, you must first define a Planning Area—either by drawing one or by uploading a shapefile, in Explore.  For detailed instructions on creating a Planning Area, refer to the Planscape User Guide section on [Creating New Plans](https://www.planscape.org/documentation/user-guide/#new-plans). Once your Planning Area is created, you can either run a new scenario or upload  existing project areas.
+To upload an existing project area, select “Upload Scenario” and provide the shapefile containing the project area(s) you wish to use.
+Creating a new Treatment Plan
+To create a new treatment plan, select “+ New Treatment Plan” from either:
+* The Scenario Card, or
+* The Treatment Plans tab within a scenario.
+
+When you create a new treatment plan, you will be prompted to Name Your Treatment Plan. Processing may take a few minutes, depending on the size of the area.
+
+The Treatment Plans tab will show the treatment tool along with any treatment plans that are in progress or completed.
+![mugu treatment plans](https://github.com/user-attachments/assets/2a159b37-f9b6-486d-9329-178c23679c49)
 
 ##Treatment Planning Page
-The Treatment Planning page shows all of the priority areas and the status of treatments applied to each of the priority areas. This page is updated anytime new treatments are applied to different project areas. Note that for any treatment plan, multiple people on that plan can apply treatments. Treatment plans are created by applying available treatments at the stand level. To start, click on one of the project areas on the map, or on the project area in the list. This will zoom into the selected project area, and treatments can start being applied.
 
-There are three tabs on the treatment planning page: Project Areas, Base Maps and About. “Project Areas” is the main tab, and enables treatment selection, as well as providing the detail about the treatment selection. Base Maps provides the ability to change between Road, Terrain or Satellite as the base map. About provides high level information about the planning area. (TBR w notes)
+Once a treatment plan is created and named, the **Treatment Plan Overview** page will display the **Planning Area** and its associated **Project Areas**. This page provides an overview of all project areas and the status of treatments applied to each. It updates automatically whenever new treatments are added.
 
-To get started, select a single hexagon, representing a stand, for treatment. To select multiple stands, click and drag the cursor over the hexagons that you want to choose, then select the treatment type from the available treatments list, including single or sequenced treatments. The treatment types will be color coded so that they can be easily differentiated. To remove a stand from the selection, click on it a second time. Once finished selecting treatments, click on Apply. Incomplete treatment plans will be saved, and can be finished or updated at any time prior to running the Treatment Analysis.
+The page includes three main tabs:
+1. **Project Areas** (Primary Tab) – Allows users to select and apply treatments while displaying details about each treatment.
+2. **Base Maps** – Enables users to switch between **Road, Terrain, or Satellite** base maps for better visualization.
+3. **Notes** – Provides a space for collaborators to communicate, share updates, and coordinate on treatment planning.
 
-Note that under “Treatment Prescription” there are options for Single or Sequence treatments. Single treatments will generate the impact of one treatment (RX Burn, mastication, etc…) on that stand for a 20  year period. Sequenced treatments provide the choice of an initial treatment (year 0) and a subsequent treatment (year 10). The results will show the impact of these treatments over 20 years.
+Treatments are **searchable** – use the **search box** to review specific treatment prescriptions across project areas. This is especially useful for large planning areas with numerous treatments applied.
 
-(insert screens)
+The **Treatment Summary** provides a breakdown of the total acreage for each treatment applied across all project areas.
 
-Sequenced treatments provide the choice of an initial treatment (year 0) and a subsequent treatment (year 10). The results will show the impact of these treatments over 20 years.
+![mugu treatment project area overview](https://github.com/user-attachments/assets/fd11d0a9-cf77-47fc-bda0-cab453dce04e)
 
-(insert screen)
+## Applying Treatments
 
-After treatments have been applied, the treatments column will update with the treatment types and the number of stands and acres targeted for treatment. It may take a few seconds for this to update. The treatments are searchable - use the search box to review different treatment prescriptions across priority areas. If the planning area is large and contains a high volume of treatments across priority areas, search makes it easy to find where a specific treatment has been applied. To go back to the main planning window, select the “Back to Overview” button in the lower right hand corner of the screen.
+Treatment plans are created by applying available treatments at the stand level. To begin:
+
+1. **Select a Project Area** – Click on a project area on the map or from the project area list. This will zoom into the selected area, allowing you to start applying treatments.
+2. **Choose Stands for Treatment** –
+> Click on a **single hexagon** (representing a stand) to apply treatment.
+> To select multiple stands, **click and drag** over the hexagons you want to include.
+> To remove a stand from selection, click it again.
+3. **Apply a Treatment Type** –
+Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
+* **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
+* **Sequenced Treatment** – Allows for a two-step approach:
+> **Initial treatment** (Year 0)
+> **Reentry treatment** (Year 10)
+* Treatments are **color-coded** for easy differentiation.
+* Once selections are made, click **“Apply”** to assign treatments.
+
+**Saving and Editing Treatments:**
+Incomplete treatment plans are **automatically saved** and can be modified or completed before running the **Treatment Analysis**.
+
+![mugu select treatments](https://github.com/user-attachments/assets/477a1704-31b8-4f9f-9b10-f72c346acfd6)
+
+**Tracking and Searching Treatments**
+
+Once treatments have been applied, the **Treatments** tab will update to show:
+* **Treatment types assigned**
+> **Percentage of the project area** with each treatment
+> **Total acres targeted for treatment**
+> *Updates may take a few seconds to process.
+
+**Navigating Back to the Main Planning Window**
+* To return to the main planning window, click **“Back to Overview”** in the lower right-hand corner of the screen.
 
 
-To view where treatments have been applied on all available project areas, select the “View Treatment Layers” toggle. This will allow you to have an overview of the status of treatment planning. 
-
-(insert screen)
-
-After treatments are applied, and the treatment plan is correct, select “Run Treatment Analysis”. The treatment plan will be run through the impacts model, and will generate the direct effect results, which will be displayed at 5  year time steps for stands within the project areas. Depending on the number of treatments that are planned, impacts may take up to several minutes to generate. Planscape will send an email to notify planners when Impacts generation is complete and the results are available to review.
 
 ##Treatment Type Definitions
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-216cea58-7fff-2e92-fc33-5f12a5946416"><div dir="ltr" style="margin-left:0pt;" align="left">
