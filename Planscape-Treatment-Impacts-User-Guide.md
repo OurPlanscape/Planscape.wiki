@@ -102,31 +102,53 @@ Mastication and prescribed fire | Masticate trees <14" DBH to 2 TPA target in 0-
 </div><br /></b>
 
 
+## Reviewing and Running the Treatment Analysis
+To get an overview of where treatments have been applied across all project areas, use the **“View Treatment Layers”** toggle. This provides a visual summary of the treatment status across the planning area. 
+
+
+![mugu treatment plan view treatments](https://github.com/user-attachments/assets/9f0cf016-eff7-4b54-93ab-b0ae08f6cd25)
+
+**Finalizing the Treatment Plan**
+Once all treatments are applied and the plan is finalized, select “Run Treatment Analysis”.
+
+Before running the analysis, you will be **prompted to review your treatment plan** to ensure all desired treatments have been applied.
+* Use the **“Show Only Areas with No Treatments”** filter to highlight project areas where **no treatments** have been applied.
+* If further edits are needed, select **“Cancel”** to continue modifying the plan.
+* If the plan is complete, select **“Create”** to start the treatment analysis.
+The Impacts model will process the treatment plan, which may take several minutes depending on the number of treatments applied. Once the analysis is complete, Planscape will send an **email notification** when the results are ready for review.  The treatment plans status can also be viewed in the Treatment Plans tab.
+
 ## Treatment Analysis
-The Planscape Treatment Impacts provides extensive analytical capabilities for both forested and non-forested areas.  
 
-After selecting “Run Treatment Analysis”, a 20 year analysis of the treatment plans will be generated. Again, note that for forested areas, this analysis is generated using FVS. For non-forested landscapes, the analysis is generated using the LFTFCT. The results will provide extensive data to be reviewed and analyzed. Note that depending on the size of the landscape and number of treatments, it may take up to an hour for results to be available.
+The Treatment Analysis displace direct effects for both **forested and non-forested areas** inside of project areas. It generates a **20-year analysis** of treatment plans, displaying direct effects at **5-year intervals**: 0, 5, 10, 15, and 20 years.
 
-The results will be delivered via email after processing is complete. Clicking on the email link, or going to the designated Treatment Plan under the Treatment Plans tab in the scenario, will bring up the results page.
+To view your treatment analysis:
 
-(insert screen)
+* Click the link in **the email notification**, or
+* Navigate to the **Treatment Plans** tab and select the treatment plan marked as **“Done”**.
 
-(UPdate languange) To start, select up to 4 metrics which will show the relative change by project area or stand. To change the metric that is being shown, click on the map icon next to the metric name.  Change over time is shown in 5 year increments for each metric selected for each project area, and for each stand. Scrolling over the project area will show the treatment that was applied to that area.
+![mugu direct effects results](https://github.com/user-attachments/assets/1a9b05da-e6b6-42f6-a14d-12d04df0ae9a)
 
-(insert screen)
+### Export GeoPackage
+Users can download a GeoPackage of their analysis results by selecting **"Export GeoPackage"** in the top-right corner of the analysis.
 
-To select specific treatment types to be viewed, go to the Treatment Type drop down and choose a treatment. These treatments are the same ones selected during the planning process.  This will then display on the map in all project areas where that treatment was applied. The map displays the percentage change for each treatment type per stand. See the Map Legend at the bottom of the map for display information.
+### Percentage Change from Baseline (Forested Stands)
 
-(insert screen)
+This graph visualizes percentage changes from the baseline over a 20-year period, with data points at 5-year intervals (0, 5, 10, 15, and 20 years). Year 0 represents the immediate post-treatment condition, while subsequent time steps illustrate longer-term treatment effects. The data is derived from the Impacts model using FVS and reflects direct effects outputs for forested stands.
 
-(update language) For stand-level results, select a stand on the map to show the details. The selected stand will be highlighted, and the details for that stand will be shown in the Stand Results in the bottom left chart. Change the results by selecting different metrics to be viewed from the Metrics Selector at the top, For example in the image below, the metric Canopy Base Height for Project Area 1, Stand 2568648 is displayed, with the change over time shown for that metric. 
+**Graph Customization & Filtering**
+* **Metric Selection** – Use the metric selector at the bottom to adjust the displayed direct effects outputs. Up to four metrics can be shown at once.
+* **Project Area Filtering** – View aggregated changes for the entire planning area or isolate results for a specific project area.
+* **Treatment Type Filtering** – Filter by treatment type, displaying results only for stands where the selected treatment(s) were applied.
 
-(insert screen)
+### Explore Direct Effects as the Stand Level
+This section provides both a map and a graph to visualize where specific treatment prescriptions were applied and to explore stand-level direct effects on metrics relating to stand structure and composition, fuel structure and composition, and potential fire impacts (see table below). Note that visualizations show the unitless ratio between baseline and treatment values (Δ) and not absolute values of those metrics.
+ 
+**Treatment Prescriptions Map**
+* Navigate the map to **view treatment applications** at the stand level.
+* Open or close the **Treatment Legend** (top-right corner) to understand how treatments were applied.
+* Use **map controls** to pan and select **individual stands** for more detailed analysis.
+* Selecting a stand will update the **Stand Level Data Graph** on the left, displaying its direct effects.
 
-To review the results by treatment type, toggle the “View treatment prescription” to on, select a stand, review the Applied Treatment prescriptions and select a prescription. The treatment legend will be shown to help identify the type of treatment that was applied at a glance. 
-
-(insert screen)
-##Metrics for Forested Landscapes:
 
 
 (update for Non-forested after input in UG from dave/noah)
