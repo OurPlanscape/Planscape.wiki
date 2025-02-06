@@ -1,3 +1,5 @@
+
+***
 ## Overview
 The Impacts tool in Planscape helps planners assess the direct effects of treatments within their project areas. With an intuitive interface, users can create and compare multiple treatment plans to evaluate their impacts and identify the optimal arrangement that supports their resiliency goals.
 
@@ -204,9 +206,11 @@ All metrics for forested stands are calculated in FVS at each five-year timestep
 
 ## Non-Forested Landscape Outputs
 
-For non-forested areas, the Impacts tool provides outputs for Rate of Spread (ROS) and Flame Length, which differ from the metrics used for forested areas. These results are generated using the **LANDFIRE Total Fuel Change Tool (LFTFCT)** to assess fuel treatment impacts.
+For non-forested areas, the Impacts tool provides outputs for Rate of Spread (ROS) and Flame Length, which differ from the metrics used for forested areas. These results are generated using the** LANDFIRE Total Fuel Change Tool (LFTFCT)** to assess fuel treatment impacts.
 
 The **LFTFCT** applies disturbance codes to determine changes in the Fire Behavior Fuel Model 40 (FM40). The modified FM40 values are then used to classify and display the Flame Length and Rate of Spread adjective classes for non-forested stands. The outputs for non-forested areas are based on the standard fire behavior surface fuel models ([Scott and Burgan 2005](https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr153.pdf)). 
 
-**Note**: _Non-burnable fuel models will not display Flame Length or Rate of Spread outputs._
+**Note**: Non-burnable fuel models will not display Flame Length or Rate of Spread outputs.
+
+***
 
