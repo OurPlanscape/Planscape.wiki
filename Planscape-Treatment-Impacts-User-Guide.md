@@ -86,11 +86,10 @@ Planscape Treatment KCPs used in FVS can be found [here](https://github.com/OurP
 
 Thinning treatments, with the exception of mastication, are followed either by biomass removal or pile burning in the same year or prescribed fire simulated in the subsequent year of treatment.
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-00115e03-7fff-e7a2-827c-b8bba766a1a7"><div dir="ltr" style="margin-left:0pt;" align="left">
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-bd0f7abc-7fff-c823-32ef-1609a376b771"><div dir="ltr" style="margin-left:0pt;" align="left">
 Treatment type | Treatment details
 -- | --
-Moderate thinning and biomass removal | * For trees 0”-4” DBH, thin to a 5 TPA target.    * For trees 4”-10” DBH, thin to a 2 TPA target.   
- * For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.    * Remove stem biomass and pile burn branch wood.
+Moderate thinning and biomass removal | For trees 0”-4” DBH, thin to a 5 TPA target.For trees 4”-10” DBH, thin to a 2 TPA target.For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.Remove stem biomass and pile burn branch wood.
 Heavy thinning and biomass removal | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Remove stem biomass and pile burn branch wood.
 Moderate thinning and pile burn | For trees 0”-4” DBH, thin to a 5 TPA target.For trees 4”-10” DBH, thin to a 2 TPA target.For trees 10”-14” DBH, thin to a 10 sqft ac-1 BA target.Pile burn stem and branch wood.
 Heavy thinning and pile burn | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Pile burn stem and branch wood.
@@ -100,7 +99,7 @@ Prescribed fire | Wind speed: 8 mphMoisture level: 2 (Dry)Temperature: 70° F70%
 Heavy thinning and prescribed fire | For trees 0”-2” DBH, thin to a 5 TPA target.For trees 2”-10” DBH, thin to a 1 TPA target.For trees 4”-16” DBH, thin to a 2 sqft ac-1 BA target.Prescribed fire in subsequent year with settings described above.
 Mastication and prescribed fire | Masticate trees <14" DBH to 2 TPA target in 0-4" DBH size classSize of masticated fuels: 1"-3"Proportion of surface fuel composed of masticated pieces: 0.7Prescribed fire in subsequent year with settings described above.
 
-</div></b>
+</div><br /></b>
 
 
 ##Treatment Analysis
@@ -129,25 +128,6 @@ To review the results by treatment type, toggle the “View treatment prescripti
 (insert screen)
 ##Metrics for Forested Landscapes:
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-466e9a56-7fff-09d0-8760-063898bc4e7c"><div dir="ltr" style="margin-left:0pt;" align="center">
-Metric | Description
--- | --
-Crown Bulk Density | the weight of the crown per unit volume
-Canopy Base Height | the average height above the ground where the tree crowns begin.
-Canopy Cover | the percentage of the ground covered by the vertical projection of the tree crowns.
-Large Tree Biomass | the amount of woody material (weight or volume) contained in trees above a certain size threshold. This threshold can vary depending on the forest type and management objectives
-Merchantable Biomass | the weight of the stem and branches of a tree that can be used for lumber or pulp.
-Non-merchantable Biomass | the weight of the other parts of a tree, such as the leaves, needles, and roots.
-Mortality | the number of trees that die in a stand.
-Potential Smoke | the amount of smoke that could be produced by a fire in a stand.
-Probability of Torching | the likelihood that a tree crown will ignite and burn intensely. Canopy Base Height, Canopy Bulk Density, Fuel Moisture and Fire Intensity all impact the output of the probability of torching.
-Quadratic Mean Diameter | the average diameter of the trees in a stand, calculated by taking the square root of the average of the squared diameters of the trees.
-Stand Density Index | a measure of the number of trees per acre.
-Total Height | the height of the tallest tree in a stand.
-Total Flame Severity | a measure of the intensity of a fire in a stand.
-Total Carbon | the amount of carbon stored in a stand.
-
-</div></b>
 
 (update for Non-forested after input in UG from dave/noah)
 
