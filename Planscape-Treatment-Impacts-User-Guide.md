@@ -49,9 +49,9 @@ Treatment plans are created by applying available treatments at the stand level.
 
 1. **Select a Project Area** – Click on a project area on the map or from the project area list. This will zoom into the selected area, allowing you to start applying treatments.
 2. **Choose Stands for Treatment** – 
-    * Click on a **single hexagon** (representing a stand) to apply treatment.
-      * To select multiple stands, **click and drag** over the hexagons you want to include.
-      * To remove a stand from selection, click it again.
+   * Click on a **single hexagon** (representing a stand) to apply treatment.
+   * To select multiple stands, **click and drag** over the hexagons you want to include.
+   * To remove a stand from selection, click it again.
 3. **Apply a Treatment Type** –
 * Choose a treatment from the **available treatments list**, which includes both **single activity** and **sequenced activity** options.
     * **Single Treatment** – Applies one treatment (e.g., RX Burn, Mastication) to the selected stands.
