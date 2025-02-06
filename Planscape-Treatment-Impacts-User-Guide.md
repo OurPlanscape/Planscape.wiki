@@ -1,5 +1,3 @@
-# Planscape Treatment Impacts User Guide
-
 ## Overview
 The Impacts tool in Planscape helps planners assess the direct effects of treatments within their project areas. With an intuitive interface, users can create and compare multiple treatment plans to evaluate their impacts and identify the optimal arrangement that supports their resiliency goals.
 
