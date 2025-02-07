@@ -81,7 +81,7 @@ Once treatments have been applied, the **Treatments** tab will update to show:
 
 Treatment types were developed in cooperation with land managers to represent the most relevant treatments that are likely to be applied in forested and non-forested systems with the goal of reducing fuel loading and wildfire likelihood and severity. 
 
-Planscape Treatment KCPs used in FVS can be found [here](https://github.com/OurPlanscape/Planscape/wiki/Planscape-KCP's).
+Planscape Treatment KCPs used in FVS can be found [here](https://github.com/micheleturn/Planscape-KCPs).
 
 Thinning treatments, with the exception of mastication, are followed either by biomass removal or pile burning in the same year or prescribed fire simulated in the subsequent year of treatment.
 
