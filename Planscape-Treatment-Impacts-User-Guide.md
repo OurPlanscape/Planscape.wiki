@@ -211,4 +211,6 @@ For non-forested areas, the Impacts tool provides outputs for Rate of Spread (RO
 
 The **LFTFCT** applies disturbance codes to determine changes in the Fire Behavior Fuel Model 40 (FM40). The modified FM40 values are then used to classify and display the Flame Length and Rate of Spread adjective classes for non-forested stands. The outputs for non-forested areas are based on the standard fire behavior surface fuel models ([Scott and Burgan 2005](https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr153.pdf)).  
 
+Additional information on the vegetation and fuels modeling methodology is available [here](https://www.planscape.org/science-data/#FuelsMM).
+
 **Note**: _Non-burnable fuel models will not display Flame Length or Rate of Spread outputs._
