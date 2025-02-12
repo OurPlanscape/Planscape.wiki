@@ -133,7 +133,7 @@ Users can download a GeoPackage of their analysis results by selecting **"Export
 
 ### Percentage Change from Baseline (Forested Stands)
 
-This graph visualizes percentage changes from the baseline over a 20-year period, with data points at 5-year intervals (0, 5, 10, 15, and 20 years). Year 0 represents the immediate post-treatment condition, while subsequent time steps illustrate longer-term treatment effects. The data is derived from the Impacts model using FVS and reflects direct effects outputs for forested stands.
+This graph visualizes percentage changes from the baseline over a 20-year period, with data points at 5-year intervals (0, 5, 10, 15, and 20 years). Year 0 represents the immediate post-treatment condition, while subsequent time steps illustrate longer-term treatment effects. The data is derived from the Impacts model using FVS and reflects direct effects outputs for forested stands. "% forested" refers to the proportion of the stand that is considered forested based on the TreeMap data product.
 
 **Graph Customization & Filtering**
 * **Metric Selection** – Use the metric selector at the bottom to adjust the displayed direct effects outputs. Up to four metrics can be shown at once.
