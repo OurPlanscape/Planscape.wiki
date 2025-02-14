@@ -1,16 +1,16 @@
 ## Overview
-The Impacts tool in Planscape helps planners assess the direct effects of treatments within their project areas. With an intuitive interface, users can create and compare multiple treatment plans to evaluate their impacts and identify the optimal arrangement that supports their resiliency goals.
+The Planscape Treatment Effects tool helps planners assess the direct effects of treatments within their project areas. With an intuitive interface, users can create and compare multiple treatment plans to evaluate their impacts and identify the optimal arrangement that supports their resiliency goals.
 
 Planscape's treatment analysis is powered by the Forest Vegetation Simulator (FVS), a growth and yield model developed by the USDA Forest Service. FVS provides regionally specific estimates of forest conditions over time under both treated and untreated scenarios. This tool leverages the USFS TreeMap dataset within the FVS framework to simulate the effects of various fuel treatments on every forested acre in California.
 
-For non-forested areas, the Impacts tool utilizes the LANDFIRE Total Fuel Change Tool, which estimates post-treatment surface fuel characteristics to support comprehensive treatment analysis.
-Once a treatment plan is finalized, Impacts generates a 20-year analysis showing direct effects at 5-year time steps (0, 5, 10, 15, and 20 years). More details on the methodology for calculating direct effects for both forested and non-forested areas can be found [here](https://www.planscape.org/science-data/#FuelsMM).
+For non-forested areas, the Treatment Effects tool utilizes the LANDFIRE Total Fuel Change Tool, which estimates post-treatment surface fuel characteristics to support comprehensive treatment analysis.
+Once a treatment plan is finalized, Treatment Effects generates a 20-year analysis showing direct effects at 5-year time steps (0, 5, 10, 15, and 20 years). More details on the methodology for calculating direct effects for both forested and non-forested areas can be found [here](https://www.planscape.org/science-data/#FuelsMM).
 
 ### Collaboration
 Users with creator, owner, or collaborator roles for the Planning Area can create, edit and run Treatment Plans.
 
 ## Getting Started
-To begin using Impacts, you must first define a Planning Area—either by drawing one or by uploading a shapefile, in Explore.  For detailed instructions on creating a Planning Area, refer to the Planscape User Guide section on [Creating New Plans](https://www.planscape.org/documentation/user-guide/#new-plans). Once your Planning Area is created, you can either **run a new scenario** or **upload existing project areas**.
+To begin using Treatment Effects, you must first define a Planning Area—either by drawing one or by uploading a shapefile, in Explore.  For detailed instructions on creating a Planning Area, refer to the Planscape User Guide section on [Creating New Plans](https://www.planscape.org/documentation/user-guide/#new-plans). Once your Planning Area is created, you can either **run a new scenario** or **upload existing project areas**.
 * To upload an existing project area, select “Upload Scenario” and provide the shapefile containing the project area(s) you wish to use.
 
 **Creating a new Treatment Plan**
@@ -115,7 +115,7 @@ Before running the analysis, you will be **prompted to review your treatment pla
 * Use the **“Show Only Areas with No Treatments”** filter to highlight project areas where **no treatments** have been applied.
 * If further edits are needed, select **“Cancel”** to continue modifying the plan.
 * If the plan is complete, select **“Create”** to start the treatment analysis.
-The Impacts model will process the treatment plan, which may take several minutes depending on the number of treatments applied. Once the analysis is complete, Planscape will send an **email notification** when the results are ready for review.  The treatment plans status can also be viewed in the Treatment Plans tab.
+The Treatment Effects model will process the treatment plan, which may take several minutes depending on the number of treatments applied. Once the analysis is complete, Planscape will send an **email notification** when the results are ready for review.  The treatment plans status can also be viewed in the Treatment Plans tab.
 
 ## Treatment Analysis
 
@@ -133,7 +133,7 @@ Users can download a GeoPackage of their analysis results by selecting **"Export
 
 ### Percentage Change from Baseline (Forested Stands)
 
-This graph visualizes percentage changes from the baseline over a 20-year period, with data points at 5-year intervals (0, 5, 10, 15, and 20 years). Year 0 represents the immediate post-treatment condition, while subsequent time steps illustrate longer-term treatment effects. The data is derived from the Impacts model using FVS and reflects direct effects outputs for forested stands. "% forested" refers to the proportion of the stand that is considered forested based on the TreeMap data product.
+This graph visualizes percentage changes from the baseline over a 20-year period, with data points at 5-year intervals (0, 5, 10, 15, and 20 years). Year 0 represents the immediate post-treatment condition, while subsequent time steps illustrate longer-term treatment effects. The data is derived from the Treatment Effects model using FVS and reflects direct effects outputs for forested stands. "% forested" refers to the proportion of the stand that is considered forested based on the TreeMap data product.
 
 **Graph Customization & Filtering**
 * **Metric Selection** – Use the metric selector at the bottom to adjust the displayed direct effects outputs. Up to four metrics can be shown at once.
@@ -207,7 +207,7 @@ All metrics for forested stands are calculated in FVS at each five-year timestep
 
 ## Non-Forested Landscape Outputs. 
 
-For non-forested areas, the Impacts tool provides outputs for Rate of Spread (ROS) and Flame Length, which differ from the metrics used for forested areas. These results are generated using the **LANDFIRE Total Fuel Change Tool (LFTFCT)** to assess fuel treatment impacts.  
+For non-forested areas, the Treatment Effects tool provides outputs for Rate of Spread (ROS) and Flame Length, which differ from the metrics used for forested areas. These results are generated using the **LANDFIRE Total Fuel Change Tool (LFTFCT)** to assess fuel treatment impacts.  
 
 The **LFTFCT** applies disturbance codes to determine changes in the Fire Behavior Fuel Model 40 (FM40). The modified FM40 values are then used to classify and display the Flame Length and Rate of Spread adjective classes for non-forested stands. The outputs for non-forested areas are based on the standard fire behavior surface fuel models ([Scott and Burgan 2005](https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr153.pdf)).  
 
