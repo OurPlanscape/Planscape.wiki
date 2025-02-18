@@ -9,6 +9,11 @@
   </td>
   </tr>
   <tr> 
+<td>25.02.18
+  <td> Treatment Effects Tool Release
+  </td>
+  </tr>
+  <tr> 
 <td>24.12.09
   <td>Backend updates and bug fixes.
  </td>
@@ -118,16 +123,16 @@ Planscape is intended to provide a holistic view of wildland resilience informat
 
 ## What’s new?
 
-Planscape release 24.12.09 covers backend updates to the platform.
+Planscape release 25.02.18 launches the new Treatment Effects Tool. 
 
 
 ## Features
 
-There are no new users facing features with this release.
+The Treatment Effects Tool enables wildland planners to bring in their own project areas, apply specific treatments such as hand thinning, mastication or prescribed burn at the stand level, and then run an analysis of the effects of those treatments over 20 years, displaying in 5 year increments. The tool utilizes the Forest Vegetation Simulator to generate results of the analysis for forested areas, and the Landfire Total Fuel Change Tool to generate the results of the analysis for non-forested areas. 
 
 
 ## System Requirements
-
+This tool is designed to work on modern desktop systems or laptops. 
 
 ### Supported Browsers
 
@@ -168,8 +173,10 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 ## Related Documentation
 
 
-
-* [Planscape User’s Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
+* [Treatment Effects Tool User Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-Treatment-Effects-User-Guide)
+* [Treatment Effects Scientific Methodology](https://www.planscape.org/science-data/#FuelsMM)
+* [Planscape KCP's](https://github.com/OurPlanscape/kcps)
+* [Planscape User Guide](https://github.com/OurPlanscape/Planscape/wiki/Planscape-User-Guide)
 * [Frequently Asked Questions](https://www.planscape.org/faqs#h.hsgr5754lym3)
 * [Regional Resource Kit for Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/) 
 * [Sierra Nevada Regional Resource Kit Metric Dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf)
@@ -183,4 +190,4 @@ Planscape is optimized for browser use on a desktop. It is not advised to use th
 
 ## What’s coming?
 
-The next major release will add the ability to implement treatment plans for California.
+The next major release will replace the four regional resource kits with the California statewide layers, and replace the regional planning capabilities with statewide planning capabilities.
