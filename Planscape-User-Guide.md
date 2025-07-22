@@ -2,13 +2,13 @@
   <tr>
    <td><strong>Revision</strong>
    </td>
-   <td><strong>1.7</strong>
+   <td><strong>1.8</strong>
    </td>
   </tr>
   <tr>
    <td><strong>Issue Date</strong>
    </td>
-   <td><strong>May 13, 2024</strong>
+   <td><strong>July 22, 2025</strong>
    </td>
   </tr>
 </table>
