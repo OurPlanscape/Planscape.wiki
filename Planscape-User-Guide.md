@@ -55,8 +55,9 @@ When you launch Planscape, you are considered as a Guest User. You can explore t
 
 The Map Viewer provides interactive visualization tools to explore datasets relevant to scenario planning. It features two primary tabs for data interaction: **Data Layers** and **Base Layers**.
 
-### 📑 Data Layers
 ![Data Layers Screenshot](https://github.com/user-attachments/assets/5e0dd08c-8c34-407b-924f-049584cf4b71)
+
+### 📑 Data Layers
 
 Data Layers are thematic datasets that vary in spatial extent. These layers represent dynamic data used in scenario planning workflows.
 
