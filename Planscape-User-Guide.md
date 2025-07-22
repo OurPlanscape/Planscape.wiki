@@ -51,13 +51,13 @@ Fig1: Planscape Tasks
 When you launch Planscape, you are considered as a Guest User. You can explore the maps as a guest user. When you want to create and save plans and scenarios, you will need to create a Planscape Account. To get started with Planscape, go to https://app.planscape.org
 
 
-# 🗺️ Map Viewer
+# Map Viewer
 
 The Map Viewer provides interactive visualization tools to explore datasets relevant to scenario planning. It features two primary tabs for data interaction: **Data Layers** and **Base Layers**.
 
 ![Data Layers Screenshot](https://github.com/user-attachments/assets/5e0dd08c-8c34-407b-924f-049584cf4b71)
 
-### 📑 Data Layers
+### Data Layers
 
 Data Layers are thematic datasets that vary in spatial extent. These layers represent dynamic data used in scenario planning workflows.
 
@@ -68,19 +68,19 @@ Data Layers are thematic datasets that vary in spatial extent. These layers repr
 
 ---
 
-### 🗺️ Base Layers
+### Base Layers
 
 Base Layers are vector datasets that provide context for planning decisions. These include:
 
 - Ownership boundaries  
 - Disturbance history  
-- Planning regions or administrative boundaries  
+- Planning boundaries  
 
 Only one Base Layer (boundary) can be shown at a time per map view.
 
 ---
 
-### 🧭 Map Controls
+### Map Controls
 
 ![Map Controls Screenshot](https://github.com/user-attachments/assets/22267650-d36a-4b40-b7b2-2bc85ecc9f18)
 
@@ -92,7 +92,7 @@ The control bar at the top of the map allows you to manage how maps are displaye
 
 ---
 
-### ✏️ Create a Planning Area
+### Create a Planning Area
 
 ![Create Planning Area Screenshot](https://github.com/user-attachments/assets/53ffb345-226b-4de6-8ccb-070113f2106c)
 
