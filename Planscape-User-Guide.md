@@ -51,82 +51,54 @@ Fig1: Planscape Tasks
 When you launch Planscape, you are considered as a Guest User. You can explore the maps as a guest user. When you want to create and save plans and scenarios, you will need to create a Planscape Account. To get started with Planscape, go to https://app.planscape.org
 
 
-### Map Views
+# 🗺️ Map Viewer
 
-The map view gives you the flexibility to choose three different map layouts. You can choose to display a 1-, 2- or 4-map view on the screen by selecting one of the Map Views options.
+The Map Viewer provides interactive visualization tools to explore datasets relevant to scenario planning. It features two primary tabs for data interaction: **Data Layers** and **Base Layers**.
 
+### 📑 Data Layers
 
+Data Layers are thematic datasets that vary in spatial extent. These layers represent dynamic data used in scenario planning workflows.
 
+- Use the **search bar** to filter datasets by keywords.
+- Only one Data Layer can be displayed at a time per map view.
+- You can adjust Data Layer **opacity** using the map control bar.
 
-![Figure1-Twomaps](https://github.com/OurPlanscape/Planscape/assets/154492566/76b79c14-3612-4688-ab8a-3aa38ae4743e)
-
-Figure 2: Two maps view
-
-
-
-
-![Figure2-Fourmaps](https://github.com/OurPlanscape/Planscape/assets/154492566/554f2550-9657-42fd-a3b9-ca98334215b1)
-
-Figure 3: Four maps showing four different perspectives for same area
-
-When you are looking at a specific area in the map, you can: 
-
-
-
-* Visualize up to four different perspectives for the same area to explore the conditions by choosing different options
-* Click on a specific map (or the map label in the left panel) to select which map is active. Changing options in the left panel will only update the active map
-* View the legend that is specific to each map and understand the colors on the map
-* Use the plus (+) and (-) icons on the map or mouse scroll click function to zoom in and out of these maps to view your selection better
-* If you have chosen Recent Treatment Areas for a map, you can hover over a specific area for more detail.
-* Tooltips are available for more information
-* You have a transparency controller to adjust the opacity of the data layer for all conditions
-
-
-    > **Note**: The zoom function is coordinated between the maps you are viewing to give you the ability to focus on a spot to get different perspectives for planning fire resilience treatments.
-
-
-
-Using the map controls on the left pane, you can change the base map and boundary layers. 
-
-
-
-* **Basemaps** - The default option displays Roads. Select one of the other options to change the view.
-* **Boundaries** - The boundary layers are the predefined boundaries based on the data Planscape receives from different data sources. By default, the option is set to None. Select different options to change the map view.
-
-  >   **Caution**:  From **Boundaries**, if you select one of the **HUC** options, **Prescribed burns,** along with **Recent Treatment Areas > Existing Projects** in all four maps, the tool will have to handle very large datasets that may slow down the tool’s performance.
-
-* **Recent Treatment Areas** - This data is sourced from CalMapper. When you are in the recent treatment areas, you can view a pop-up card that shows details of the project if they are populated in the database. 
-* **Current Conditions**- The data ranges for these options are in different data units, which is the raw data unit for each metric type. These can only be viewed at the individual metric level.  The overall Current Condition data is represented based on data from 2021, organized by each Pillar of Resilience. You can click Current Conditions to view the data.
-    * The map legend shows the color range and data units.
-    * The icon layers provide more information into the data provider & source. You can click learn more to view the [data dictionary](https://data.fs.usda.gov/geodata/rastergateway/regional-resource-kit/docs/RRK_Metric_Dictionary_v2.pdf) of the data you are looking at. It gives how the data was collected and what the data you are viewing means.
-
+![Data Layers Screenshot](https://github.com/user-attachments/assets/ce53d052-64e0-4936-8c0b-4a222891dd12)
 
 ---
 
-> If the map is slow to load, use one of the following two recommended options to improve loading time:
+### 🗺️ Base Layers
 
+Base Layers are vector datasets that provide context for planning decisions. These include:
 
+- Ownership boundaries  
+- Disturbance history  
+- Planning regions or administrative boundaries  
 
-> * Turn off Existing projects, HUC-12 boundary, Prescribed Burns boundary, and Fires boundary. These layers use more computer memory, so loading time will improve with these options turned off.
-> * Switch to the One Map view - the leftmost icon above the map tabs on the panel
-> * Use built-in map zoon tools rather than mouse scroll to zoom.
-
+Only one Base Layer (boundary) can be shown at a time per map view.
 
 ---
 
+### 🧭 Map Controls
 
-### Exploring Maps
+![Map Controls Screenshot](https://github.com/user-attachments/assets/22267650-d36a-4b40-b7b2-2bc85ecc9f18)
 
-You can use the options on the left pane to visualize different boundaries and data sets on the maps. Based on the options you choose, the application uses data sets from the RRKs to display different layers on the maps. 
+The control bar at the top of the map allows you to manage how maps are displayed:
 
+- **Base Map Selectors**: Toggle between different base maps (e.g., satellite, terrain).
+- **View Layout Toggle**: Choose between 1, 2, or 4 map views simultaneously.
+- **Opacity Slider**: Adjust the visibility of Data Layers across all map views.
 
+---
 
-1. You can click the following icons to view respective responses as explained below:
-    * ![Questionmark](https://github.com/OurPlanscape/Planscape/assets/154492566/be08d773-babc-4ae9-8d51-d540d323f7e3) - Opens user guide & release notes
-    * ![Zoominout](https://github.com/OurPlanscape/Planscape/assets/154492566/e76cc398-8313-4ed5-94f3-cb8e7d145414) - You can use the Plus to zoom in or the minus sign to zoom out of a map.
-    * ![Infoicon](https://github.com/OurPlanscape/Planscape/assets/154492566/1114624a-11d6-409a-a24a-30d641159d15)  - Information about the specific page or dialog box you are in.
+### ✏️ Create a Planning Area
 
-You can see the **Start Planning:** **Draw Area** or **Upload Area** options. Choosing either of these options will enable you to start planning treatment areas.  To draw or upload an area shape file, you will first need to create a user account.
+You can define your planning region in two ways:
+
+1. **Upload a polygon** file (e.g., GeoJSON or shapefile).
+2. **Draw directly on the map** using tools located on the far-right panel.
+
+![Create Planning Area Screenshot](https://github.com/user-attachments/assets/53ffb345-226b-4de6-8ccb-070113f2106c)
 
 
 ## Account Management
