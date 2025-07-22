@@ -27,57 +27,12 @@ Planscape is a wildfire resilience planning support and collaboration tool to he
 Understanding the ecosystems of very large wilderness landscapes is challenging. Planning where to place treatments on those large landscapes takes a tremendous amount of time, staff and money. Even just finding accurate data to understand the state of the land - where have there been fires in the last 10 years, what’s the mean FRID, how many acres comprise endangered species territory - can be very complex. The goal of Planscape is to provide landscape-scale planners:
 
 
-
 * Access to the best available data from the Regional Resource Kits
 * Ability to determine, based on the project goals, the best areas on the land to place treatments. 
 
 For landscape analysis backend, Planscape uses the [ForSys](www.forsysplanning.org) planning tool, developed by the USDA Forest Service.
 
 Using Planscape, a landscape planner can determine the most effective areas to plan treatments on a given landscape, based on their inputs and criteria. The tool makes it easy to run multiple scenarios with a variety of inputs to determine the most effective treatment areas. 
-
-
-### Pillars of Resilience
-
-Planscape uses the following ten [Pillars of Resilience](https://sierranevada.ca.gov/tcsi-releases-framework-for-resilience/) to organize and visualize the [Regional Resource Kit](https://wildfiretaskforce.org/regional-resource-kits-page/#kits) elements and metrics data:
-
-
-
-* Air quality
-* Biodiversity conservation
-* Carbon sequestration
-* Economic diversity
-* Fire dynamics
-* Fire adapted communities
-* Forest resilience
-* Social & cultural well being
-* Water security
-* Wetland integrity
-
-To learn more, see [Framework For Resilience Tahoe-Central Sierra Initiative](https://www.fs.usda.gov/research/psw/partnerships/tcsi#:~:text=The%20%22Framework%20for%20Resilience%22%20defines,to%20monitor%20change%20over%20time.). Also, to learn about the metrics, see the following metric dictionaries:
-
-
-
-* Sierra Nevada: [https://rrk.sdsc.edu/sierra/p/SN_RRK_Metric%20Dictionary_v2023Oct18.pdf](https://rrk.sdsc.edu/sierra/p/SN_RRK_Metric%20Dictionary_v2023Oct18.pdf)
-* So Cal: [https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf](https://wildfiretaskforce.org/wp-content/uploads/2023/02/SoCal_RRK_Metric-Dictionary_v20230201.pdf)
-* Central Coast: [https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf](https://rrk.sdsc.edu/centralcal/p/Central_Coast_RRK_Metric%20Dictionary_v20230509.pdf)
-* Northern California: [https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf](https://rrk.sdsc.edu/norcal/p/Northern%20California%20Region%20Metric%20Dictionary18Oct23.pdf)
-
-
-### Regional Resource Kits
-
-[The Regional Resource Kit](https://wildfiretaskforce.org/regional-resource-kits-page/#kits)s (RRK) contain a core set of data layers that reflect management-relevant metrics for the Sierra Nevada region. These datasets and metrics are vetted by federal, state, and academic scientists. To learn more about science that supports that task force, see the [Science Advisory Panel](https://wildfiretaskforce.org/science-advisory-panel/).
-
-Planscape uses these RRK data layers to visualize map views based on the options you choose. To learn more, see [Sierra Nevada](https://wildfiretaskforce.org/sierra-nevada-regional-resource-kit/), [Southern California](https://wildfiretaskforce.org/southern-california-regional-resource-kit/), [Northern California](https://wildfiretaskforce.org/northern-california-regional-resource-kit/) or [Central Coast](https://wildfiretaskforce.org/central-coast-regional-resource-kit-2/) Regional Resource Kits.
-
-Planscape allows you to view all of the RRK data in the way you want to view them. You can either draw a planning area or upload a share file to show relevant data layers underlying the view of the planning area that you have defined in the plan. Understanding the state of the land is critical to do accurate planning. Planscape makes it simple to view all the relevant data layers in your project on the maps.
-
-You will use the RRK data to create plans and scenarios.
-
-
-
-* **Plans** - View a specific location on the map, apply different data layers to clearly identify the area that meets your treatment planning requirements and draw or upload a shape file to create the planning area. Each planning area can include multiple scenarios. 
-* **Scenarios** -  Scenarios allow you to identify a set of variables in your planning area that will determine the best areas to apply treatments (project areas). Planscape helps you create scenarios that identify the best places to treat for issues such as reducing the risk of high severity fire, protecting the Wildland User Interface or areas with carbon sinks. This is an iterative step, but with Planscape’s simple user interface and fast computation, it’s easy for you to build a set of scenarios that can help to hone in on the best areas for treatment.
-* **Project Areas** - Project Areas are the land areas defined by the treatment goals and constraints set in your scenario. Using ForSys, the tool auto generates up to 10 project areas per scenario, based on your treatment goals and constraints. The project areas are ranked according to how well they match your treatment goals.
 
 
 ## Planscape Application
