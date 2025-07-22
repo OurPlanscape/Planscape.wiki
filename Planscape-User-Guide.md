@@ -96,10 +96,10 @@ The control bar at the top of the map allows you to manage how maps are displaye
 
 ![Create Planning Area Screenshot](https://github.com/user-attachments/assets/53ffb345-226b-4de6-8ccb-070113f2106c)
 
-You can define your planning region in two ways:
+You can define your planning area using tools located on the far-right of the control bar:
 
-1. **Upload a polygon** file (e.g., GeoJSON or shapefile).
-2. **Draw directly on the map** using tools located on the far-right panel.
+1. Upload a shapefile of your planning area.
+2. Draw directly on the map.
 
 ## Account Management
 
