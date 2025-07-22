@@ -62,7 +62,6 @@ Data Layers are thematic datasets that vary in spatial extent. These layers repr
 
 - Use the **search bar** to filter datasets by keywords.
 - Only one Data Layer can be displayed at a time per map view.
-- You can adjust Data Layer **opacity** using the map control bar.
 
 
 
@@ -94,13 +93,12 @@ The control bar at the top of the map allows you to manage how maps are displaye
 
 ### ✏️ Create a Planning Area
 
+![Create Planning Area Screenshot](https://github.com/user-attachments/assets/53ffb345-226b-4de6-8ccb-070113f2106c)
+
 You can define your planning region in two ways:
 
 1. **Upload a polygon** file (e.g., GeoJSON or shapefile).
 2. **Draw directly on the map** using tools located on the far-right panel.
-
-![Create Planning Area Screenshot](https://github.com/user-attachments/assets/53ffb345-226b-4de6-8ccb-070113f2106c)
-
 
 ## Account Management
 
