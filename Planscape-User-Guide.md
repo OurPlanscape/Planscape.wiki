@@ -27,7 +27,7 @@ Planscape is a wildfire resilience planning support and collaboration tool to he
 Understanding the ecosystems of very large wilderness landscapes is challenging. Planning where to place treatments on those large landscapes takes a tremendous amount of time, staff and money. Even just finding accurate data to understand the state of the land - where have there been fires in the last 10 years, what’s the mean FRID, how many acres comprise endangered species territory - can be very complex. The goal of Planscape is to provide landscape-scale planners:
 
 
-* Access to the best available data from the Regional Resource Kits
+* Access to the best available data.
 * Ability to determine, based on the project goals, the best areas on the land to place treatments. 
 
 For landscape analysis backend, Planscape uses the [ForSys](www.forsysplanning.org) planning tool, developed by the USDA Forest Service.
