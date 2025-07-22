@@ -39,7 +39,7 @@ Using Planscape, a landscape planner can determine the most effective areas to p
 
 Planscape is a free, open source web based software application, built on tools and data provided by state and federal governments. 
 
-Planscape gives you an opportunity to explore data sets on maps for all of California, and allows you to do planning to identify optimal treatment areas across the state. 
+Planscape gives you an opportunity to explore datasets, and identify optimal treatment areas. 
 
 At a high level, you will use Planscape to perform the following tasks:
 
@@ -205,10 +205,10 @@ When you are creating a new plan, you should first review the areas you are inte
 
 
 
-* Use the four map view to display different RRK data for the same area
+* Use the four map view to display different data for the same area
 * Overlay different data point options in the same map to view the area from different perspectives. Overlaying past fires or current fire reduction projects on your map view can help better understand what is on your landscape.
 
-Reviewing the data displayed in the maps helps you to identify your treatment planning area that meets the criteria you are looking to treat on the maps. 
+Reviewing the data displayed in the maps helps you to identify the treatment planning area that meets the criteria you are looking to treat on the maps. 
 
 > **Note**: It’s helpful to think about Plans and Scenarios as folders and files. A Plan acts like a folder, in which you can place all your Scenarios for this planning area. In the top navigation, you can jump from scenarios to plans the same way you navigate file folders. In the example below, you can click on “nyack to foresthill” to go back to the scenario listing page, and “Planning Areas” to return to the Plan home page.
 
@@ -316,7 +316,7 @@ Fig14: Treatment Goals
 
 > **Note**: The max areas to be treated should be between 20% and 80% of your total planning area acreage. If your acreage is outside this range, you’ll see a pop-up telling you the available acreage range for your plan.
 
- > * The default treatment cost is $2470/acre, derived from the RRKs. You can modify it. If you know your treatment type and cost, you can enter the cost directly. This is an average across the state and across treatment types. We recommend that you modify it to a more accurate number for your plan.
+ > * The default treatment cost is $2470/acre. You can modify it. If you know your treatment type and cost, you can enter the cost directly. This is an average across the state and across treatment types. We recommend that you modify it to a more accurate number for your plan.
  >  * You can enter your maximum slope and distance from roads. Note that the more constraints that you input, the fewer acres the tool can identify for treatment. For initial scenarios, you may want to input only one of these variables.
  >  * You can choose from small, medium or large stand sizes. Large stand size is the default, however small stand sizes are more accurate. However, if you have a very large planning area you may want to start with Large or Medium stands and scale down from there. However, choosing small stand size tends to deliver more accurate results.
 
@@ -513,7 +513,6 @@ Archived scenarios can be restored to the active column by selecting the scenari
 
 As mentioned above, [ForSys](http://www.forsysplanning.org) is used to calculate the project areas for the defined scenarios. ForSys calculates treatment areas based on the input of specific **Primary Metrics** and **Thresholds**. For the **Treatment Goals** used in Scenario Planning, Planscape has pre-determined the primary metrics and thresholds for each question. At this time, these are not user modifiable parameters. However, it is important for the planner to understand the metrics that are used in each of these questions. 
 
-Note that the primary metrics are derived from a specific RRK data layer. The thresholds are also derived from the RRKs, however some of those parameters are operational layers that are not available to view in the map view, but can be found in the specific metrics dictionary for that region. 
 
 
 **Treatment Question Detail for the Sierra Nevada Region**
