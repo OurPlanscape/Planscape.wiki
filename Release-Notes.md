@@ -9,7 +9,7 @@
   </td>
   </tr>
   <tr> 
-<td>25.0.23
+<td>25.07.23
   <td> Updated Map Viewer with CONUS-wide Data Layers and Base Layers
   </td>
   </tr>
