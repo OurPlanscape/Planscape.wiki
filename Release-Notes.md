@@ -9,6 +9,11 @@
   </td>
   </tr>
   <tr> 
+<td>25.0.23
+  <td> Updated Map Viewer with CONUS-wide Data Layers and Base Layers
+  </td>
+  </tr>
+  <tr> 
 <td>25.02.18
   <td> Treatment Effects Tool Release
   </td>
